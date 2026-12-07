@@ -31,7 +31,7 @@
   },
   {
    "at": "result",
-   "text": "And neither one renders, it's just a text answer."
+   "text": "So I get a table and a text bar chart, but that's just markdown in the reply, no standard catalog component renders."
   },
   {
    "at": "+",

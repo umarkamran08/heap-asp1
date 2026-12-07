@@ -43,7 +43,7 @@
   },
   {
    "at": "result",
-   "text": "No cards at all, umm, just text back."
+   "text": "So it answers with pictures and prices, but umm, that's all markdown in the message, none of the catalog's card components render."
   },
   {
    "at": "+",

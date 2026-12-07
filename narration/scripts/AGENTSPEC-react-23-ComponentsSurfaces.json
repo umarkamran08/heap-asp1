@@ -39,7 +39,7 @@
   },
   {
    "at": "result",
-   "text": "And nothing shows up in that area, it just replies in text."
+   "text": "Ok, it writes something that looks like products in its message, but that's just markdown text, the featured area on the page never changes."
   },
   {
    "at": "+",
