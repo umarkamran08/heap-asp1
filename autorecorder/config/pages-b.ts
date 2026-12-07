@@ -49,7 +49,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-surfaces', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
+    id: 'components-surfaces', name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
     docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components-sub/surfaces',
     ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 47,
     extraTabs: [QUICKSTART_AGENT],
