@@ -160,7 +160,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'mcp-apps', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - MCP Apps', videoName: 'McpApps',
+    id: 'mcp-apps', name: 'Generative UI - MCP Apps', videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps', route: 'mcp-apps',
     ideFile: 'frontend/app/api/copilotkit-mcp-apps/[[...slug]]/route.ts', startLine: 1, endLine: 48,
     extraTabs: [{ filePath: 'frontend/app/mcp-apps/chat.tsx', startLine: 1, endLine: 8 }, QUICKSTART_AGENT],

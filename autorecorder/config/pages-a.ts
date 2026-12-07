@@ -77,7 +77,7 @@ export const PAGES_A = [
     prompt: 'What is the weather in Tokyo?',
   },
   {
-    id: 'reasoning-messages', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
+    id: 'reasoning-messages', name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
     docPath: 'custom-look-and-feel/reasoning-messages', route: 'reasoning-custom',
     ideFile: 'frontend/app/reasoning-custom/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [QUICKSTART_TAB],
