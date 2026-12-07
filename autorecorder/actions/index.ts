@@ -12,6 +12,7 @@ import {
   runAgentTriggerAction,
   runDocOnlyFindingAction,
   runStandardWithFinding,
+  runStarterAction,
   runDocumentStreamAction,
   runGenuiAction,
   runGenuiFindingAction,
@@ -32,6 +33,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   // Level-1 finding pages (full clip: doc evidence + Notepad)
   'human-in-the-loop': runOfferOptionsAction, // sends, clicks the first offerOptions button (agent on gpt-4o-mini, FINDINGS #3)
   a2ui: runA2uiDynamicFindingAction, // no team row; render_a2ui never reaches the agent (#5)
+  'quickstart-starter': runStarterAction, // the starter's preview chat marks replies by data-testid only
   // Level-2 (team ❌) pages: the clip ends after the demo; a finding wrapper is harmless there.
   'components-state-actions': runGenuiFindingAction,
   components: runGenuiAction,

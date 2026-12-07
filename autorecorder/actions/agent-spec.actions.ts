@@ -366,6 +366,19 @@ function withFinding(handler: PageActionHandler): PageActionHandler {
 }
 
 /**
+ * Quickstart "Start from scratch": the with-agent-spec starter pins a preview CopilotChat whose replies
+ * carry only `data-testid="copilot-assistant-message"` (none of the default selector's classes), so the
+ * take waits on that. Prompt, reply, hold on it.
+ */
+const STARTER_REPLY = '[data-testid="copilot-assistant-message"]';
+export const runStarterAction: PageActionHandler = async (page, config) => {
+  const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000, messageSelector: STARTER_REPLY });
+  await waitForAgentResponseCompletion(page, 2500, msgCount, STARTER_REPLY);
+  void checkpoint('reply', 'agent reply rendered', () => probeText(page.locator(STARTER_REPLY).last()));
+  await sleep(2500);
+};
+
+/**
  * Prompt, then whichever comes first: CopilotKit's run-error banner (open its details so the
  * error is readable and stop there, as a person would) or a normal reply.
  */
