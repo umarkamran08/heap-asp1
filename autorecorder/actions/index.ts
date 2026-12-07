@@ -33,7 +33,6 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'human-in-the-loop': runOfferOptionsAction, // sends, clicks the first offerOptions button (agent on gpt-4o-mini, FINDINGS #3)
   a2ui: runA2uiDynamicFindingAction, // no team row; render_a2ui never reaches the agent (#5)
   // Level-2 (team ❌) pages: the clip ends after the demo; a finding wrapper is harmless there.
-  'quickstart-starter': runDocOnlyFindingAction, // doc read + highlight (docOnlyAction)
   'components-state-actions': runGenuiFindingAction,
   components: runGenuiAction,
   'a2ui-dynamic': runA2uiDynamicFindingAction,

@@ -5,8 +5,8 @@
  * Every demo route is served from the root of the app (demoSuffix is ''), because this harness
  * puts each doc page on its own route rather than a `/demo-chat` sub-page.
  *
- * Pages with nothing to run (Headless Interrupts, Sub-agents: no code for Agent Spec) and the
- * starter path of the quickstart are `docOnly`: the clip is the doc read on camera.
+ * Pages with nothing to run (Headless Interrupts, Sub-agents, Headless UI: no code for Agent Spec) are
+ * in SKIP_RECORDING. The quickstart's starter path boots the cloned starter as its own dev server.
  *
  * Not registered: Intelligence, Backend and Deploy pages (QA-RULES §9).
  */
@@ -19,6 +19,8 @@ import { PAGES_C } from './pages-c';
 export const SKIP_RECORDING: Record<string, string> = {
   'headless-interrupts': 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet"), and Agent Spec has no interrupts.',
   subagents: 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet").',
+  // Owner 2026-12-07: N/A like subagents; the clip only worked through the harness-added headless-simple route.
+  'headless-ui': 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet").',
   // AUTORECORDER §2b shape D (owner 2026-12-03): banner and no code, no clip; the row keeps ❌ with a Note.
   'state-streaming': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
   'agent-readonly': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
@@ -39,20 +41,27 @@ export const PAGES = definePages([
     prompt: 'Can you tell me a joke?',
   },
   {
-    // Quickstart, "Start from scratch" path: the with-agent-spec starter. AUTORECORDER §2b shape B: the doc,
-    // then a terminal running the doc's own starter commands verbatim (CI only: ci/write-env.sh and
-    // ci/quickstart-starter.sh prepare qa-scratch/quickstart-starter). `npx copilotkit@latest project select`
-    // is interactive and skipped (HARNESS: keys come from the job env, written to the starter's .env files off camera).
-    // Ports (QA-RULES §4): the starter's UI and agent share `PORT`; the agent's own override is `PORT` in
-    // agent/.env (starter README) + `AGENT_URL` for the UI; the UI has none, so the helper adds `--port` (HARNESS).
+    // Quickstart, "Start from scratch" path: the with-agent-spec starter, a normal working clip (owner
+    // 2026-12-07): doc, the starter's page.tsx, the doc's `pnpm dev` booting, then the app answering.
+    // Off camera (CI only, ci/quickstart-starter.sh): the doc's `git clone` + `pnpm install`, the ag-ui
+    // sibling clone and the .env files; `npx copilotkit@latest project select` is interactive and skipped
+    // (HARNESS: keys come from the job env). Ports (QA-RULES §4): the agent's override is `PORT` in
+    // agent/.env (starter README) + `AGENT_URL` for the UI; the UI has none, so dev:ui gets `--port 3353` (HARNESS).
     id: 'quickstart-starter', name: 'Quickstart - Start from scratch', videoName: 'QuickstartStarter',
     docPath: 'quickstart', route: '',
-    ideFile: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38,
-    prompt: '',
-    shape: 'doc-terminal' as const,
-    terminalCommand: 'git clone https://github.com/CopilotKit/with-agent-spec.git; cd with-agent-spec; pnpm install; pnpm dev',
-    terminalCwd: 'qa-scratch/quickstart-starter',
-    terminalTimeoutMs: 360_000,
+    ideFile: 'qa-scratch/quickstart-starter/with-agent-spec/src/app/page.tsx', startLine: 595, endLine: 635,
+    generated: true, // cloned by ci/quickstart-starter.sh
+    prompt: 'Can you tell me a joke?',
+    devServer: {
+      cwd: 'qa-scratch/quickstart-starter/with-agent-spec',
+      command: 'pnpm',
+      args: ['dev'],
+      originUrl: 'http://localhost:3353',
+      readyPattern: /Ready in/,
+      readyTimeoutMs: 300_000,
+      warmTimeoutMs: 180_000,
+      settleMs: 3000,
+    },
   },
   ...PAGES_A,
   ...PAGES_B,

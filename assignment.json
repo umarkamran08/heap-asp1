@@ -402,7 +402,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "N/A",
    "findings": [],
    "block": null,
    "review": {
@@ -413,7 +413,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
+    "Note: the page has no code for Agent Spec (\"Not available for agent-spec yet\")."
    ],
    "links": []
   },
