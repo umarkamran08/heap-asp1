@@ -9,6 +9,7 @@ import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notep
 import { clickTaskbarApp, ensureOverlays, waitForHydration } from '../core/overlays/taskbar';
 import { checkpoint, describe, logAction, mark, probeText, surfaceContent, tracked } from '../core/timeline';
 import { voiceGate } from '../core/voice';
+import { beforeNotepad, isFlowV2 } from '../core/finding-flow';
 import { isFast } from '../core/fast';
 import { SELECTORS } from '../config/selectors.config';
 import { registerDocEvidence } from '../core/doc-evidence';
@@ -345,6 +346,7 @@ export async function writeFinding(page: Page, id: string, config?: PageRecordCo
     return;
   }
   // The doc highlight now runs in the doc step, before the IDE (core/doc-evidence, registered below).
+  await beforeNotepad(page); // v2 finding flow only (AUTORECORDER §2c): a server's error terminal before the note
   await voiceGate('notepad');
   mark('notepad');
   await openNotepad(page, `finding-${id}.txt`);
@@ -778,6 +780,8 @@ async function sendAndAwaitRun(page: Page, prompt: string, timeoutMs: number): P
     await input.focus().catch(() => {});
     await sleep(1500);
   }
+  // v2 finding flow only (AUTORECORDER §2c): the prompt went out, so the `sent` line can follow.
+  if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
   return runDone;
 }
 
@@ -805,6 +809,8 @@ const a2uiDynamicTake: PageActionHandler = async (page, config, _root, ctx) => {
   const done = await sendAndAwaitRun(page, config.prompt, 180000);
   // The surface finishes rendering after the stream closes: wait until the chat stops changing.
   await waitForQuiet(page, 8000, 60000);
+  // v2 only: the reply has been judged (the chat went quiet), so the `result` line attaches here.
+  if (isFlowV2()) { await voiceGate('result'); mark('result'); }
   const errs = page.getByText(UNABLE_RE);
   const n = await errs.count();
   const quotes: string[] = [];

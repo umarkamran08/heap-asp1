@@ -3,7 +3,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the A2UI page for Agent Spec on React, and there's a real problem on it."
+   "text": "Ok so this is the A2UI page for Agent Spec on React, and umm, there's a real problem on it."
   },
   {
    "at": "evidence",
@@ -15,11 +15,15 @@
   },
   {
    "at": "added",
-   "text": "These files I had to take from the other page, the steps here are empty."
+   "text": "These files I had to take from the other page, umm, the steps here are empty."
   },
   {
    "at": "added#2",
-   "text": "And this part too, I added it."
+   "text": "And this part too, I added it, same reason."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -27,7 +31,7 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for my sales dashboard."
+   "text": "I'm asking for my sales dashboard, umm, which should come back as an A2UI surface in the chat."
   },
   {
    "at": "sent",
@@ -36,6 +40,10 @@
   {
    "at": "result",
    "text": "And no surface at all, it just answers in plain text."
+  },
+  {
+   "at": "server-error",
+   "text": "And the dev server's printing an error too, umm, though that's the usual Next.js one, not the actual cause."
   },
   {
    "at": "notepad",

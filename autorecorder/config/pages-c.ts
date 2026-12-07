@@ -73,7 +73,7 @@ export const PAGES_C = [
     prompt: 'Send an email to bob@example.com saying the invoice is paid.',
   },
   {
-    id: 'webmcp', name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
+    id: 'webmcp', findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
     docPath: 'webmcp', route: 'webmcp',
     ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 35,
     extraTabs: [{ filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 }],

@@ -113,7 +113,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui', name: 'Generative UI - A2UI', videoName: 'A2UI',
+    id: 'a2ui', findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
     docPath: 'generative-ui/a2ui', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 26,
     extraTabs: [{ filePath: 'frontend/app/declarative-gen-ui/a2ui/catalog.ts', startLine: 1, endLine: 22 }, QUICKSTART_AGENT],

@@ -3,11 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the WebMCP page for Agent Spec on React, and it's not working."
+   "text": "Ok, the WebMCP page for Agent Spec on React, and umm, it's not working, this is the tool registration it shows."
   },
   {
    "at": "ide",
    "text": "Here's the project, the tool registration is straight from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it's using."
   },
   {
    "at": "demo",
@@ -15,11 +19,15 @@
   },
   {
    "at": "action",
-   "text": "Asking about my orders."
+   "text": "Asking about my orders, so, umm, it should go and use the search orders tool for that."
   },
   {
    "at": "sent",
    "text": "Hmm, give it a moment."
+  },
+  {
+   "at": "waiting",
+   "text": "Still thinking."
   },
   {
    "at": "result",
