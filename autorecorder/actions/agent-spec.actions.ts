@@ -774,14 +774,14 @@ async function sendAndAwaitRun(page: Page, prompt: string, timeoutMs: number): P
   for (let i = 0; i < 8; i++) {
     await page.keyboard.press('Enter');
     logAction('key', 'Enter');
+    // v2 finding flow only (AUTORECORDER §2c): the prompt went out with the first Enter, so `sent` is marked here.
+    if (i === 0 && isFlowV2()) { await voiceGate('sent'); mark('sent'); }
     await sleep(2500);
     const left = (await input.inputValue().catch(() => '')).trim();
     if (!left) break;
     await input.focus().catch(() => {});
     await sleep(1500);
   }
-  // v2 finding flow only (AUTORECORDER §2c): the prompt went out, so the `sent` line can follow.
-  if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
   return runDone;
 }
 
