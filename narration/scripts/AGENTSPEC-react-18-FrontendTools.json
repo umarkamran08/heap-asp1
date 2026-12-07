@@ -30,6 +30,10 @@
    "text": "I'm asking it to make the background a blue gradient, so it should call the change background tool."
   },
   {
+   "at": "+",
+   "text": "Typing that in, and sending."
+  },
+  {
    "at": "sent",
    "text": "Alright, let's wait a bit."
   },

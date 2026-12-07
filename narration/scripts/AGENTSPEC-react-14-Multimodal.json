@@ -30,6 +30,10 @@
    "text": "And then I'm asking what's in it, umm, it should describe the image."
   },
   {
+   "at": "+",
+   "text": "Just typing the question and sending it, umm, now."
+  },
+  {
    "at": "sent",
    "text": "It's processing, one sec."
   },

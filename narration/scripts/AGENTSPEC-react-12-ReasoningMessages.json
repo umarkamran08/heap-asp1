@@ -18,6 +18,10 @@
    "text": "Same with this bit, it's not on the page either."
   },
   {
+   "at": "+",
+   "text": "Probably the Agent Spec part, umm, but I followed it as written."
+  },
+  {
    "at": "versions",
    "text": "And these are the versions it installed today."
   },
@@ -28,6 +32,10 @@
   {
    "at": "action",
    "text": "I'm giving it a math question and asking it to think step by step, so the reasoning card should show up first."
+  },
+  {
+   "at": "+",
+   "text": "Ok, typing it in and sending it now."
   },
   {
    "at": "sent",

@@ -26,6 +26,10 @@
    "text": "I'm asking for the weather in San Francisco, so the card should fill in with real numbers."
   },
   {
+   "at": "+",
+   "text": "Ok, typing it out and sending."
+  },
+  {
    "at": "sent",
    "text": "Let's see what comes back."
   },
