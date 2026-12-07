@@ -73,7 +73,10 @@ export async function executePageAction(
   rootPath: string,
   ctx: ActionContext,
 ): Promise<void> {
-  if (!config.docOnly) await waitForPageReady(page, { label: config.id });
+  // A page with its own dev server (the Quickstart starter on :3353) is another app: waitForPageReady
+  // warms PROJECT.frontendUrl's /api/copilotkit from the page, a cross-origin request to :3350 that
+  // only fails (CORS) and fails the take. Its own action waits for the chat instead.
+  if (!config.docOnly && !config.devServer) await waitForPageReady(page, { label: config.id });
 
   const handler = ACTION_MAP[config.id] ?? runStandardAction;
   await handler(page, config, rootPath, ctx);

@@ -372,6 +372,8 @@ function withFinding(handler: PageActionHandler): PageActionHandler {
  */
 const STARTER_REPLY = '[data-testid="copilot-assistant-message"]';
 export const runStarterAction: PageActionHandler = async (page, config) => {
+  await page.locator('textarea').first().waitFor({ state: 'visible', timeout: 60000 });
+  await sleep(1500);
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000, messageSelector: STARTER_REPLY });
   await waitForAgentResponseCompletion(page, 2500, msgCount, STARTER_REPLY);
   void checkpoint('reply', 'agent reply rendered', () => probeText(page.locator(STARTER_REPLY).last()));
