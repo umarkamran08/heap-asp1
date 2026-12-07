@@ -1930,7 +1930,8 @@
      "loom": "https://www.loom.com/share/7588174ea2b441579ea7c7b2cd1127ef",
      "filmed": "2026-12-06"
     }
-   ]
+   ],
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   },
   {
    "id": "wayflow",
@@ -1960,7 +1961,8 @@
      "loom": "https://www.loom.com/share/ca943d822f5d4733b9a9123692045cdb",
      "filmed": "2026-12-06"
     }
-   ]
+   ],
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   },
   {
    "id": "subagents",
