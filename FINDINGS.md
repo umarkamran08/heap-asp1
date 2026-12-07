@@ -17,7 +17,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **Dev blockers**
 
 **#4 Tools registered in the browser or injected by the runtime never reach the Agent Spec agent.**
-- **Doc:** Frontend Tools: "The agent can then call it like any other tool and your frontend runs it in the browser." A2UI: "it enables A2UI and it injects the A2UI tool into your agent." Components and surfaces: "Your agent must pass the run's tools and context to its model". No page gives an Agent Spec `ClientTool` for these tools (only HITL Overview says a browser tool must be one), and most carry "Not available for agent-spec yet" with the main snippet empty (Components as Tools "Pass the schema and your component to useComponent:", Dynamic Schema definitions / renderers / catalog / provider, MCP Apps "Add your MCP server to mcpApps.servers on CopilotRuntime:", Open Generative UI runtime and page).
+- **Doc:** Frontend Tools: "The agent can then call it like any other tool and your frontend runs it in the browser." A2UI: "it enables A2UI and it injects the A2UI tool into your agent." Components and surfaces: "Your agent must pass the run's tools and context to its model". Frontend Tools and Components as Tools never say to declare the tool as an Agent Spec `ClientTool` (only HITL Overview and the LangGraph / WayFlow pages mention `ClientTool`; that path is untested here). Most pages carry "Not available for agent-spec yet" with the main snippet empty (Components as Tools "Pass the schema and your component to useComponent:", Dynamic Schema definitions / renderers / catalog / provider, MCP Apps "Add your MCP server to mcpApps.servers on CopilotRuntime:", Open Generative UI runtime and page); the frontend code for those steps is only on the linked Built-in Agent page, so the failure is the backend. Components and surfaces' Markdown mode adds no `render_ui` tool: it needs the run's context entries in the agent's prompt, and those never reach the Agent Spec agent either (#9).
 - **Result:** the agent replies in text; no tool is called, nothing renders. Observed 2026-12-02: a run to the quickstart agent with a `change_background` entry in `tools`, asked to use it or "say exactly NO TOOL", answered "NO TOOL" (the adapter never reads `RunAgentInput.tools`); with a `ClientTool` on the docs' model, the 400 of #3 applies. Already reported by the QA team on every page here except A2UI (no team row).
 
 ### [Reasoning](https://docs.copilotkit.ai/agent-spec/generative-ui/reasoning) · [Reasoning Messages](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/reasoning-messages)
@@ -25,7 +25,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **Dev blockers**
 
 **#6 No reasoning card: the Agent Spec adapter emits no reasoning events.**
-- **Doc:** "when a `REASONING_MESSAGE_*` event arrives from the agent, the chat renders it inline". Reasoning: "Not available for agent-spec yet", its `page.tsx` / `reasoning-block.tsx` tabs are empty.
+- **Doc:** "when a `REASONING_MESSAGE_*` event arrives from the agent, the chat renders it inline". Reasoning: "Not available for agent-spec yet", its `page.tsx` / `reasoning-block.tsx` tabs are empty (that code is only on the linked Built-in Agent page; the failure is the adapter).
 - **Result (expected):** only the final answer, no "Thinking…" card. Already reported by the QA team.
 
 ### [Multimodal Attachments](https://docs.copilotkit.ai/agent-spec/multimodal-attachments)
@@ -98,7 +98,7 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **#15 `searchOrders` is never defined.**
 - **Doc:** `const orders = await searchOrders(status);` with no definition or import on the page (harness stub). The tool also never reaches the agent (#4). The `DeleteOrder.tsx` snippet added on 2026-12-04 ("Keep one tool private") calls an undefined `deleteOrder` the same way (harness stub).
-- **Result (expected):** the agent never calls `searchOrders`. Already reported by the QA team ("Search Orders Missing").
+- **Result (expected):** our own Agent Spec agent never calls `searchOrders`. Only this own-agent path was shown; the page's browser-agent path (`document.modelContext`, Chrome's Model Context Tool Inspector) was not tested. Already reported by the QA team ("Search Orders Missing").
 
 ### [Components and surfaces](https://docs.copilotkit.ai/agent-spec/generative-ui/components)
 
@@ -112,13 +112,13 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **Dev blockers**
 
 **#22 Renderers and catalog steps empty; no Agent Spec agent owns `display_flight`.**
-- **Doc:** "Not available for agent-spec yet"; "Your agent owns the tool" with no Agent Spec agent.
+- **Doc:** "Not available for agent-spec yet"; the renderers and catalog code is only on the linked Built-in Agent page; "Your agent owns the tool" with no Agent Spec agent.
 - **Result (expected):** no flight card. Already reported by the QA team ("Missing Code").
 
 ### Minor notes (other pages)
 - #3 [HITL Overview](https://docs.copilotkit.ai/agent-spec/human-in-the-loop) / [Tool Call Rendering](https://docs.copilotkit.ai/agent-spec/generative-ui/tool-rendering): the docs' model `gpt-6-luna` (quickstart `OPENAI_MODEL`, Tool Call Rendering `agent.py`) rejects every run with a tool: OpenAI 400 "Function tools with reasoning_effort are not supported for gpt-6-luna in /v1/chat/completions" (both runtimes; the adapter never sets `reasoning_effort`). Owner decision 2026-12-03 (QA-RULES §7 style): both agents run on `gpt-4o-mini` (`FIX:` line); HITL Overview then works (the option buttons render and the choice reaches the agent, CI run 47104767628).
 - #3 HITL Overview never shows the `Agent` its `ClientTool` goes into ("Add `offer_options_tool` to the `tools` list of your `Agent`"); harness: `backend/page_hitl/agent.py` (`ADDED:`, the quickstart's agent plus the tool). The doc's option buttons are unstyled `<button>`s, so the two names render run together as plain text.
-- #18 [LangGraph](https://docs.copilotkit.ai/agent-spec/langgraph) / [WayFlow](https://docs.copilotkit.ai/agent-spec/wayflow): `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`, the quickstart's agent); the UI step only says "make sure your agent runs on port 8000".
+- #18 [LangGraph](https://docs.copilotkit.ai/agent-spec/langgraph) / [WayFlow](https://docs.copilotkit.ai/agent-spec/wayflow): `backend/app.py` reads your own `agent.json` (listed as a prerequisite, the page links the quickstart to create one; harness: `backend/make_agent_json.py`, `ADDED:`); the UI step only says "make sure your agent runs on port 8000".
 - #19 [Headless Threads](https://docs.copilotkit.ai/agent-spec/headless-threads): Next.js 16 (`cacheComponents`, the create-next-app default) reports "Next.js encountered the unstable value require('node:crypto').randomUUID() in a Client Component"; `agent` and `verifyAppSession` are used but never defined. Kept visible (no Suspense wrapper).
 - #20 [CopilotChat](https://docs.copilotkit.ai/agent-spec/prebuilt-components/chat), [CopilotSidebar](https://docs.copilotkit.ai/agent-spec/prebuilt-components/sidebar), [CopilotPopup](https://docs.copilotkit.ai/agent-spec/prebuilt-components/popup), [CSS](https://docs.copilotkit.ai/agent-spec/custom-look-and-feel/css), [Voice](https://docs.copilotkit.ai/agent-spec/voice), [Programmatic Control](https://docs.copilotkit.ai/agent-spec/programmatic-control): "Not available for agent-spec yet" and the code-example tabs are empty; the code is on the Built-in Agent page the banner links to and runs on the Agent Spec agent (Voice: that page's runtime uses `createBuiltInAgent`, swapped for the Agent Spec agent).
 - #21 [Open, close, and feedback](https://docs.copilotkit.ai/agent-spec/prebuilt-components/chat-controls): `analytics` is used in the feedback handlers but never defined (harness stub).

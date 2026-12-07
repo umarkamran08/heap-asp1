@@ -148,8 +148,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-01-Quickstart",
-     "loom": "https://www.loom.com/share/d41f73d87e5d40c0b75019d3d877c72b",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/a5e3990f9a5c4707b5e7421cb0defc92",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -180,9 +180,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-02-QuickstartStarter",
-     "loom": "https://www.loom.com/share/474339f54226429d9de1fb1aeb3d8b84",
+     "loom": "https://www.loom.com/share/02fbcef6c2d24af6a5e6940888ad847b",
      "narration": null,
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-07"
     }
    ]
   },
@@ -280,8 +280,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-06-ChatControls",
-     "loom": "https://www.loom.com/share/27c65a5d66eb47329697ce9295e6556b",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/394cda02550f47098a426a6d5c9be71e",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -333,8 +333,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-08-CSS",
-     "loom": "https://www.loom.com/share/fdf3d3c9bfed4b94a575e9dc1e6f77aa",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/64d2936881a24abab2b975b039289e7c",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -361,8 +361,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-09-Slots",
-     "loom": "https://www.loom.com/share/71c7ccea548d4de2b7b0dc09792a7451",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/e7f3fbd762a6424c985831ea271588a3",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -389,8 +389,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-10-Markdown",
-     "loom": "https://www.loom.com/share/97c73f2269e84d11abfa3641f633583d",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/16f660a55e8d494cbb157f8bac406f98",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -444,9 +444,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-12-ReasoningMessages",
-     "loom": "https://www.loom.com/share/e8682de2393c4236b4b38809c0ba3124",
+     "loom": "https://www.loom.com/share/332d2e2166254cc38ae33c506f06ff89",
      "narration": "narration/scripts/AGENTSPEC-react-12-ReasoningMessages.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -479,15 +479,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: no reasoning card shows; the page says \"Not available for agent-spec yet\" and the adapter emits no reasoning events."
+    "Issue: no reasoning card shows; the page.tsx / reasoning-block.tsx code is only on the linked Built-in Agent page, and the Agent Spec adapter emits no reasoning events."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-13-Reasoning",
-     "loom": "https://www.loom.com/share/6bfb1b61901b4c6d934e66ffc1206ac3",
+     "loom": "https://www.loom.com/share/8bdfd3438f8147bc8a4087d4b1ad4d86",
      "narration": "narration/scripts/AGENTSPEC-react-13-Reasoning.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -503,7 +503,7 @@
      },
      {
       "text": "Replace ReasoningBlock with your own component.",
-      "caption": "page.tsx / reasoning-block.tsx tabs empty (FINDINGS.md #6)"
+      "caption": "page.tsx / reasoning-block.tsx tabs empty, code only on the Built-in Agent page (FINDINGS.md #6)"
      }
     ],
     "note": [
@@ -540,9 +540,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-14-Multimodal",
-     "loom": "https://www.loom.com/share/5a1dd8bada0c484ca4966c6883b486ba",
+     "loom": "https://www.loom.com/share/e3544a9daed94872b540a6a67ef3515b",
      "narration": "narration/scripts/AGENTSPEC-react-14-Multimodal.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -600,8 +600,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-16-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/0703d64d903c451bac85f8410cd76c30",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/55d9235db9e14ff8b5db37371fb71f5a",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -632,8 +632,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-17-HeadlessThreads",
-     "loom": "https://www.loom.com/share/f48fa9367cff42faae25f26ecf39c2b6",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/245ac8eeac694ba38613df0a4d5a5e09",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -658,15 +658,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: the background never changes; the page gives no Agent Spec ClientTool, and the adapter does not forward browser tools."
+    "Issue: the background never changes; the useFrontendTool code is only on the linked Built-in Agent page, and the page never says to declare the tool as an Agent Spec ClientTool (that path is untested here)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-18-FrontendTools",
-     "loom": "https://www.loom.com/share/ec1dd1f6456a4faf9545403bc4973f03",
+     "loom": "https://www.loom.com/share/2e3db93b03724ca2ab3d6575e4127a2e",
      "narration": "narration/scripts/AGENTSPEC-react-18-FrontendTools.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -674,7 +674,8 @@
     "note": [
      "page says the agent calls the frontend tool and the background changes",
      "asked for a blue gradient background",
-     "nothing changes, agent only replies in text"
+     "nothing changes, agent only replies in text",
+     "page never says to declare the tool as a clienttool"
     ]
    }
   },
@@ -699,15 +700,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: incomplete code (the useComponent snippet is empty); no chart renders, the tool never reaches the agent."
+    "Issue: no chart renders; the useComponent code is only on the linked Built-in Agent page, and the page never says to declare the tool as an Agent Spec ClientTool (that path is untested here)."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-19-ComponentsAsTools",
-     "loom": "https://www.loom.com/share/f4aa791a50d14667bf4e96fa54d38fdf",
+     "loom": "https://www.loom.com/share/7617f6f89b51409b81f802cf16abe766",
      "narration": "narration/scripts/AGENTSPEC-react-19-ComponentsAsTools.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -723,7 +724,7 @@
      },
      {
       "text": "Pass the schema and your component to useComponent:",
-      "caption": "The useComponent step is empty (FINDINGS.md #4)"
+      "caption": "The useComponent step is empty here, code only on the Built-in Agent page (FINDINGS.md #4)"
      }
     ],
     "note": [
@@ -762,9 +763,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-20-ToolRendering",
-     "loom": "https://www.loom.com/share/a776d54d72b64341a1dfa862fefa69bf",
+     "loom": "https://www.loom.com/share/4b1624e204ad444cb0d7473c7fe6eeab",
      "narration": "narration/scripts/AGENTSPEC-react-20-ToolRendering.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -803,9 +804,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-21-StateRendering",
-     "loom": "https://www.loom.com/share/8318714d704b452fbacd688fea957cc2",
+     "loom": "https://www.loom.com/share/0c2676f88f564da4954b01001075b799",
      "narration": "narration/scripts/AGENTSPEC-react-21-StateRendering.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -859,9 +860,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-22-Components",
-     "loom": "https://www.loom.com/share/2896123e27474daba2671919c924d292",
+     "loom": "https://www.loom.com/share/771b77c5e69b4e59a32ad287b85ea907",
      "narration": "narration/scripts/AGENTSPEC-react-22-Components.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -900,9 +901,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/dca8c24e03ab4deb894369fb2b9b3d9e",
+     "loom": "https://www.loom.com/share/ee2dcb714646479b95efebd378b55319",
      "narration": "narration/scripts/AGENTSPEC-react-23-ComponentsSurfaces.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -941,9 +942,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-24-ComponentsCatalogs",
-     "loom": "https://www.loom.com/share/27aa38c9bc504a549b929c1fb0b2a779",
+     "loom": "https://www.loom.com/share/3143b5fbef4042ac8a0099b6ee03d28d",
      "narration": "narration/scripts/AGENTSPEC-react-24-ComponentsCatalogs.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -982,9 +983,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-25-ComponentsStandardCatalog",
-     "loom": "https://www.loom.com/share/969e220f2b4e463b9c30985a4bc1836a",
+     "loom": "https://www.loom.com/share/df126e0877194d208361b5c7e74cfa0a",
      "narration": "narration/scripts/AGENTSPEC-react-25-ComponentsStandardCatalog.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1023,9 +1024,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-26-ComponentsStateActions",
-     "loom": "https://www.loom.com/share/94fe6c9e19aa46be89f5811b448e3ab0",
+     "loom": "https://www.loom.com/share/4dfcaa66ff7145bea6422b3b1f3c766c",
      "narration": "narration/scripts/AGENTSPEC-react-26-ComponentsStateActions.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1064,9 +1065,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-27-ComponentsTheming",
-     "loom": "https://www.loom.com/share/dfcee049349b469b8b808bd7e538e012",
+     "loom": "https://www.loom.com/share/1eb27706969547c9a6b0bf72e715ac0b",
      "narration": "narration/scripts/AGENTSPEC-react-27-ComponentsTheming.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1105,9 +1106,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-28-ComponentsTransports",
-     "loom": "https://www.loom.com/share/5c7a0b75755245ad91b39ee7dd9e8fbc",
+     "loom": "https://www.loom.com/share/5056517d452c4faf9f6cee6118459491",
      "narration": "narration/scripts/AGENTSPEC-react-28-ComponentsTransports.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1140,15 +1141,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: not working; the render tool never reaches the Agent Spec agent, so no surface renders."
+    "Issue: not working; markdown mode needs the run's context entries in the agent's prompt, and they never reach the Agent Spec agent, so no surface renders."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-29-ComponentsMarkdownMode",
-     "loom": "https://www.loom.com/share/2833e7709edd44e9a16bb63fa865489b",
+     "loom": "https://www.loom.com/share/cb7adcb956914973af316cd47bbf1177",
      "narration": "narration/scripts/AGENTSPEC-react-29-ComponentsMarkdownMode.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1187,9 +1188,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-30-ComponentsFromA2UI",
-     "loom": "https://www.loom.com/share/3c3423ca7f844c8b94d86a1975905639",
+     "loom": "https://www.loom.com/share/703d37bce41641a8a45271b174862f13",
      "narration": "narration/scripts/AGENTSPEC-react-30-ComponentsFromA2UI.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1228,9 +1229,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-31-A2UI",
-     "loom": "https://www.loom.com/share/73494633fe504801a122c480f1573572",
+     "loom": "https://www.loom.com/share/761e2e17b41b4bc7a985d3082f711c99",
      "narration": "narration/scripts/AGENTSPEC-react-31-A2UI.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1271,15 +1272,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: missing code (definitions, renderers, catalog and provider steps are empty); no surface renders."
+    "Issue: no surface renders; the definitions, renderers, catalog and provider code is only on the linked Built-in Agent page, and the injected A2UI tool never reaches the Agent Spec agent."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-32-A2UIDynamicSchema",
-     "loom": "https://www.loom.com/share/d5a3910a877749279a57e70f317cb682",
+     "loom": "https://www.loom.com/share/f476666be0d948258ec60d845cdf9867",
      "narration": "narration/scripts/AGENTSPEC-react-32-A2UIDynamicSchema.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1291,15 +1292,15 @@
      },
      {
       "text": "Each entry pairs a Zod prop schema with a description.",
-      "caption": "Definitions step empty (FINDINGS.md #4)"
+      "caption": "Definitions step empty, code only on the Built-in Agent page (FINDINGS.md #4)"
      },
      {
       "text": "Every key in myDefinitions must have a matching renderer.",
-      "caption": "Renderers step empty (FINDINGS.md #4)"
+      "caption": "Renderers step empty, code only on the Built-in Agent page (FINDINGS.md #4)"
      },
      {
       "text": "is all the frontend needs",
-      "caption": "Provider step empty (FINDINGS.md #4)"
+      "caption": "Provider step empty, code only on the Built-in Agent page (FINDINGS.md #4)"
      }
     ],
     "note": [
@@ -1330,15 +1331,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: missing code (renderers and catalog empty, no Agent Spec agent owning display_flight); no flight card."
+    "Issue: no flight card; the renderers and catalog code is only on the linked Built-in Agent page, and no Agent Spec agent owns display_flight."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-33-A2UIFixedSchema",
-     "loom": "https://www.loom.com/share/7e03889a05ab45c59b8303f8c9113b8f",
+     "loom": "https://www.loom.com/share/894b6084f3b54abf96544226f2a5b348",
      "narration": "narration/scripts/AGENTSPEC-react-33-A2UIFixedSchema.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1350,11 +1351,11 @@
      },
      {
       "text": "TypeScript enforces that the renderer map's keys and prop shapes match the definitions exactly",
-      "caption": "Renderers step empty (FINDINGS.md #22)"
+      "caption": "Renderers step empty, code only on the Built-in Agent page (FINDINGS.md #22)"
      },
      {
       "text": "merges the custom renderers with CopilotKit's built-ins",
-      "caption": "Catalog step empty (FINDINGS.md #22)"
+      "caption": "Catalog step empty, code only on the Built-in Agent page (FINDINGS.md #22)"
      },
      {
       "text": "Your agent owns the tool in the fixed-schema approach.",
@@ -1395,9 +1396,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-34-JsonRender",
-     "loom": "https://www.loom.com/share/a133595b74cf4996bd9d91509e097b0a",
+     "loom": "https://www.loom.com/share/f90d9153df3640bea63c7697eb2fce01",
      "narration": "narration/scripts/AGENTSPEC-react-34-JsonRender.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1451,9 +1452,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-35-Hashbrown",
-     "loom": "https://www.loom.com/share/0d8fc251ab014710b5e8ecc585b64d35",
+     "loom": "https://www.loom.com/share/295199757d34411cb109f52af90f3753",
      "narration": "narration/scripts/AGENTSPEC-react-35-Hashbrown.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1492,9 +1493,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-36-McpApps",
-     "loom": "https://www.loom.com/share/08a0109f37c34f24b607524504dc01dd",
+     "loom": "https://www.loom.com/share/5b782f817d4a4453bfccbb80b7191bb8",
      "narration": "narration/scripts/AGENTSPEC-react-36-McpApps.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1527,15 +1528,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: missing code (runtime and page samples empty); no generated UI renders."
+    "Issue: no generated UI renders; the runtime and page code is only on the linked Built-in Agent page, and generateSandboxedUi never reaches the Agent Spec agent."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-37-OpenGenerativeUI",
-     "loom": "https://www.loom.com/share/fb70154e2936429da27680402196b0a7",
+     "loom": "https://www.loom.com/share/737f2f398d384dd591e1781229323577",
      "narration": "narration/scripts/AGENTSPEC-react-37-OpenGenerativeUI.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1547,11 +1548,11 @@
      },
      {
       "text": "Set openGenerativeUI on your CopilotRuntime. List the agents that can generate UI:",
-      "caption": "Runtime sample empty (FINDINGS.md #4)"
+      "caption": "Runtime sample empty, code only on the Built-in Agent page (FINDINGS.md #4)"
      },
      {
       "text": "Wrap your app in CopilotKit and render",
-      "caption": "Page sample empty (FINDINGS.md #4)"
+      "caption": "Page sample empty, code only on the Built-in Agent page (FINDINGS.md #4)"
      }
     ],
     "note": [
@@ -1588,9 +1589,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-38-SharedState",
-     "loom": "https://www.loom.com/share/0b73ac20535e4b9fa8af4c9c0524c40b",
+     "loom": "https://www.loom.com/share/2afa102f45224d70bfc433daf83cb8c3",
      "narration": "narration/scripts/AGENTSPEC-react-38-SharedState.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1643,8 +1644,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-39-RenderAgentState",
-     "loom": "https://www.loom.com/share/5c8d23351c7e4c58b69413977df31daf",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/1b1d8f60c94a46249e6c565e8c7a7026",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -1725,8 +1726,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-42-HumanInTheLoop",
-     "loom": "https://www.loom.com/share/19dae89fc29741709a11d667bba53ebd",
-     "filmed": "2026-12-04"
+     "loom": "https://www.loom.com/share/c13e6570020741a2b1995e1b14ebbd0b",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -1757,9 +1758,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-43-UseInterrupt",
-     "loom": "https://www.loom.com/share/7be34dd06d294eae96eda016cf853e1e",
+     "loom": "https://www.loom.com/share/355a7ca9871b438fb47cec0d075366fa",
      "narration": "narration/scripts/AGENTSPEC-react-43-UseInterrupt.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1835,9 +1836,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-45-GovernedActions",
-     "loom": "https://www.loom.com/share/65c48ffa4e5f43ebbda76d53c10468e1",
+     "loom": "https://www.loom.com/share/ec992d2ea37c458d8cc3d598b4e0767d",
      "narration": "narration/scripts/AGENTSPEC-react-45-GovernedActions.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1880,15 +1881,15 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: searchOrders is never defined; the agent never calls the tool."
+    "Issue: searchOrders is never defined; only the own-agent path was shown (our Agent Spec agent never calls the tool), the browser-agent WebMCP path was not tested."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-react-46-WebMCP",
-     "loom": "https://www.loom.com/share/16ad6f7377ca49d1b777075c0c587912",
+     "loom": "https://www.loom.com/share/4bb330a7810e4a51a0ecdf865283c8e4",
      "narration": "narration/scripts/AGENTSPEC-react-46-WebMCP.json",
-     "filmed": "2026-12-04"
+     "filmed": "2026-12-06"
     }
    ],
    "finding": {
@@ -1896,7 +1897,8 @@
     "note": [
      "page registers a searchorders tool",
      "searchorders function is never given",
-     "agent never calls it"
+     "asked our own agent, it never calls it",
+     "browser agent webmcp path not tested"
     ]
    }
   },
@@ -1925,8 +1927,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-47-LangGraphRuntime",
-     "loom": "https://www.loom.com/share/4e2009e6ef0c45afae4fd729fce4ca51",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/7588174ea2b441579ea7c7b2cd1127ef",
+     "filmed": "2026-12-06"
     }
    ]
   },
@@ -1955,8 +1957,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-48-WayFlowRuntime",
-     "loom": "https://www.loom.com/share/89235d108b954c9582331c955b7b0629",
-     "filmed": "2026-12-03"
+     "loom": "https://www.loom.com/share/ca943d822f5d4733b9a9123692045cdb",
+     "filmed": "2026-12-06"
     }
    ]
   },
