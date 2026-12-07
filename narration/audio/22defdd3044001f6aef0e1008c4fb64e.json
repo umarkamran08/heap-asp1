@@ -1,0 +1,9 @@
+{
+ "text": "Alright, this is tool call rendering for Agent Spec on React, and the page says ask for the weather and a weather card renders with the temperature.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.381,
+ "file": "22defdd3044001f6aef0e1008c4fb64e.mp3",
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "at": "doc"
+}

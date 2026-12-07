@@ -1,0 +1,9 @@
+{
+ "text": "These are the versions it's running on.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.554,
+ "file": "aa626ad024f272ff74c888c50735ee2f.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "versions"
+}

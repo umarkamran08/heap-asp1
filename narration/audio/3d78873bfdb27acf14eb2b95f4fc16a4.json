@@ -1,0 +1,9 @@
+{
+ "text": "Alright, this is the reasoning messages page for Agent Spec on React, and it says the custom header shows thinking, then thought for a few seconds.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.17,
+ "file": "3d78873bfdb27acf14eb2b95f4fc16a4.mp3",
+ "clip": "AGENTSPEC-react-12-ReasoningMessages",
+ "at": "doc"
+}

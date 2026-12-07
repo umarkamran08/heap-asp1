@@ -1,0 +1,9 @@
+{
+ "text": "Ok, multimodal attachments for Agent Spec on React, and umm, the page says the AI can see the file you attach and respond to it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.681,
+ "file": "ead6e06429a68c6486d137d09b8ab702.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "doc"
+}

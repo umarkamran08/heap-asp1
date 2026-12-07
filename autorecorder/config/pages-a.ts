@@ -77,7 +77,7 @@ export const PAGES_A = [
     prompt: 'What is the weather in Tokyo?',
   },
   {
-    id: 'reasoning-messages', name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
+    id: 'reasoning-messages', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
     docPath: 'custom-look-and-feel/reasoning-messages', route: 'reasoning-custom',
     ideFile: 'frontend/app/reasoning-custom/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [QUICKSTART_TAB],
@@ -95,7 +95,7 @@ export const PAGES_A = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'multimodal', name: 'Multimodal Attachments', videoName: 'Multimodal',
+    id: 'multimodal', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Multimodal Attachments', videoName: 'Multimodal',
     docPath: 'multimodal-attachments', route: 'multimodal',
     ideFile: 'frontend/app/multimodal/page.tsx', startLine: 1, endLine: 18,
     extraTabs: [QUICKSTART_TAB],
@@ -135,7 +135,7 @@ export const PAGES_A = [
     prompt: 'Say hi in five words.',
   },
   {
-    id: 'frontend-tools', name: 'App Control - Frontend Tools', videoName: 'FrontendTools',
+    id: 'frontend-tools', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'App Control - Frontend Tools', videoName: 'FrontendTools',
     docPath: 'frontend-tools', route: 'frontend-tools',
     ideFile: 'frontend/app/frontend-tools/page.tsx', startLine: 1, endLine: 48,
     extraTabs: [QUICKSTART_TAB],

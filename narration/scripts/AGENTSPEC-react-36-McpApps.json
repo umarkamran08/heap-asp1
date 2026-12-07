@@ -3,7 +3,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, MCP apps page, Agent Spec on React, and I'm reporting a problem."
+   "text": "Ok, MCP apps page, Agent Spec on React, and the page says the MCP app renders inline, right in the chat."
   },
   {
    "at": "ide",
@@ -11,7 +11,11 @@
   },
   {
    "at": "added",
-   "text": "This runtime part I added, the page's snippet is empty."
+   "text": "This runtime part I added, umm, the page's snippet for it is empty."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -19,15 +23,19 @@
   },
   {
    "at": "action",
-   "text": "Asking for a flowchart with Excalidraw."
+   "text": "I'm asking for a flowchart with Excalidraw, so the Excalidraw app should open in the chat."
   },
   {
    "at": "sent",
    "text": "Uh, let's wait for it."
   },
   {
+   "at": "waiting",
+   "text": "Still waiting."
+  },
+  {
    "at": "result",
-   "text": "And no app shows up in the chat, uh, just a reply."
+   "text": "And no app shows up in the chat, just a reply."
   },
   {
    "at": "+",

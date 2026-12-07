@@ -1,0 +1,9 @@
+{
+ "text": "Ok, the standard catalog page, Agent Spec on React, and it says the agent can render the built in components like tables and charts.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.52,
+ "file": "e24c5de551ee9cd8f6a7b9f4b9ca76ca.mp3",
+ "clip": "AGENTSPEC-react-25-ComponentsStandardCatalog",
+ "at": "doc"
+}

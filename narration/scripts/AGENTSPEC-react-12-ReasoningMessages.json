@@ -3,19 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the reasoning messages page for Agent Spec on React, and it's not working for me."
+   "text": "Alright, this is the reasoning messages page for Agent Spec on React, and it says the custom header shows thinking, then thought for a few seconds."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the custom header is copied straight from the page."
+   "text": "Here's my project, the custom reasoning header is copied straight from the page."
   },
   {
    "at": "added",
-   "text": "This part I added, the page doesn't show it."
+   "text": "This part I added, umm, the page doesn't show it anywhere."
   },
   {
    "at": "added#2",
-   "text": "Same with this bit, umm, not on the page."
+   "text": "Same with this bit, it's not on the page either."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -23,11 +27,15 @@
   },
   {
    "at": "action",
-   "text": "I'm giving it a math question and asking it to think step by step."
+   "text": "I'm giving it a math question and asking it to think step by step, so the reasoning card should show up first."
   },
   {
    "at": "sent",
    "text": "Ok, it's working on it."
+  },
+  {
+   "at": "waiting",
+   "text": "Still going."
   },
   {
    "at": "result",

@@ -493,6 +493,8 @@ const keyboardSend: PageActionHandler = async (page, config, _root, ctx) => {
   const sentAt = Date.now();
   await page.keyboard.press('Enter');
   logAction('key', 'Enter');
+  // v2 finding flow only (AUTORECORDER §2c): the prompt went out with the Enter, so `sent` is marked here.
+  if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
   const errored = await Promise.race([
     errorBanner(page).waitFor({ state: 'visible', timeout: 180000 }).then(() => true),
     waitForAgentResponseCompletion(page, 2500, before).then(() => false),

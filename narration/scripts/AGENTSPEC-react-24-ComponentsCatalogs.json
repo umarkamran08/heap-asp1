@@ -3,11 +3,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the catalogs page for Agent Spec on React, and I'm reporting an issue."
+   "text": "This is the catalogs page for Agent Spec on React, and it says the agent renders the components from your catalog in the chat."
   },
   {
    "at": "ide",
    "text": "Here's my project, the catalog is straight from the doc."
+  },
+  {
+   "at": "+",
+   "text": "Then the page that wires it up, and the quickstart agent."
+  },
+  {
+   "at": "versions",
+   "text": "And the versions it installed today."
   },
   {
    "at": "demo",
@@ -15,11 +23,15 @@
   },
   {
    "at": "action",
-   "text": "Asking for two shoes as product cards in a grid."
+   "text": "I'm asking for two shoes as product cards in a grid, so the catalog's cards should render."
   },
   {
    "at": "sent",
    "text": "Ok, now we wait."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
   },
   {
    "at": "result",

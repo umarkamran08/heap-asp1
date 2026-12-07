@@ -1,0 +1,9 @@
+{
+ "text": "Alright, theming page, Agent Spec on React, and the page says the agent's components render in the chat with your theme on them.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.941,
+ "file": "e3438651c8c773e29ebe5423b93796f2.mp3",
+ "clip": "AGENTSPEC-react-27-ComponentsTheming",
+ "at": "doc"
+}

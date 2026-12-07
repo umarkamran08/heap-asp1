@@ -3,11 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This one's the transports page for Agent Spec on React, and it's not working."
+   "text": "This one's the transports page for Agent Spec on React, and it says the agent renders the components through the transport you set up."
   },
   {
    "at": "ide",
    "text": "So here's the project, the transport config is from the page."
+  },
+  {
+   "at": "versions",
+   "text": "These are today's versions."
   },
   {
    "at": "demo",
@@ -15,11 +19,15 @@
   },
   {
    "at": "action",
-   "text": "Asking for a card with a seats slider and a price."
+   "text": "I'm asking for a card with a seats slider and a price label, which should render in the chat."
   },
   {
    "at": "sent",
    "text": "Waiting for an answer."
+  },
+  {
+   "at": "waiting",
+   "text": "Still nothing yet."
   },
   {
    "at": "result",

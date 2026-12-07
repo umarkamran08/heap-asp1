@@ -3,11 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is markdown mode, Agent Spec on React, there's an issue here."
+   "text": "Ok so this is markdown mode, Agent Spec on React, and the page says the agent writes the components right into its markdown reply."
   },
   {
    "at": "ide",
    "text": "This is the app with the page's markdown mode setup."
+  },
+  {
+   "at": "versions",
+   "text": "And here are the versions it's on."
   },
   {
    "at": "demo",
@@ -15,11 +19,15 @@
   },
   {
    "at": "action",
-   "text": "Same kind of thing, a card with a seats slider."
+   "text": "Same kind of thing, I'm asking for a card with a seats slider and a price label."
   },
   {
    "at": "sent",
    "text": "Let's see."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, give it a sec."
   },
   {
    "at": "result",

@@ -3,11 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, theming page, Agent Spec on React, and I've got a problem here."
+   "text": "Alright, theming page, Agent Spec on React, and the page says the agent's components render in the chat with your theme on them."
   },
   {
    "at": "ide",
    "text": "This is my app, the theme setup is copied from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed."
   },
   {
    "at": "demo",
@@ -15,15 +19,19 @@
   },
   {
    "at": "action",
-   "text": "Asking for a card with a title and a button."
+   "text": "I'm asking for a card with a title, a short description and a button, so it should come out themed."
   },
   {
    "at": "sent",
    "text": "Ok, it's chewing on it."
   },
   {
+   "at": "waiting",
+   "text": "Umm, still waiting."
+  },
+  {
    "at": "result",
-   "text": "And no themed card, umm, just a plain reply."
+   "text": "And no themed card, just a plain reply."
   },
   {
    "at": "+",

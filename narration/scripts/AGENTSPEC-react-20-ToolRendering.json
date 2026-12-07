@@ -3,11 +3,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is tool call rendering for Agent Spec on React, and I'm reporting a problem here."
+   "text": "Alright, this is tool call rendering for Agent Spec on React, and the page says ask for the weather and a weather card renders with the temperature."
   },
   {
    "at": "ide",
-   "text": "This is my project, the renderers and the agent file are copied from the page."
+   "text": "This is my project, the renderers are copied from the page."
+  },
+  {
+   "at": "+",
+   "text": "Plus the page file and the agent with its get weather tool, umm, also from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And here are the versions it installed."
   },
   {
    "at": "demo",
@@ -15,19 +23,23 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for the weather in San Francisco."
+   "text": "I'm asking for the weather in San Francisco, so the card should fill in with real numbers."
   },
   {
    "at": "sent",
    "text": "Let's see what comes back."
   },
   {
+   "at": "waiting",
+   "text": "Uh, still waiting."
+  },
+  {
    "at": "result",
-   "text": "Ok, the card shows up, but uh, every field is just dashes."
+   "text": "Ok, the card shows up, but every field is just dashes."
   },
   {
    "at": "+",
-   "text": "It never gets the real weather data, please take a look."
+   "text": "The tool returns a plain string and the card parses it as JSON, please take a look."
   }
  ],
  "page": "tool-rendering"

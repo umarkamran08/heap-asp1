@@ -3,7 +3,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the frontend tools page, Agent Spec on React, and it doesn't work as described."
+   "text": "So this one's the frontend tools page, Agent Spec on React, and it says the agent calls your frontend tool and the background changes."
   },
   {
    "at": "ide",
@@ -15,7 +15,11 @@
   },
   {
    "at": "added#2",
-   "text": "And this one too, I had to add it."
+   "text": "And this one too, I had to add it, and the page never says to declare it as a client tool."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it installed today."
   },
   {
    "at": "demo",
@@ -23,11 +27,15 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to make the background a blue gradient."
+   "text": "I'm asking it to make the background a blue gradient, so it should call the change background tool."
   },
   {
    "at": "sent",
    "text": "Alright, let's wait a bit."
+  },
+  {
+   "at": "waiting",
+   "text": "Still thinking about it."
   },
   {
    "at": "result",

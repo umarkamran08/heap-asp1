@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking for two running shoes in the featured products area, with a price and an image each.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.851,
+ "file": "29ae4db1ae547d70649a1418e385fa13.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "action"
+}

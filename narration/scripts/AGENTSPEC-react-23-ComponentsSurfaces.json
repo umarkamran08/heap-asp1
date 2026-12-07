@@ -3,11 +3,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, surfaces page, Agent Spec on React, and this one isn't working either."
+   "text": "Alright, surfaces page, Agent Spec on React, and umm, it says the agent renders these components right into the surfaces on the page."
   },
   {
    "at": "ide",
-   "text": "So this is the app with the page's surfaces code."
+   "text": "So this is the app with the page's surfaces code, nothing changed."
+  },
+  {
+   "at": "+",
+   "text": "And the agent is the one from the quickstart."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions for today."
   },
   {
    "at": "demo",
@@ -15,11 +23,19 @@
   },
   {
    "at": "action",
-   "text": "Asking for two running shoes in the featured products area."
+   "text": "I'm asking for two running shoes in the featured products area, with a price and an image each."
+  },
+  {
+   "at": "+",
+   "text": "It's a longer prompt, umm, so it takes a second to type out."
   },
   {
    "at": "sent",
-   "text": "It's running."
+   "text": "Ok, it's running."
+  },
+  {
+   "at": "waiting",
+   "text": "Still going."
   },
   {
    "at": "result",

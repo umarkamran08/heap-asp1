@@ -17,7 +17,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'tool-rendering', name: 'Generative UI - Tool Call Rendering', videoName: 'ToolRendering',
+    id: 'tool-rendering', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Tool Call Rendering', videoName: 'ToolRendering',
     docPath: 'generative-ui/tool-rendering', route: 'tool-rendering',
     ideFile: 'frontend/app/tool-rendering/tool-renderers.tsx', startLine: 1, endLine: 68,
     extraTabs: [
@@ -49,7 +49,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-surfaces', name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
+    id: 'components-surfaces', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
     docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components-sub/surfaces',
     ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 47,
     extraTabs: [QUICKSTART_AGENT],
@@ -57,7 +57,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-catalogs', name: 'Generative UI - Components: Catalogs', videoName: 'ComponentsCatalogs',
+    id: 'components-catalogs', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Catalogs', videoName: 'ComponentsCatalogs',
     docPath: 'generative-ui/components/catalogs', route: 'generative-ui/components-sub/catalogs',
     ideFile: 'frontend/app/generative-ui/components-sub/catalogs/catalog.tsx', startLine: 1, endLine: 42,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/catalogs/page.tsx', startLine: 1, endLine: 14 }, QUICKSTART_AGENT],
@@ -65,7 +65,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-standard-catalog', name: 'Generative UI - Components: Standard catalog', videoName: 'ComponentsStandardCatalog',
+    id: 'components-standard-catalog', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Standard catalog', videoName: 'ComponentsStandardCatalog',
     docPath: 'generative-ui/components/standard-catalog', route: 'generative-ui/components-sub/standard-catalog',
     ideFile: 'frontend/app/generative-ui/components-sub/standard-catalog/page.tsx', startLine: 1, endLine: 20,
     extraTabs: [QUICKSTART_AGENT],
@@ -81,7 +81,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-theming', name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
+    id: 'components-theming', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
     docPath: 'generative-ui/components/theming', route: 'generative-ui/components-sub/theming',
     ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 1, endLine: 24,
     extraTabs: [QUICKSTART_AGENT],
@@ -89,7 +89,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-transports', name: 'Generative UI - Components: Transports', videoName: 'ComponentsTransports',
+    id: 'components-transports', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Transports', videoName: 'ComponentsTransports',
     docPath: 'generative-ui/components/transports', route: 'generative-ui/components-sub/transports',
     ideFile: 'frontend/app/generative-ui/components-sub/transports/page.tsx', startLine: 1, endLine: 14,
     extraTabs: [QUICKSTART_AGENT],
@@ -97,7 +97,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-markdown-mode', name: 'Generative UI - Components: Markdown mode', videoName: 'ComponentsMarkdownMode',
+    id: 'components-markdown-mode', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Markdown mode', videoName: 'ComponentsMarkdownMode',
     docPath: 'generative-ui/components/markdown-mode', route: 'generative-ui/components-sub/markdown-mode',
     ideFile: 'frontend/app/generative-ui/components-sub/markdown-mode/page.tsx', startLine: 1, endLine: 14,
     extraTabs: [QUICKSTART_AGENT],
@@ -105,7 +105,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-from-a2ui', name: 'Generative UI - Components: Adopt from A2UI', videoName: 'ComponentsFromA2UI',
+    id: 'components-from-a2ui', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Adopt from A2UI', videoName: 'ComponentsFromA2UI',
     docPath: 'generative-ui/components/from-a2ui', route: 'generative-ui/components-sub/from-a2ui',
     ideFile: 'frontend/app/generative-ui/components-sub/from-a2ui/page.tsx', startLine: 1, endLine: 36,
     extraTabs: [QUICKSTART_AGENT],
@@ -160,7 +160,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'mcp-apps', name: 'Generative UI - MCP Apps', videoName: 'McpApps',
+    id: 'mcp-apps', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - MCP Apps', videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps', route: 'mcp-apps',
     ideFile: 'frontend/app/api/copilotkit-mcp-apps/[[...slug]]/route.ts', startLine: 1, endLine: 48,
     extraTabs: [{ filePath: 'frontend/app/mcp-apps/chat.tsx', startLine: 1, endLine: 8 }, QUICKSTART_AGENT],

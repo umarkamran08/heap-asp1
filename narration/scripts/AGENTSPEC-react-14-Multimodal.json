@@ -3,7 +3,7 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, multimodal attachments for Agent Spec on React, there's an issue on this one."
+   "text": "Ok, multimodal attachments for Agent Spec on React, and umm, the page says the AI can see the file you attach and respond to it."
   },
   {
    "at": "ide",
@@ -14,20 +14,32 @@
    "text": "This little bit wasn't on the page, I added it."
   },
   {
+   "at": "versions",
+   "text": "These are the versions it's running on."
+  },
+  {
    "at": "demo",
    "text": "Let's see how it goes."
   },
   {
    "at": "action",
-   "text": "I'm attaching a picture and asking what's in it."
+   "text": "So I'm attaching a picture through the plus button, the way the page shows it."
+  },
+  {
+   "at": "+",
+   "text": "And then I'm asking what's in it, umm, it should describe the image."
   },
   {
    "at": "sent",
-   "text": "It's processing, umm, one sec."
+   "text": "It's processing, one sec."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, still waiting."
   },
   {
    "at": "result",
-   "text": "Hmm, the image uploads fine, but the agent answers like it never got any image."
+   "text": "Ok, the image uploads fine, but the agent answers like it never got any image."
   },
   {
    "at": "+",

@@ -3,11 +3,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the standard catalog page, Agent Spec on React, there's a problem with it."
+   "text": "Ok, the standard catalog page, Agent Spec on React, and it says the agent can render the built in components like tables and charts."
   },
   {
    "at": "ide",
-   "text": "So this is the app, the page's code is in here."
+   "text": "So this is the app, the page's code is in here as is."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it's using."
   },
   {
    "at": "demo",
@@ -15,11 +19,15 @@
   },
   {
    "at": "action",
-   "text": "Asking for a plans table and a bar chart."
+   "text": "I'm asking for a table of three plans and a bar chart of the prices, both from the standard catalog."
   },
   {
    "at": "sent",
    "text": "Alright, it's busy."
+  },
+  {
+   "at": "waiting",
+   "text": "Still on it."
   },
   {
    "at": "result",
