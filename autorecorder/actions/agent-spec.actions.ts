@@ -544,8 +544,16 @@ export const runKeyboardSendAction: PageActionHandler = keyboardSend;
  * marks `error`. Nothing is fixed.
  */
 export const runHashbrownErrorAction: PageActionHandler = async (page, _config, _root, ctx) => {
-  const shown = await page.getByText(/HashBrownRenderMessage is not defined/).first()
-    .waitFor({ state: 'visible', timeout: 30000 }).then(() => true).catch(() => false);
+  // Next's overlay lists two issues and opens on the other one (the Date.now/randomUUID note, FINDINGS
+  // minor): step to the ReferenceError with the overlay's own next arrow, as a reader would.
+  const err = page.getByText(/HashBrownRenderMessage is not defined/).first();
+  let shown = await err.waitFor({ state: 'visible', timeout: 8000 }).then(() => true).catch(() => false);
+  for (let i = 0; i < 3 && !shown; i++) {
+    const next = page.locator('[data-nextjs-dialog-error-next], button[aria-label*="next" i]').first();
+    if (!(await next.isVisible().catch(() => false))) break;
+    await glideClick(page, next);
+    shown = await err.waitFor({ state: 'visible', timeout: 3000 }).then(() => true).catch(() => false);
+  }
   if (!shown) ctx.warn('The ReferenceError text never showed on the page');
   await showBuildError(page, 'ReferenceError: HashBrownRenderMessage is not defined', 6000);
   ctx.fail('The page errors on load: ReferenceError: HashBrownRenderMessage is not defined (app/declarative-hashbrown/chat.tsx).');

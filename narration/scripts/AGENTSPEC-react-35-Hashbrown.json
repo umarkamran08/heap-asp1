@@ -19,7 +19,11 @@
   },
   {
    "at": "demo",
-   "text": "Ok, let's open it."
+   "text": "Ok, let's open it, umm, this is the page route with the chat from the doc."
+  },
+  {
+   "at": "+",
+   "text": "It takes a moment to load, and Next shows its error overlay, so I'll step through the issues it lists until we get to the one from this page's code."
   },
   {
    "at": "build-error",
