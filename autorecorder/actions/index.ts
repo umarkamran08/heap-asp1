@@ -43,7 +43,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'tool-rendering': runPromptOrError, // agent on gpt-4o-mini (FINDINGS #3); stops at a run-error banner if one shows
   'rendering-in-app': runRenderingInAppAction, // harness route with agent="my_agent"
   'headless-threads': runHeadlessThreadsAction,
-  hashbrown: runKeyboardSendAction,
+  hashbrown: runHashbrownErrorAction, // the route 500s on load (ReferenceError), filmed as is
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
   'headless-ui': runKeyboardSendAction,
   slots: runKeyboardSendAction,
