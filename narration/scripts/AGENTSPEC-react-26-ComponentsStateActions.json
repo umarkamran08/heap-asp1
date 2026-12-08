@@ -3,11 +3,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this is state and actions for Agent Spec on React, and it doesn't do what the page says."
+   "text": "So this is state and actions for Agent Spec on React, and the page says the agent renders product cards you can add to a cart."
   },
   {
    "at": "ide",
-   "text": "Here's the project, with the product card and the cart from the page."
+   "text": "Here's the project, the catalog with the product card is straight from the page."
+  },
+  {
+   "at": "+",
+   "text": "Then the page with the cart on it, and the quickstart agent behind it."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions for today."
   },
   {
    "at": "demo",
@@ -15,15 +23,19 @@
   },
   {
    "at": "action",
-   "text": "Asking for two product cards I can add to the cart."
+   "text": "I'm asking for two product cards, a runner and a trail shoe, so they should show up with an add to cart button."
+  },
+  {
+   "at": "+",
+   "text": "Typing it in, then sending."
   },
   {
    "at": "sent",
-   "text": "Let's give it a few seconds."
+   "text": "Ok, let's give it a few seconds."
   },
   {
-   "at": "error",
-   "text": "So no product cards show up, and the cart never fills."
+   "at": "result",
+   "text": "So no product cards show up, umm, the agent only answers in text, and the cart never fills."
   },
   {
    "at": "+",

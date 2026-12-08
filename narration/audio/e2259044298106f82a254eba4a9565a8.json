@@ -1,0 +1,9 @@
+{
+ "text": "This is my app, the chat file is straight from the doc, and it uses a hashbrown render message component.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.755,
+ "file": "e2259044298106f82a254eba4a9565a8.mp3",
+ "clip": "AGENTSPEC-react-35-Hashbrown",
+ "at": "ide"
+}

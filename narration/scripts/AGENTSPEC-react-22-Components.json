@@ -3,11 +3,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is components and surfaces for Agent Spec on React, there's a problem I want to show."
+   "text": "Ok so this is the components and surfaces page for Agent Spec on React, and it says the agent renders a component surface right in the chat."
   },
   {
    "at": "ide",
-   "text": "This is my project, the page's frontend code is in here."
+   "text": "Here's my project, umm, the providers file is the page's frontend code, copied as is."
+  },
+  {
+   "at": "+",
+   "text": "Then the page file, and the route file, which is the page's built-in agent code, that's what the doc gives you."
+  },
+  {
+   "at": "+",
+   "text": "And the agent behind it is the one from the quickstart."
+  },
+  {
+   "at": "versions",
+   "text": "These are the versions it installed today."
   },
   {
    "at": "demo",
@@ -15,15 +27,19 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to compare three plans in a table."
+   "text": "I'm asking it to compare the starter, team and enterprise plans in a table, so a surface should render in the chat."
+  },
+  {
+   "at": "+",
+   "text": "Typing that in, and sending it."
   },
   {
    "at": "sent",
-   "text": "Hmm, give it a moment."
+   "text": "Alright, let's give it a moment."
   },
   {
-   "at": "error",
-   "text": "So no table renders, umm, just a plain text reply."
+   "at": "result",
+   "text": "And no table renders, umm, the agent only replies in plain text."
   },
   {
    "at": "+",

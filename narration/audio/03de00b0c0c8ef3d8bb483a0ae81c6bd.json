@@ -1,0 +1,9 @@
+{
+ "text": "So no product cards show up, umm, the agent only answers in text, and the cart never fills.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.384,
+ "file": "03de00b0c0c8ef3d8bb483a0ae81c6bd.mp3",
+ "clip": "AGENTSPEC-react-26-ComponentsStateActions",
+ "at": "result"
+}

@@ -8,8 +8,8 @@ import { runStandardAction } from '../core/actions';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { clickTaskbarApp, ensureOverlays, waitForHydration } from '../core/overlays/taskbar';
 import { checkpoint, describe, logAction, mark, probeText, surfaceContent, tracked } from '../core/timeline';
-import { voiceGate } from '../core/voice';
-import { beforeNotepad, isFlowV2 } from '../core/finding-flow';
+import { voiceGate, voiceHoldMs } from '../core/voice';
+import { beforeNotepad, isFlowV2, showBuildError } from '../core/finding-flow';
 import { isFast } from '../core/fast';
 import { SELECTORS } from '../config/selectors.config';
 import { registerDocEvidence } from '../core/doc-evidence';
@@ -536,6 +536,20 @@ const keyboardSend: PageActionHandler = async (page, config, _root, ctx) => {
   await sleep(2500);
 };
 export const runKeyboardSendAction: PageActionHandler = keyboardSend;
+
+/**
+ * Hashbrown (FINDINGS.md #12): the page's chat.tsx uses HashBrownRenderMessage, which the page never
+ * defines or imports, so the route 500s on load (ReferenceError; config `demoMayError`). The error is
+ * filmed as it shows: v2 shape `build` voices it under `build-error` (AUTORECORDER §2c), the old flow
+ * marks `error`. Nothing is fixed.
+ */
+export const runHashbrownErrorAction: PageActionHandler = async (page, _config, _root, ctx) => {
+  const shown = await page.getByText(/HashBrownRenderMessage is not defined/).first()
+    .waitFor({ state: 'visible', timeout: 30000 }).then(() => true).catch(() => false);
+  if (!shown) ctx.warn('The ReferenceError text never showed on the page');
+  await showBuildError(page, 'ReferenceError: HashBrownRenderMessage is not defined', 6000);
+  ctx.fail('The page errors on load: ReferenceError: HashBrownRenderMessage is not defined (app/declarative-hashbrown/chat.tsx).');
+};
 // ---------------------------------------------------------------------------------------------
 // Scripted takes: pages whose feature only shows after an interaction (change a setting, attach a
 // file, toggle state) or whose doc page must be shown failing before the harness route. Added
@@ -655,6 +669,8 @@ const genuiTake: PageActionHandler = async (page, config, _root, ctx) => {
   await sleep(400);
   await page.keyboard.press('Enter');
   logAction('key', 'Enter');
+  // v2 finding flow only (AUTORECORDER §2c): the prompt went out with the Enter, so `sent` is marked here.
+  if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
   const appeared = waitForUiOrRunEnd(
     page,
     page.waitForFunction(
@@ -711,12 +727,15 @@ const genuiTake: PageActionHandler = async (page, config, _root, ctx) => {
   }
   // Rest on the result so the viewer can see that nothing rendered. 'error' starts the segment the
   // narration's outcome line hangs on, so the voice never states the result before it shows.
-  mark('error');
+  // v2 (AUTORECORDER §2c): the reply has been judged, so the `result` line starts here and is held.
+  if (isFlowV2()) { await voiceGate('result'); mark('result'); } else mark('error');
+  const resultAt = Date.now();
   const last = page.locator(SELECTORS.assistantMessage).last();
   if (await last.isVisible().catch(() => false)) await glideTo(page, last, 2500);
   else await sleep(2500);
   await idleNudge(page);
-  await sleep(5500); // the error line (up to ~7.5 s of audio) must end before the failure terminal
+  if (isFlowV2()) await sleep(Math.max(800, voiceHoldMs('result') - (Date.now() - resultAt)));
+  else await sleep(5500); // the error line (up to ~7.5 s of audio) must end before the failure terminal
   const seen = seenWarn.text;
   ctx.fail(
     seen

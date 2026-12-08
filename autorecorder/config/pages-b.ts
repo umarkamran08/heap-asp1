@@ -8,7 +8,7 @@ const QUICKSTART_AGENT = { filePath: 'backend/page_quickstart/main.py', startLin
 
 export const PAGES_B = [
   {
-    id: 'tool-based', name: 'Generative UI - Components as Tools', videoName: 'ComponentsAsTools',
+    id: 'tool-based', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components as Tools', videoName: 'ComponentsAsTools',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/tool-based', route: 'gen-ui-tool-based',
     ideFile: 'frontend/app/gen-ui-tool-based/page.tsx', startLine: 1, endLine: 40,
@@ -28,7 +28,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'state-rendering', name: 'Generative UI - State Rendering', videoName: 'StateRendering',
+    id: 'state-rendering', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - State Rendering', videoName: 'StateRendering',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/state-rendering', route: 'state-rendering',
     ideFile: 'frontend/app/state-rendering/page.tsx', startLine: 1, endLine: 36,
@@ -37,7 +37,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components', name: 'Generative UI - Components and surfaces', videoName: 'Components',
+    id: 'components', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
     docPath: 'generative-ui/components', route: 'generative-ui/components',
     ideFile: 'frontend/app/generative-ui/components/providers.tsx', startLine: 1, endLine: 14,
     extraTabs: [
@@ -73,7 +73,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-state-actions', name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
+    id: 'components-state-actions', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
     ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 1, endLine: 53,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/state-and-actions/page.tsx', startLine: 1, endLine: 45 }, QUICKSTART_AGENT],
@@ -121,7 +121,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui-dynamic', name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
+    id: 'a2ui-dynamic', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - A2UI Dynamic Schema', videoName: 'A2UIDynamicSchema',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/a2ui/dynamic-schema', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 26,
@@ -134,7 +134,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui-fixed', name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
+    id: 'a2ui-fixed', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/a2ui/fixed-schema', route: 'a2ui-fixed-schema',
     ideFile: 'frontend/app/a2ui-fixed-schema/page.tsx', startLine: 1, endLine: 26,
@@ -143,7 +143,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'json-render', name: 'Generative UI - JSON Render', videoName: 'JsonRender',
+    id: 'json-render', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - JSON Render', videoName: 'JsonRender',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/json-render', route: 'declarative-json-render',
     ideFile: 'frontend/app/declarative-json-render/chat.tsx', startLine: 1, endLine: 22,
@@ -152,7 +152,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'hashbrown', name: 'Generative UI - Hashbrown', videoName: 'Hashbrown',
+    id: 'hashbrown', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, shape: 'build' as const, demoMayError: true /* the page's chat.tsx 500s on load (ReferenceError), filmed */, name: 'Generative UI - Hashbrown', videoName: 'Hashbrown',
     docPath: 'generative-ui/hashbrown', route: 'declarative-hashbrown',
     ideFile: 'frontend/app/declarative-hashbrown/chat.tsx', startLine: 1, endLine: 17,
     extraTabs: [{ filePath: 'frontend/app/declarative-hashbrown/page.tsx', startLine: 1, endLine: 22 }, QUICKSTART_AGENT],
@@ -160,7 +160,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'mcp-apps', name: 'Generative UI - MCP Apps', videoName: 'McpApps',
+    id: 'mcp-apps', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - MCP Apps', videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps', route: 'mcp-apps',
     ideFile: 'frontend/app/api/copilotkit-mcp-apps/[[...slug]]/route.ts', startLine: 1, endLine: 48,
     extraTabs: [{ filePath: 'frontend/app/mcp-apps/chat.tsx', startLine: 1, endLine: 8 }, QUICKSTART_AGENT],
@@ -168,7 +168,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'open-generative-ui', name: 'Generative UI - Open Generative UI', videoName: 'OpenGenerativeUI',
+    id: 'open-generative-ui', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Open Generative UI', videoName: 'OpenGenerativeUI',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/open-generative-ui', route: 'open-gen-ui',
     ideFile: 'frontend/app/api/copilotkit-ogui/route.ts', startLine: 1, endLine: 30,
