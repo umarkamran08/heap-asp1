@@ -152,7 +152,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'hashbrown', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, shape: 'build' as const, demoMayError: true /* the page's chat.tsx 500s on load (ReferenceError), filmed */, name: 'Generative UI - Hashbrown', videoName: 'Hashbrown',
+    id: 'hashbrown', name: 'Generative UI - Hashbrown', videoName: 'Hashbrown',
     docPath: 'generative-ui/hashbrown', route: 'declarative-hashbrown',
     ideFile: 'frontend/app/declarative-hashbrown/chat.tsx', startLine: 1, endLine: 17,
     extraTabs: [{ filePath: 'frontend/app/declarative-hashbrown/page.tsx', startLine: 1, endLine: 22 }, QUICKSTART_AGENT],

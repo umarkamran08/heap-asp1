@@ -3,31 +3,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, the Hashbrown page for Agent Spec on React, and it says the dashboard streams in while the agent answers."
+   "text": "Alright, the Hashbrown page for Agent Spec on React, and it breaks."
   },
   {
    "at": "ide",
-   "text": "This is my app, the chat file is straight from the doc, and it uses a hashbrown render message component."
-  },
-  {
-   "at": "+",
-   "text": "But the page never says where that comes from, umm, there's no import for it anywhere. Then the page file, and the quickstart agent."
-  },
-  {
-   "at": "versions",
-   "text": "These are the versions it installed today."
+   "text": "This is my app, the chat slot is straight from the doc."
   },
   {
    "at": "demo",
-   "text": "Ok, let's open it, umm, this is the page route with the chat from the doc."
+   "text": "Ok, let's run it."
   },
   {
-   "at": "+",
-   "text": "It takes a moment to load, and Next shows its error overlay, so I'll step through the issues it lists until we get to the one from this page's code."
-  },
-  {
-   "at": "build-error",
-   "text": "And the page errors right away, hashbrown render message is not defined."
+   "at": "failure",
+   "text": "And the page errors right away, umm, the render message component it uses was never defined."
   },
   {
    "at": "+",
