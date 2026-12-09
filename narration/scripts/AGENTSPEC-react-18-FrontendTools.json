@@ -18,6 +18,10 @@
    "text": "And this one too, I had to add it myself, umm, because the page never actually says to declare it as a client tool on the agent."
   },
   {
+   "at": "+",
+   "text": "Without that, the agent wouldn't even know the tool is there."
+  },
+  {
    "at": "versions",
    "text": "These are the versions it installed today."
   },
