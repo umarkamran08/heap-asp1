@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + Agent Spec (react): https://docs.copilotkit.ai/
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-asp1` (branch `main`).
+- GitHub: `umarkamran08/heap-asp1` (branch `main`).
 - Ports (never 3000 / 8000):
   - **3350**: frontend (Next.js; Copilot Runtime at /api/copilotkit)
   - **3353**: CI: the Quickstart starter's UI (with-agent-spec, dev:ui --port, HARNESS)
