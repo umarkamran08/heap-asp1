@@ -1,6 +1,6 @@
 {
  "root": "agent-spec",
- "savedAt": "2026-12-04",
+ "savedAt": "2026-12-09",
  "pages": {
   "/agent-spec/webmcp": [
    "/agent-spec/frontend-tools"
@@ -278,6 +278,7 @@
    "/agent-spec/frontend-tools",
    "/agent-spec/generative-ui/components",
    "/agent-spec/headless-threads",
+   "/agent-spec/intelligence/learned-skills",
    "/agent-spec/intelligence/overview",
    "/agent-spec/intelligence/quickstart",
    "/agent-spec/learning",

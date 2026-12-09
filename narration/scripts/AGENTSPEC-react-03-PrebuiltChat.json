@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-03-PrebuiltChat",
+ "page": "prebuilt-chat",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, this is the CopilotChat page under prebuilt components, Agent Spec on React, and there's a problem with it."
+  },
+  {
+   "at": "evidence",
+   "text": "Right at the top there's this banner, umm, it says the page isn't available for Agent Spec yet."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And it explains why, the code here comes from the agentic chat demo, and Agent Spec just doesn't have that demo."
+  },
+  {
+   "at": "+",
+   "text": "So the code tabs below have nothing for Agent Spec, you'd have to go grab it from another framework's page."
+  },
+  {
+   "at": "+",
+   "text": "Could you take a look at this one?"
+  }
+ ]
+}

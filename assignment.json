@@ -195,7 +195,9 @@
    "docPath": "prebuilt-components/chat",
    "reachable": "sidebar",
    "status": "❌",
-   "findings": [],
+   "findings": [
+    20
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -207,7 +209,20 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's agentic-chat demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
+     }
+    ]
+   }
   },
   {
    "id": "prebuilt-sidebar",
@@ -218,7 +233,9 @@
    "docPath": "prebuilt-components/sidebar",
    "reachable": "sidebar",
    "status": "❌",
-   "findings": [],
+   "findings": [
+    20
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -230,7 +247,20 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's prebuilt-sidebar demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
+     }
+    ]
+   }
   },
   {
    "id": "prebuilt-popup",
@@ -241,7 +271,9 @@
    "docPath": "prebuilt-components/popup",
    "reachable": "sidebar",
    "status": "❌",
-   "findings": [],
+   "findings": [
+    20
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -253,7 +285,20 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's prebuilt-popup demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
+     }
+    ]
+   }
   },
   {
    "id": "chat-controls",

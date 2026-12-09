@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-04-PrebuiltSidebar",
+ "page": "prebuilt-sidebar",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Okay, so here's the CopilotSidebar page for Agent Spec on React, and it doesn't really work as a guide."
+  },
+  {
+   "at": "evidence",
+   "text": "First thing you see is this notice, saying it's, uh, not available for Agent Spec yet."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Then the line under it says the sidebar code comes from the prebuilt sidebar demo, which Agent Spec doesn't have."
+  },
+  {
+   "at": "+",
+   "text": "So there's no sidebar example written for Agent Spec on this page at all."
+  },
+  {
+   "at": "+",
+   "text": "Please have a look when you can."
+  }
+ ]
+}

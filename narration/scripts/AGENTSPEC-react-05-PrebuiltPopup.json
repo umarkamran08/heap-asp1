@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-05-PrebuiltPopup",
+ "page": "prebuilt-popup",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "And this one's the CopilotPopup page, Agent Spec on React, same kind of issue here."
+  },
+  {
+   "at": "evidence",
+   "text": "There's the banner again, umm, not available for Agent Spec yet."
+  },
+  {
+   "at": "evidence#2",
+   "text": "It says the popup code is taken from the prebuilt popup demo, and that demo doesn't exist for Agent Spec."
+  },
+  {
+   "at": "+",
+   "text": "Which leaves the popup examples empty for an Agent Spec reader, they only point to other frameworks."
+  },
+  {
+   "at": "+",
+   "text": "That's the one for this page, thanks for checking."
+  }
+ ]
+}

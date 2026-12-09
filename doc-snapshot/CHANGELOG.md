@@ -2,6 +2,11 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-09 (webmcp, inspector)
+
+- webmcp: HIGH code, structure (+113 / -127)
+- inspector: LOW prose (+11 / -6)
+
 ## 2026-12-04 (custom-look-and-feel/css, custom-look-and-feel/headless-ui, custom-look-and-feel/reasoning-messages, custom-look-and-feel/slots, frontend-tools, generative-ui/a2ui, generative-ui/components, generative-ui/components/markdown-mode, generative-ui/components/transports, generative-ui/hashbrown, generative-ui/mcp-apps, generative-ui/tool-rendering, human-in-the-loop, human-in-the-loop/headless, multi-agent/subagents, multimodal-attachments, prebuilt-components/chat, prebuilt-components/popup, prebuilt-components/sidebar, programmatic-control, shared-state/agent-readonly, shared-state/streaming, voice, webmcp, auth, prebuilt-components/copilot-threads-drawer)
 
 - generative-ui/a2ui: LOW prose (+1 / -1)

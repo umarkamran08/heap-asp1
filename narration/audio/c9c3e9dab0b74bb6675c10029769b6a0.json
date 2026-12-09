@@ -1,0 +1,9 @@
+{
+ "text": "And it explains why, the code here comes from the agentic chat demo, and Agent Spec just doesn't have that demo.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.381,
+ "file": "c9c3e9dab0b74bb6675c10029769b6a0.mp3",
+ "clip": "AGENTSPEC-react-03-PrebuiltChat",
+ "at": "evidence#2"
+}
