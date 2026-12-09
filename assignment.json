@@ -209,7 +209,15 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-03-PrebuiltChat",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-03-PrebuiltChat.json",
+     "filmed": "2026-12-09"
+    }
+   ],
    "finding": {
     "level": 2,
     "evidence": [
@@ -247,7 +255,15 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-04-PrebuiltSidebar",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-04-PrebuiltSidebar.json",
+     "filmed": "2026-12-09"
+    }
+   ],
    "finding": {
     "level": 2,
     "evidence": [
@@ -285,7 +301,15 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [],
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-05-PrebuiltPopup",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-05-PrebuiltPopup.json",
+     "filmed": "2026-12-09"
+    }
+   ],
    "finding": {
     "level": 2,
     "evidence": [
