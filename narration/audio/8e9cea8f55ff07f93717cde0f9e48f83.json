@@ -1,0 +1,9 @@
+{
+ "text": "Then it says the code is from the read-only state agent context demo, and that demo doesn't exist for Agent Spec.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.941,
+ "file": "8e9cea8f55ff07f93717cde0f9e48f83.mp3",
+ "clip": "AGENTSPEC-react-41-AgentReadOnly",
+ "at": "evidence#2"
+}

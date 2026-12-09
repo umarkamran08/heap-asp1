@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-41-AgentReadOnly",
+ "page": "agent-readonly",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, the Agent Read-Only Context page, Agent Spec on React, and it has the same gap."
+  },
+  {
+   "at": "evidence",
+   "text": "At the top it says, umm, not available for Agent Spec yet."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Then it says the code is from the read-only state agent context demo, and that demo doesn't exist for Agent Spec."
+  },
+  {
+   "at": "+",
+   "text": "So a reader on Agent Spec gets no context code from this page at all."
+  },
+  {
+   "at": "+",
+   "text": "Worth fixing, please take a look."
+  }
+ ]
+}

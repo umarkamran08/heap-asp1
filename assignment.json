@@ -632,7 +632,9 @@
    "docPath": "voice",
    "reachable": "sidebar",
    "status": "❌",
-   "findings": [],
+   "findings": [
+    20
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -644,7 +646,28 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-15-Voice",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-15-Voice.json",
+     "filmed": "2026-12-09"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's voice demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
+     }
+    ]
+   }
   },
   {
    "id": "prebuilt-components-copilot-threads-drawer",
@@ -1741,7 +1764,28 @@
    "notes": [
     "Note: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-40-StateStreaming",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-40-StateStreaming.json",
+     "filmed": "2026-12-09"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #8)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's shared-state-streaming demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #8)"
+     }
+    ]
+   }
   },
   {
    "id": "agent-readonly",
@@ -1766,7 +1810,28 @@
    "notes": [
     "Note: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-41-AgentReadOnly",
+     "loom": null,
+     "narration": "narration/scripts/AGENTSPEC-react-41-AgentReadOnly.json",
+     "filmed": "2026-12-09"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "Not available for agent-spec yet",
+      "caption": "Banner: Section Not Available (FINDINGS.md #9)"
+     },
+     {
+      "text": "The code on this page comes from the showcase's readonly-state-agent-context demo, and agent-spec doesn't have it yet.",
+      "caption": "No Agent Spec code on this page (FINDINGS.md #9)"
+     }
+    ]
+   }
   },
   {
    "id": "human-in-the-loop",

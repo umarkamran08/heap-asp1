@@ -1,0 +1,9 @@
+{
+ "text": "And the reason it gives, the code is from the voice demo, and Agent Spec doesn't have a voice demo.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.43,
+ "file": "4a070b18e3d18f235e564e237e0d1af2.mp3",
+ "clip": "AGENTSPEC-react-15-Voice",
+ "at": "evidence#2"
+}

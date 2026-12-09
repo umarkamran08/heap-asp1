@@ -1,0 +1,26 @@
+{
+ "clip": "AGENTSPEC-react-40-StateStreaming",
+ "page": "state-streaming",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Okay, this is the State Streaming page under shared state, Agent Spec on React, and it's not usable as is."
+  },
+  {
+   "at": "evidence",
+   "text": "There's the notice right at the top, uh, saying it's not available for Agent Spec yet."
+  },
+  {
+   "at": "evidence#2",
+   "text": "It says the code comes from the shared state streaming demo, and Agent Spec doesn't have that one."
+  },
+  {
+   "at": "+",
+   "text": "So there's no streaming code for Agent Spec here, nothing to actually follow."
+  },
+  {
+   "at": "+",
+   "text": "Have a look when you get a minute."
+  }
+ ]
+}

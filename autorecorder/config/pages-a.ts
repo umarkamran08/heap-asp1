@@ -102,7 +102,7 @@ export const PAGES_A = [
     prompt: 'What is in this image?',
   },
   {
-    id: 'voice', name: 'Voice', videoName: 'Voice',
+    id: 'voice', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Not available for agent-spec, doc + evidence only */, name: 'Voice', videoName: 'Voice',
     docPath: 'voice', route: 'voice',
     ideFile: 'frontend/app/voice/page.tsx', startLine: 1, endLine: 23,
     extraTabs: [
