@@ -25,7 +25,7 @@ export const PAGES_C = [
     prompt: 'Add a task called "Write the launch post".',
   },
   {
-    id: 'state-streaming', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Not available for agent-spec, doc + evidence only */, name: 'Shared State - State Streaming', videoName: 'StateStreaming',
+    id: 'state-streaming', name: 'Shared State - State Streaming', videoName: 'StateStreaming',
     docPath: 'shared-state/streaming', route: 'shared-state-streaming',
     ideFile: 'frontend/app/shared-state-streaming/page.tsx', startLine: 18, endLine: 44,
     extraTabs: [{ filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 }],
@@ -33,7 +33,7 @@ export const PAGES_C = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'agent-readonly', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Not available for agent-spec, doc + evidence only */, name: 'Shared State - Agent Read-Only Context', videoName: 'AgentReadOnly',
+    id: 'agent-readonly', name: 'Shared State - Agent Read-Only Context', videoName: 'AgentReadOnly',
     docPath: 'shared-state/agent-readonly', route: 'readonly-state-agent-context',
     ideFile: 'frontend/app/readonly-state-agent-context/page.tsx', startLine: 1, endLine: 75,
     extraTabs: [{ filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 }],
