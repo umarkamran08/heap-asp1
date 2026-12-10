@@ -62,7 +62,7 @@ export const PAGES_C = [
     docOnly: true, // the Agent Spec page prints no code ("Not available for agent-spec yet")
   },
   {
-    id: 'governed-actions', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Human in the Loop - Governed Actions', videoName: 'GovernedActions',
+    id: 'governed-actions', look: 'b' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Human in the Loop - Governed Actions', videoName: 'GovernedActions',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'human-in-the-loop/governed-actions', route: 'human-in-the-loop/governed-actions',
     ideFile: 'frontend/app/human-in-the-loop/governed-actions/governed.tsx', startLine: 127, endLine: 172,

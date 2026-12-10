@@ -194,7 +194,7 @@
    "child": true,
    "docPath": "prebuilt-components/chat",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -217,7 +217,7 @@
    "child": true,
    "docPath": "prebuilt-components/sidebar",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -240,7 +240,7 @@
    "child": true,
    "docPath": "prebuilt-components/popup",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -293,7 +293,7 @@
    "child": true,
    "docPath": "programmatic-control",
    "reachable": "in-content",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -402,7 +402,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -425,7 +425,7 @@
    "child": true,
    "docPath": "custom-look-and-feel/reasoning-messages",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -448,7 +448,7 @@
    "child": true,
    "docPath": "generative-ui/reasoning",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -512,7 +512,7 @@
    "child": true,
    "docPath": "voice",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -595,7 +595,7 @@
    "child": false,
    "docPath": "frontend-tools",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -618,7 +618,7 @@
    "child": true,
    "docPath": "generative-ui/tool-based",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -641,7 +641,7 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -664,7 +664,7 @@
    "child": true,
    "docPath": "generative-ui/state-rendering",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1169,7 +1169,7 @@
    "child": true,
    "docPath": "generative-ui/a2ui/dynamic-schema",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1192,7 +1192,7 @@
    "child": true,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1215,7 +1215,7 @@
    "child": true,
    "docPath": "generative-ui/json-render",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1238,7 +1238,7 @@
    "child": true,
    "docPath": "generative-ui/hashbrown",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1261,7 +1261,7 @@
    "child": true,
    "docPath": "generative-ui/mcp-apps",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1284,7 +1284,7 @@
    "child": true,
    "docPath": "generative-ui/open-generative-ui",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1307,7 +1307,7 @@
    "child": false,
    "docPath": "shared-state",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1362,7 +1362,7 @@
    "child": true,
    "docPath": "shared-state/streaming",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1385,7 +1385,7 @@
    "child": true,
    "docPath": "shared-state/agent-readonly",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1440,7 +1440,7 @@
    "child": true,
    "docPath": "human-in-the-loop/useInterrupt",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1463,7 +1463,7 @@
    "child": true,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {
@@ -1514,12 +1514,8 @@
     "level": 2,
     "evidence": [
      {
-      "text": "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:",
-      "caption": "Only LangChain Python backend code (FINDINGS.md #14)"
-     },
-     {
-      "text": "For other agent frameworks, see Pausing the Agent for Input for how each one emits an interrupt.",
-      "caption": "That page has no Agent Spec code either (FINDINGS.md #14)"
+      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
      }
     ],
     "note": [
@@ -1641,7 +1637,7 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {

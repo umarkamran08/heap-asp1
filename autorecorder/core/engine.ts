@@ -37,7 +37,7 @@ import { firstCursorMoveS, getGlobalCursorPos, humanClick, humanGlide, humanScro
 import { between, jitter, pause, seedTake } from './overlays/human';
 import { carryCursorToNextPage, clickTaskbarApp, ensureOverlays, IDE_ROUTE_PATH, installOverlayInitScript, TERMINAL_ROUTE_PATH } from './overlays/taskbar';
 import { timeoutsFor } from './timeouts';
-import { docEvidenceFor, dragSelect, highlightDocEvidence, highlightDocEvidenceV2, travelTo, type DocEvidenceItem } from './doc-evidence';
+import { docEvidenceFor, dragSelect, highlightDocEvidence, highlightDocEvidenceV2, selectDocTitle, travelTo, type DocEvidenceItem } from './doc-evidence';
 import { showAlsoPages } from './also-pages';
 import { armBeforeNotepad, beforeNotepad, beforeNotepadRan, isFlowV2, setFindingFlow, setV2TailCut, SERVER_ERROR_MARK, v2TailCut, setFindingShape, setV2LoadError, isV2BuildLoadError } from './finding-flow';
 import { type ActionContext, type PageRecordConfig, type RecorderTimeouts } from './types';
@@ -836,7 +836,8 @@ export class RecordingEngine {
       }
 
       // v2: the doc line covers the settle; the first evidence line starts when it ends, not after a full 6 s wait.
-      if (isFlowV2()) await Promise.race([hydration, sleep(Math.max(800, voiceHoldMs('doc')))]);
+      if (isLookB()) await selectDocTitle(page); // look B: the title under the doc line, then on to the spot
+      else if (isFlowV2()) await Promise.race([hydration, sleep(Math.max(800, voiceHoldMs('doc')))]);
       else if (!(await hydration)) {
         console.warn(`   ⚠️ Doc page height still changing after 6s; scrolling anyway.`);
       }

@@ -63,6 +63,8 @@ export interface FrameStatic {
   demoOrigin: string;
   /** Data URL of the docs site's favicon (tab and bookmark). */
   favicon: string;
+  /** Data URL of the app's own favicon (demo tab); empty = Chrome's globe, as for a site without one. */
+  demoFavicon: string;
   /** Profile chip: letter, circle colour, label. */
   profile: { letter: string; color: string; label: string };
 }
@@ -110,7 +112,7 @@ export function frameBuilderJs(S: FrameStatic): string {
     `<style>${css}</style><div class="f">` +
     `<span class="ts">${ICON.chevron}</span><div class="tabs">` +
     tab('tab-docs', fav, '') +
-    tab('tab-demo', ICON.globe, '') +
+    tab('tab-demo', S.demoFavicon ? `<img src="${S.demoFavicon}" width="18" height="18" style="display:block">` : ICON.globe, '') +
     tab('tab-new', '', 'New Tab') +
     `<span class="nt">${ICON.plus}</span></div>` +
     `<div class="gm">${ICON.gemini}<span>Ask Gemini</span></div>` +

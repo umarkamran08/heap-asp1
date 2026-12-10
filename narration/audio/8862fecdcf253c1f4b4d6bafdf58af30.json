@@ -1,0 +1,11 @@
+{
+ "text": "The agent code here, uh, it's for LangGraph Python, it's not Agent Spec.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.355,
+ "file": "8862fecdcf253c1f4b4d6bafdf58af30.mp3",
+ "clip": "AGENTSPEC-react-45-GovernedActions",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

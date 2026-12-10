@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { type BrowserContext, type Page } from 'playwright';
@@ -61,6 +61,23 @@ function assetDataUrl(file: string, mime: string): string {
   } catch {
     return '';
   }
+}
+
+/**
+ * The demo tab's icon: a Next app gets create-next-app's triangle (owner, 2026-12-10), a Vue or
+ * Angular app the favicon it serves; '' if it has none (Chrome's globe then).
+ */
+function appFavicon(): string {
+  const root = join(HERE, '..', '..', '..');
+  if (['frontend/app', 'frontend/src/app'].some((d) => existsSync(join(root, d, 'layout.tsx')))) {
+    return assetDataUrl('next-favicon.ico', 'image/x-icon');
+  }
+  for (const f of ['frontend/public/favicon.ico', 'my-copilot-app/public/favicon.ico']) {
+    try {
+      return `data:image/x-icon;base64,${readFileSync(join(root, f)).toString('base64')}`;
+    } catch {}
+  }
+  return '';
 }
 
 function fontB64(file: string): string {
@@ -138,6 +155,7 @@ export function lookBInitScript(opts: { demoOrigin: string }): string {
   const frame = frameBuilderJs({
     demoOrigin: opts.demoOrigin,
     favicon: assetDataUrl('copilotkit-favicon.png', 'image/png'),
+    demoFavicon: appFavicon(),
     profile: PROFILE,
   });
   const r400 = fontB64('Selawik-Regular.woff2');
@@ -174,6 +192,17 @@ export function lookBInitScript(opts: { demoOrigin: string }): string {
           sh.replaceSync('body{zoom:${ZOOM.toFixed(5)}!important;transform:translateY(${(FRAME_HEIGHT / ZOOM).toFixed(3)}px)!important;transform-origin:0 0!important}html{scrollbar-width:none!important}');
           document.adoptedStyleSheets = document.adoptedStyleSheets.concat([sh]);
         } catch (e) {}
+      }
+      // The docs site scrolls an inner box. An "On this page" jump also scrolls the window (or a clipped
+      // wrapper) by the frame's and taskbar's heights, which pulled the page up and left an empty strip
+      // above the taskbar (doc-only trial, 2026-12-11): put those back; the inner box keeps its scroll.
+      if (location.hostname === 'docs.copilotkit.ai') {
+        document.addEventListener('scroll', function (e) {
+          var t = e.target === document ? document.scrollingElement : e.target;
+          if (!t || !(t.scrollTop > 0)) return;
+          var root = t === document.documentElement || t === document.body;
+          if (root || /hidden|clip/.test(getComputedStyle(t).overflowY)) t.scrollTop = 0;
+        }, true);
       }
       var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
       var tick = function () {

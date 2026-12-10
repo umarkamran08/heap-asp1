@@ -123,19 +123,19 @@ def same_as_cell(a, p, m):
 
 
 def not_available(p):
-    """A page that only shows the "Not available for <framework> yet" banner: no clip (AUTORECORDER §2b shape D)."""
-    return (p['status'] in ('❌', 'N/A') and not p.get('links')
-            and any(re.search(r'not available for [\w-]+ yet', n, re.I) for n in p.get('notes', [])))
+    """A page that says it is not available for the framework: no clip (AUTORECORDER §2b shape D)."""
+    return (p['status'] == '❌' and not p.get('links')
+            and any(re.search(r'not available|page says', n, re.I) for n in p.get('notes', [])))
 
 
 def not_available_cell(a, p):
-    """Owner 2026-12-10: those rows read "N/A" plus the note, like every other framework, never a video."""
+    """Owner 2026-12-10: never a video. Owner 2026-12-11: the rows read "❌" plus the note (was "N/A")."""
     if TODAY_ONLY and not any(l.get('filmed') == TODAY_ONLY for q in a['pages'] for l in q.get('links') or []):
         return ''
     notes = [esc(n) for n in p['notes']]
     if a['report']['style'] != 'team':
         notes = [f'<span style="font-size:9pt">{n}</span>' for n in notes]
-    return '<br>'.join(['N/A'] + notes)
+    return '<br>'.join(['❌'] + notes)
 
 
 def cell(a, p):
