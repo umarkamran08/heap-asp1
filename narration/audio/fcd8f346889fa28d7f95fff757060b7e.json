@@ -1,0 +1,9 @@
+{
+ "text": "Ok, the image uploads fine, but the agent can't really tell what's in my picture.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.851,
+ "file": "fcd8f346889fa28d7f95fff757060b7e.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "result"
+}
