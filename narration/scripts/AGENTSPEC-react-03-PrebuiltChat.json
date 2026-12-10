@@ -20,7 +20,15 @@
   },
   {
    "at": "also",
-   "text": "And the sidebar, popup and voice pages are just the same, umm, same banner, same missing Agent Spec code."
+   "text": "The CopilotSidebar page has this same issue, umm, same banner, no Agent Spec code there either."
+  },
+  {
+   "at": "also#2",
+   "text": "Same on the CopilotPopup page, the banner again and nothing for Agent Spec."
+  },
+  {
+   "at": "also#3",
+   "text": "And the voice page too, uh, not available for Agent Spec, same missing code."
   },
   {
    "at": "+",

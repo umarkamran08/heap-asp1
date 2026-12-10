@@ -27,8 +27,12 @@
    "text": "So all four pieces of the frontend are missing, there's no way to build this from the page."
   },
   {
+   "at": "also",
+   "text": "And the open generative UI page has this same issue, umm, its runtime and page code is only on the built in agent page, nothing for Agent Spec."
+  },
+  {
    "at": "+",
-   "text": "That's the one, could you take a look?"
+   "text": "So that's these two, could you take a look?"
   }
  ]
 }

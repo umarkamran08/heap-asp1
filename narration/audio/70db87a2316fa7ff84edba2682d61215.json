@@ -1,0 +1,9 @@
+{
+ "text": "And the reasoning page has this same issue, umm, its reasoning code isn't there for Agent Spec, and no reasoning ever shows up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.87,
+ "file": "70db87a2316fa7ff84edba2682d61215.mp3",
+ "clip": "AGENTSPEC-react-12-ReasoningMessages",
+ "at": "also"
+}

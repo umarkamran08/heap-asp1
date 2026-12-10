@@ -51,7 +51,11 @@
   },
   {
    "at": "also",
-   "text": "And it's the same story on the components as tools page and the eight components pages, umm, surfaces, catalogs, theming and the rest, the tool never reaches the agent there either."
+   "text": "First the components as tools page, umm, it has this same issue, its use component step is empty and the tool never reaches the agent."
+  },
+  {
+   "at": "also#2",
+   "text": "And the eight components pages, surfaces, catalogs, standard catalog, uh, state and actions, theming, transports, markdown mode and adopt from A2UI, all the same issue, the tool never reaches the agent there either."
   },
   {
    "at": "+",

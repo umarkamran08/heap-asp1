@@ -1666,7 +1666,8 @@
      "asked for a greeting card",
      "nothing renders"
     ]
-   }
+   },
+   "sameAs": "a2ui-dynamic"
   },
   {
    "id": "shared-state",
