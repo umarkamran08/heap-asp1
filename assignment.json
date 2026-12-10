@@ -209,28 +209,7 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-03-PrebuiltChat",
-     "loom": "https://www.loom.com/share/3504d6b2223d4809a5444102617e263f",
-     "narration": "narration/scripts/AGENTSPEC-react-03-PrebuiltChat.json",
-     "filmed": "2026-12-10"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "Not available for agent-spec yet",
-      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
-     },
-     {
-      "text": "The code on this page comes from the showcase's agentic-chat demo, and agent-spec doesn't have it yet.",
-      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
-     }
-    ]
-   }
+   "links": []
   },
   {
    "id": "prebuilt-sidebar",
@@ -255,29 +234,7 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-04-PrebuiltSidebar",
-     "loom": "https://www.loom.com/share/77c1ccf4ad70474f83b57dd49914af02",
-     "narration": "narration/scripts/AGENTSPEC-react-04-PrebuiltSidebar.json",
-     "filmed": "2026-12-09"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "Not available for agent-spec yet",
-      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
-     },
-     {
-      "text": "The code on this page comes from the showcase's prebuilt-sidebar demo, and agent-spec doesn't have it yet.",
-      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
-     }
-    ]
-   },
-   "sameAs": "prebuilt-chat"
+   "links": []
   },
   {
    "id": "prebuilt-popup",
@@ -302,29 +259,7 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-05-PrebuiltPopup",
-     "loom": "https://www.loom.com/share/b3c1b93915c0403cbf1942cd76135c07",
-     "narration": "narration/scripts/AGENTSPEC-react-05-PrebuiltPopup.json",
-     "filmed": "2026-12-09"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "Not available for agent-spec yet",
-      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
-     },
-     {
-      "text": "The code on this page comes from the showcase's prebuilt-popup demo, and agent-spec doesn't have it yet.",
-      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
-     }
-    ]
-   },
-   "sameAs": "prebuilt-chat"
+   "links": []
   },
   {
    "id": "chat-controls",
@@ -649,29 +584,7 @@
    "notes": [
     "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-15-Voice",
-     "loom": "https://www.loom.com/share/3b5fc419ec7c45198a2ec41eeba093ca",
-     "narration": "narration/scripts/AGENTSPEC-react-15-Voice.json",
-     "filmed": "2026-12-09"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "Not available for agent-spec yet",
-      "caption": "Banner: Section Not Available (FINDINGS.md #20)"
-     },
-     {
-      "text": "The code on this page comes from the showcase's voice demo, and agent-spec doesn't have it yet.",
-      "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
-     }
-    ]
-   },
-   "sameAs": "prebuilt-chat"
+   "links": []
   },
   {
    "id": "prebuilt-components-copilot-threads-drawer",
@@ -1777,7 +1690,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: the page only shows \"Not available for agent-spec yet\", no code."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
    "links": [],
    "finding": null
@@ -1803,7 +1716,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: the page only shows \"Not available for agent-spec yet\", no code."
+    "Section Not Available: the page only shows \"Not available for agent-spec yet\", no code."
    ],
    "links": [],
    "finding": null

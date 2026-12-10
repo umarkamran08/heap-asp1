@@ -8,21 +8,21 @@ const QUICKSTART_TAB = { filePath: 'backend/page_quickstart/main.py', startLine:
 
 export const PAGES_A = [
   {
-    id: 'prebuilt-chat', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Section Not Available, doc + evidence only */, name: 'Prebuilt Components - Chat', videoName: 'PrebuiltChat',
+    id: 'prebuilt-chat', name: 'Prebuilt Components - Chat', videoName: 'PrebuiltChat',
     docPath: 'prebuilt-components/chat', route: 'agentic-chat',
     ideFile: 'frontend/app/agentic-chat/page.tsx', startLine: 1, endLine: 18,
     extraTabs: [QUICKSTART_TAB],
     prompt: 'Tell me a one-line joke.',
   },
   {
-    id: 'prebuilt-sidebar', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Section Not Available, doc + evidence only */, name: 'Prebuilt Components - Sidebar', videoName: 'PrebuiltSidebar',
+    id: 'prebuilt-sidebar', name: 'Prebuilt Components - Sidebar', videoName: 'PrebuiltSidebar',
     docPath: 'prebuilt-components/sidebar', route: 'prebuilt-sidebar',
     ideFile: 'frontend/app/prebuilt-sidebar/page.tsx', startLine: 1, endLine: 16,
     extraTabs: [QUICKSTART_TAB],
     prompt: 'Say hi!',
   },
   {
-    id: 'prebuilt-popup', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Section Not Available, doc + evidence only */, name: 'Prebuilt Components - Popup', videoName: 'PrebuiltPopup',
+    id: 'prebuilt-popup', name: 'Prebuilt Components - Popup', videoName: 'PrebuiltPopup',
     docPath: 'prebuilt-components/popup', route: 'prebuilt-popup',
     ideFile: 'frontend/app/prebuilt-popup/page.tsx', startLine: 1, endLine: 22,
     extraTabs: [QUICKSTART_TAB],
@@ -102,7 +102,7 @@ export const PAGES_A = [
     prompt: 'What is in this image?',
   },
   {
-    id: 'voice', findingFlow: 'v2' as const /* owner testing day 2026-12-09, AUTORECORDER §2c */, shape: 'doc' as const /* AUTORECORDER §2b shape A: Not available for agent-spec, doc + evidence only */, name: 'Voice', videoName: 'Voice',
+    id: 'voice', name: 'Voice', videoName: 'Voice',
     docPath: 'voice', route: 'voice',
     ideFile: 'frontend/app/voice/page.tsx', startLine: 1, endLine: 23,
     extraTabs: [

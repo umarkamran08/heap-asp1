@@ -24,6 +24,10 @@ export const SKIP_RECORDING: Record<string, string> = {
   // AUTORECORDER §2b shape D (owner 2026-12-03): banner and no code, no clip; the row keeps ❌ with a Note.
   'state-streaming': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
   'agent-readonly': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
+  'prebuilt-chat': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
+  'prebuilt-sidebar': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
+  'prebuilt-popup': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
+  'voice': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
 };
 
 export const PAGES = definePages([
