@@ -21,13 +21,27 @@ export const SKIP_RECORDING: Record<string, string> = {
   subagents: 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet").',
   // Owner 2026-12-07: N/A like subagents; the clip only worked through the harness-added headless-simple route.
   'headless-ui': 'N/A: the page prints no code for Agent Spec ("Not available for agent-spec yet").',
-  // AUTORECORDER §2b shape D (owner 2026-12-03): banner and no code, no clip; the row keeps ❌ with a Note.
-  'state-streaming': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
-  'agent-readonly': '❌ shape D: the page only shows "Not available for agent-spec yet", no code.',
-  'prebuilt-chat': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
-  'prebuilt-sidebar': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
-  'prebuilt-popup': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
-  'voice': '❌ shape D: the page only shows "Not available for agent-spec yet", no code (owner 2026-12-10).',
+  // Owner 2026-12-10: the page opens with "Not available for agent-spec yet": N/A in the report, no clip.
+  'prebuilt-chat': 'N/A: the page says "Not available for agent-spec yet".',
+  'prebuilt-sidebar': 'N/A: the page says "Not available for agent-spec yet".',
+  'prebuilt-popup': 'N/A: the page says "Not available for agent-spec yet".',
+  voice: 'N/A: the page says "Not available for agent-spec yet".',
+  'reasoning-messages': 'N/A: the page says "Not available for agent-spec yet".',
+  reasoning: 'N/A: the page says "Not available for agent-spec yet".',
+  'frontend-tools': 'N/A: the page says "Not available for agent-spec yet".',
+  'tool-based': 'N/A: the page says "Not available for agent-spec yet".',
+  'tool-rendering': 'N/A: the page says "Not available for agent-spec yet".',
+  'state-rendering': 'N/A: the page says "Not available for agent-spec yet".',
+  'a2ui-dynamic': 'N/A: the page says "Not available for agent-spec yet".',
+  'a2ui-fixed': 'N/A: the page says "Not available for agent-spec yet".',
+  'json-render': 'N/A: the page says "Not available for agent-spec yet".',
+  hashbrown: 'N/A: the page says "Not available for agent-spec yet".',
+  'mcp-apps': 'N/A: the page says "Not available for agent-spec yet".',
+  'open-generative-ui': 'N/A: the page says "Not available for agent-spec yet".',
+  'shared-state': 'N/A: the page says "Not available for agent-spec yet".',
+  'state-streaming': 'N/A: the page says "Not available for agent-spec yet".',
+  'agent-readonly': 'N/A: the page says "Not available for agent-spec yet".',
+  'use-interrupt': 'N/A: the page says "Not available for agent-spec yet".',
 };
 
 export const PAGES = definePages([

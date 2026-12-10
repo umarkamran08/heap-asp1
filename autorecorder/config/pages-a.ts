@@ -77,7 +77,7 @@ export const PAGES_A = [
     prompt: 'What is the weather in Tokyo?',
   },
   {
-    id: 'reasoning-messages', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
+    id: 'reasoning-messages', name: 'Custom Look and Feel - Reasoning Messages', videoName: 'ReasoningMessages',
     docPath: 'custom-look-and-feel/reasoning-messages', route: 'reasoning-custom',
     ideFile: 'frontend/app/reasoning-custom/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [QUICKSTART_TAB],
@@ -85,7 +85,7 @@ export const PAGES_A = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'reasoning', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Reasoning (default)', videoName: 'Reasoning',
+    id: 'reasoning', name: 'Generative UI - Reasoning (default)', videoName: 'Reasoning',
     docViewDurationMs: 4000, // CI 47286035433: the closing voice line ran 0.8 s past the clip end; hold longer after the doc
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'generative-ui/reasoning', route: 'reasoning-default',
@@ -135,7 +135,7 @@ export const PAGES_A = [
     prompt: 'Say hi in five words.',
   },
   {
-    id: 'frontend-tools', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'App Control - Frontend Tools', videoName: 'FrontendTools',
+    id: 'frontend-tools', name: 'App Control - Frontend Tools', videoName: 'FrontendTools',
     docPath: 'frontend-tools', route: 'frontend-tools',
     ideFile: 'frontend/app/frontend-tools/page.tsx', startLine: 1, endLine: 48,
     extraTabs: [QUICKSTART_TAB],

@@ -42,8 +42,12 @@
    "text": "Ok, it writes something that looks like products in its message, but that's just markdown text, the featured area on the page never changes."
   },
   {
+   "at": "also",
+   "text": "And the other components pages, catalogs, standard catalog, uh, state and actions, theming, transports, markdown mode and adopt from A2UI, all have the same issue, what they need from the app never reaches the agent."
+  },
+  {
    "at": "+",
-   "text": "So, uh, that one needs fixing."
+   "text": "So, uh, all of these need fixing."
   }
  ],
  "page": "components-surfaces"

@@ -5,7 +5,7 @@
  */
 export const PAGES_C = [
   {
-    id: 'shared-state', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Shared State - read and write', videoName: 'SharedState',
+    id: 'shared-state', name: 'Shared State - read and write', videoName: 'SharedState',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'shared-state', route: 'shared-state-read-write',
     ideFile: 'frontend/app/shared-state-read-write/page.tsx', startLine: 40, endLine: 81,
@@ -47,7 +47,7 @@ export const PAGES_C = [
     prompt: 'Can you show me two good options for a restaurant name?',
   },
   {
-    id: 'use-interrupt', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Human in the Loop - useInterrupt', videoName: 'UseInterrupt',
+    id: 'use-interrupt', name: 'Human in the Loop - useInterrupt', videoName: 'UseInterrupt',
     shape: 'doc' as const, // AUTORECORDER §2b shape A (owner 2026-12-03): doc + evidence only, no IDE, no demo
     docPath: 'human-in-the-loop/useInterrupt', route: 'use-interrupt',
     ideFile: 'frontend/app/use-interrupt/page.tsx', startLine: 1, endLine: 29,
