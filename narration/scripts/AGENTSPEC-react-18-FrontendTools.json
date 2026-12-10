@@ -50,8 +50,12 @@
    "text": "And the background just stays the same, the agent only answers in text."
   },
   {
+   "at": "also",
+   "text": "And it's the same story on the components as tools page and the eight components pages, umm, surfaces, catalogs, theming and the rest, the tool never reaches the agent there either."
+  },
+  {
    "at": "+",
-   "text": "That's it for this page, it needs a fix."
+   "text": "So that's it for these pages, they all need a fix."
   }
  ],
  "page": "frontend-tools"

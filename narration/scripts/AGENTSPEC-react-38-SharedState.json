@@ -23,8 +23,12 @@
    "text": "So there's only one small fragment and no agent side, the page can't work as written."
   },
   {
+   "at": "also",
+   "text": "And the state rendering page is the same thing, uh, same banner, and it needs the same shared state Agent Spec doesn't have."
+  },
+  {
    "at": "+",
-   "text": "Could someone take a look at this?"
+   "text": "Could someone take a look at these?"
   }
  ]
 }

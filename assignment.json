@@ -276,7 +276,8 @@
       "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
      }
     ]
-   }
+   },
+   "sameAs": "prebuilt-chat"
   },
   {
    "id": "prebuilt-popup",
@@ -322,7 +323,8 @@
       "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
      }
     ]
-   }
+   },
+   "sameAs": "prebuilt-chat"
   },
   {
    "id": "chat-controls",
@@ -580,7 +582,8 @@
      "asked something to reason about",
      "no card, only the answer"
     ]
-   }
+   },
+   "sameAs": "reasoning-messages"
   },
   {
    "id": "multimodal",
@@ -667,7 +670,8 @@
       "caption": "No Agent Spec code on this page (FINDINGS.md #20)"
      }
     ]
-   }
+   },
+   "sameAs": "prebuilt-chat"
   },
   {
    "id": "prebuilt-components-copilot-threads-drawer",
@@ -824,7 +828,8 @@
      "asked for a bar chart of quarterly sales",
      "no chart, only text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "tool-rendering",
@@ -922,7 +927,8 @@
      "asked for a short poem",
      "panel stays empty, no state ever comes"
     ]
-   }
+   },
+   "sameAs": "shared-state"
   },
   {
    "id": "components",
@@ -1005,7 +1011,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-catalogs",
@@ -1046,7 +1053,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-standard-catalog",
@@ -1087,7 +1095,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-state-actions",
@@ -1128,7 +1137,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-theming",
@@ -1169,7 +1179,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-transports",
@@ -1210,7 +1221,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-markdown-mode",
@@ -1251,7 +1263,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "components-from-a2ui",
@@ -1292,7 +1305,8 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   }
+   },
+   "sameAs": "frontend-tools"
   },
   {
    "id": "a2ui",
