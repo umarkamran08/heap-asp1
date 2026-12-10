@@ -755,6 +755,20 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "the shoes belong in the product row of the page, not in a chat bubble",
+      "caption": "On Agent Spec the reply stays in the chat and the row never changes (FINDINGS.md #4)"
+     },
+     {
+      "text": "The agent reads it in each run that starts while the target is mounted",
+      "caption": "The adapter never reads the run's context, so the description never reaches the agent (#4, #9)"
+     },
+     {
+      "text": "The targets that are mounted, with their descriptions and component limits, and the chat target.",
+      "caption": "None of it reaches the Agent Spec agent: the adapter passes on the messages only (#4, #9)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -796,6 +810,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The agent gets the descriptions and the schemas.",
+      "caption": "They never reach the Agent Spec agent (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -838,6 +858,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "the agent already knows how to use",
+      "caption": "The Agent Spec agent is never told about them (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -880,6 +906,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "a product card that the agent rendered",
+      "caption": "The agent can't render the card (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -922,6 +954,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "The standard components look neutral by default.",
+      "caption": "None of them ever renders, so there is nothing to theme (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -964,6 +1002,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "agents that use the run's tools and context",
+      "caption": "The Agent Spec adapter reads neither (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -1006,6 +1050,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "this works with any AG-UI agent that streams text",
+      "caption": "Not with Agent Spec: its adapter drops the context entries the mode needs (#4, #9)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",
@@ -1048,6 +1098,12 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "the agent writes operations, and the browser renders your components",
+      "caption": "The agent never gets the tool or the catalog (#4)"
+     }
+    ],
     "note": [
      "page says the agent renders the components from this page",
      "asked for it in the chat",

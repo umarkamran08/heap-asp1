@@ -3,11 +3,55 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, surfaces page, Agent Spec on React, and umm, it says the agent renders these components right into the surfaces on the page."
+   "text": "Alright, so this is the surfaces page, Agent Spec on React, and umm, it's not working."
+  },
+  {
+   "at": "evidence",
+   "text": "So it says you ask for shoes in the chat, and they show up in the product row. On Agent Spec that row just never changes."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Here you write what the area is for, and the agent's meant to read that. But uh, the Agent Spec agent never gets it."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And here's why. The agent's supposed to get all of this on every run, but the Agent Spec adapter only passes on the chat messages."
+  },
+  {
+   "at": "+",
+   "text": "So it doesn't know these areas exist, and it never gets the tool to draw in them."
+  },
+  {
+   "at": "also",
+   "text": "Same on catalogs, the agent never gets the components."
+  },
+  {
+   "at": "also#2",
+   "text": "Standard catalog, uh, it doesn't know these either."
+  },
+  {
+   "at": "also#3",
+   "text": "State and actions, that card never renders."
+  },
+  {
+   "at": "also#4",
+   "text": "Theming, same, nothing renders, so nothing to style."
+  },
+  {
+   "at": "also#5",
+   "text": "Transports, it needs the tools and context, those get dropped."
+  },
+  {
+   "at": "also#6",
+   "text": "Markdown mode says any agent works, but not this one."
+  },
+  {
+   "at": "also#7",
+   "text": "And adopt from A2UI, same again, nothing renders."
   },
   {
    "at": "ide",
-   "text": "So this is the app with the page's surfaces code, nothing changed."
+   "text": "So this is the app, that's the page's surfaces code, copied straight in."
   },
   {
    "at": "+",
@@ -19,15 +63,15 @@
   },
   {
    "at": "demo",
-   "text": "Alright, let's see it in action."
+   "text": "Alright, let's run it."
   },
   {
    "at": "action",
-   "text": "I'm asking for two running shoes in the featured products area, with a price and an image each."
+   "text": "I'm asking for two running shoes in the featured products area, that's the bit on the left with the tee and the tote."
   },
   {
    "at": "+",
-   "text": "It's a longer prompt, umm, so it takes a few seconds to type out, and then I'll send it and we'll see what the agent puts in that featured area."
+   "text": "It should swap those two for shoe cards."
   },
   {
    "at": "sent",
@@ -39,15 +83,15 @@
   },
   {
    "at": "result",
-   "text": "Ok, it writes something that looks like products in its message, but that's just markdown text, the featured area on the page never changes."
-  },
-  {
-   "at": "also",
-   "text": "And the other components pages, catalogs, standard catalog, uh, state and actions, theming, transports, markdown mode and adopt from A2UI, all have the same issue, what they need from the app never reaches the agent."
+   "text": "And yeah, it only answers in the chat. On the left it's still the tee and the tote, no shoe cards."
   },
   {
    "at": "+",
-   "text": "So, uh, all of these need fixing."
+   "text": "The agent doesn't know that area's there, and it's got no tool to draw in it, so umm, all it can do is write text."
+  },
+  {
+   "at": "+",
+   "text": "And that's why the other seven pages don't work either, so please take a look at this one."
   }
  ],
  "page": "components-surfaces"

@@ -41,7 +41,7 @@ export interface DocEvidence {
 
 // The finding per page (Notepad note, doc evidence, level) lives on the page's record in
 // assignment.json (`finding`), read by core/findings.ts. Edit it there, not here.
-export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE } = loadFindings();
+export const { FINDING_NOTES, FINDING_EVIDENCE, KNOWN_ISSUE, COVERS } = loadFindings();
 
 
 /**
@@ -490,6 +490,8 @@ const keyboardSend: PageActionHandler = async (page, config, _root, ctx) => {
   logAction('type', describe(input), 'ok', { text: config.prompt });
   await sleep(400);
   if (!(await input.inputValue().catch(() => config.prompt)).trim()) await input.fill(config.prompt);
+  // A combined failure video says what should happen before the prompt goes out (AUTORECORDER §2a).
+  if (isFlowV2() && COVERS[config.id]?.length) await voiceGate('sent');
   const sentAt = Date.now();
   await page.keyboard.press('Enter');
   logAction('key', 'Enter');
