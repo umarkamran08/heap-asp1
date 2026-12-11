@@ -1,54 +1,24 @@
 {
  "clip": "AGENTSPEC-react-24-ComponentsCatalogs",
+ "page": "components-catalogs",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "This is the catalogs page for Agent Spec on React, and it says the agent renders the components from your catalog in the chat."
+   "text": "I'm on the Catalogs page, Agent Spec on React, and I wanted to report an issue."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, the catalog is straight from the doc."
+   "at": "evidence",
+   "text": "So a catalog's what tells the agent which components it can render, and what props they take."
   },
   {
-   "at": "+",
-   "text": "Then the page that wires it up, and the quickstart agent."
-  },
-  {
-   "at": "versions",
-   "text": "And the versions it installed today."
-  },
-  {
-   "at": "demo",
-   "text": "Let's give it a shot."
+   "at": "evidence#2",
+   "text": "This passes the catalog to the provider. But, uh, that's only the frontend. There's nothing on this page for the Agent Spec agent."
   },
   {
    "at": "+",
-   "text": "The chat's on the right, umm, nothing special about it."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for two shoes as product cards in a grid, so the catalog's cards should render."
-  },
-  {
-   "at": "+",
-   "text": "Typing it in and sending."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, now we wait."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
-  },
-  {
-   "at": "result",
-   "text": "So it answers with pictures and prices, but umm, that's all markdown in the message, none of the catalog's card components render."
-  },
-  {
-   "at": "+",
-   "text": "Could you take a look at this one?"
+   "text": "So you can't tell how your agent gets that catalog. Please add that part. Thank you."
   }
- ],
- "page": "components-catalogs"
+ ]
 }

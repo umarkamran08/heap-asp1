@@ -490,9 +490,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-14-Multimodal",
-     "loom": "https://www.loom.com/share/711d6368c4044388ac9c95a692df5c25",
+     "loom": "https://www.loom.com/share/fd76b7b724a14cab83d2f4fd0550fe60",
      "narration": "narration/scripts/AGENTSPEC-react-14-Multimodal.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -707,13 +707,28 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-22-Components",
-     "loom": "https://www.loom.com/share/023a164c87fa46b998519f9e72d5ce0f",
+     "loom": "https://www.loom.com/share/2987df891b5648f9acfc126179311d04",
      "narration": "narration/scripts/AGENTSPEC-react-22-Components.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "\"Compare these three plans\" wants a table.",
+      "select": "\"Compare these three plans\" wants a table."
+     },
+     {
+      "text": "Your agent must pass the run's tools and context to its model, as in step 2.",
+      "select": "Your agent must pass the run's tools and context to its model, as in step 2."
+     },
+     {
+      "text": "The agent is a built-in agent in factory mode",
+      "caption": "The only agent setup is a built-in agent, not Agent Spec",
+      "select": "The agent is a built-in agent in factory mode"
+     }
+    ],
     "note": [
      "page says the agent renders a component surface in the chat",
      "asked for it in the chat",
@@ -748,9 +763,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/3446ce7a99514ff48220055c7b03b552",
+     "loom": "https://www.loom.com/share/2c14270b49104ecfa872b4f195ff45fb",
      "narration": "narration/scripts/AGENTSPEC-react-23-ComponentsSurfaces.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -761,11 +776,7 @@
       "caption": "On Agent Spec the reply stays in the chat and the row never changes (FINDINGS.md #4)"
      },
      {
-      "text": "The agent reads it in each run that starts while the target is mounted",
-      "caption": "The adapter never reads the run's context, so the description never reaches the agent (#4, #9)"
-     },
-     {
-      "text": "The targets that are mounted, with their descriptions and component limits, and the chat target.",
+      "text": "generativeUI={{ ui: shopUI, errorBoundary: { onError: (info) => console.warn(info.kind, info.surfaceId, info.error.message), fallback: ({ retry }) => <button onClick={retry}>Try again</button>, }, }}",
       "caption": "None of it reaches the Agent Spec agent: the adapter passes on the messages only (#4, #9)"
      }
     ],
@@ -812,8 +823,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "The agent gets the descriptions and the schemas.",
-      "caption": "They never reach the Agent Spec agent (#4)"
+      "text": "A catalog lists the components that the agent can use.",
+      "select": "A catalog lists the components that the agent can use."
+     },
+     {
+      "text": "generativeUI={{ ui: shopUI }}",
+      "caption": "Frontend only; the page has no Agent Spec agent setup (#4)",
+      "select": "generativeUI={{ ui: shopUI }}"
      }
     ],
     "note": [
@@ -821,8 +837,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-standard-catalog",
@@ -860,7 +875,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "the agent already knows how to use",
+      "text": "generativeUI={{ ui: standardUI }}",
       "caption": "The Agent Spec agent is never told about them (#4)"
      }
     ],
@@ -908,8 +923,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "a product card that the agent rendered",
-      "caption": "The agent can't render the card (#4)"
+      "text": "You want a product card that the agent rendered to act like the rest of your app.",
+      "select": "You want a product card that the agent rendered to act like the rest of your app."
+     },
+     {
+      "text": "state: { cart: cartSchema },",
+      "caption": "Frontend only; the page has no Agent Spec agent setup (#4)",
+      "select": "state: { cart: cartSchema },"
      }
     ],
     "note": [
@@ -917,8 +937,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-theming",
@@ -956,7 +975,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "The standard components look neutral by default.",
+      "text": "generativeUI={{ ui: standardUI, theme: { \"--a2ui-color-accent\": \"#d97706\", \"--a2ui-font-family\": \"Inter, sans-serif\", \"--a2ui-radius-md\": \"10px\", }, }}",
       "caption": "None of them ever renders, so there is nothing to theme (#4)"
      }
     ],
@@ -1004,8 +1023,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "agents that use the run's tools and context",
-      "caption": "The Agent Spec adapter reads neither (#4)"
+      "text": "The agent must send the UI to the app somehow",
+      "select": "The agent must send the UI to the app somehow"
+     },
+     {
+      "text": "The built-in agent does this. For a LangChain Python agent, add CopilotKitMiddleware.",
+      "caption": "The built-in and LangChain agents only, nothing for Agent Spec (#4)",
+      "select": "The built-in agent does this. For a LangChain Python agent, add CopilotKitMiddleware."
      }
     ],
     "note": [
@@ -1013,8 +1037,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-markdown-mode",
@@ -1052,8 +1075,17 @@
     "level": 2,
     "evidence": [
      {
-      "text": "this works with any AG-UI agent that streams text",
-      "caption": "Not with Agent Spec: its adapter drops the context entries the mode needs (#4, #9)"
+      "text": "Move the slider to change the seat count.",
+      "select": "Move the slider to change the seat count."
+     },
+     {
+      "text": "put the run's context entries into its system prompt",
+      "select": "put the run's context entries into its system prompt"
+     },
+     {
+      "text": "ui = input.forwarded_props[\"copilotkit\"][\"ui\"]",
+      "caption": "Only a generic Python example, nothing for Agent Spec (#4, #9)",
+      "select": "ui = input.forwarded_props[\"copilotkit\"][\"ui\"]"
      }
     ],
     "note": [
@@ -1061,8 +1093,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-from-a2ui",
@@ -1100,8 +1131,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "the agent writes operations, and the browser renders your components",
-      "caption": "The agent never gets the tool or the catalog (#4)"
+      "text": "generativeUI={{ ui: appUI }}",
+      "select": "generativeUI={{ ui: appUI }}"
+     },
+     {
+      "text": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
+      "caption": "With Agent Spec the tool never reaches the agent, and the page doesn't say so (#4)",
+      "select": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide."
      }
     ],
     "note": [
@@ -1109,8 +1145,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "a2ui",
@@ -1139,9 +1174,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-31-A2UI",
-     "loom": "https://www.loom.com/share/8c7fa040abfa471fb8be3e05405ed054",
+     "loom": "https://www.loom.com/share/30a7fd8ecc8542758dfd0bc3f0511855",
      "narration": "narration/scripts/AGENTSPEC-react-31-A2UI.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -1505,9 +1540,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-45-GovernedActions",
-     "loom": "https://www.loom.com/share/957ae8fe14664d1f87d173542e6b0a9e",
+     "loom": "https://www.loom.com/share/02014d232f1940138790fce8186c756c",
      "narration": "narration/scripts/AGENTSPEC-react-45-GovernedActions.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -1557,9 +1592,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-46-WebMCP",
-     "loom": "https://www.loom.com/share/680551fdf3fe486fae6a922a4f46cd31",
+     "loom": "https://www.loom.com/share/095b89416702433781484d02659e19a6",
      "narration": "narration/scripts/AGENTSPEC-react-46-WebMCP.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {

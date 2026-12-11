@@ -1,98 +1,80 @@
 {
  "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "page": "components-surfaces",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, so this is the surfaces page, Agent Spec on React, and umm, it's not working."
+   "text": "I'm on the Surfaces page, Agent Spec on React, and I wanted to report an issue. A surface is a part of your page that the agent can fill with its own UI."
   },
   {
    "at": "evidence",
-   "text": "So it says you ask for shoes in the chat, and they show up in the product row. On Agent Spec that row just never changes."
+   "text": "So in their example, if I ask for running shoes, the agent should put them in the product row, not in the chat."
   },
   {
    "at": "evidence#2",
-   "text": "Here you write what the area is for, and the agent's meant to read that. But uh, the Agent Spec agent never gets it."
-  },
-  {
-   "at": "evidence#3",
-   "text": "And here's why. The agent's supposed to get all of this on every run, but the Agent Spec adapter only passes on the chat messages."
+   "text": "But that's not what's happening, and it's because of this code. It's supposed to give the agent my components and a tool to show them, but the Agent Spec adapter only passes on the chat messages, so the agent never gets either."
   },
   {
    "at": "+",
-   "text": "So it doesn't know these areas exist, and it never gets the tool to draw in them."
+   "text": "And these pages need the same thing, so they don't work either."
   },
   {
    "at": "also",
-   "text": "Same on catalogs, the agent never gets the components."
+   "text": "It's the same on Catalogs, the agent never gets the components."
   },
   {
    "at": "also#2",
-   "text": "Standard catalog, uh, it doesn't know these either."
+   "text": "On Standard Catalog, it doesn't know these either."
   },
   {
    "at": "also#3",
-   "text": "State and actions, that card never renders."
+   "text": "On State and Actions, this product card never renders in the chat."
   },
   {
    "at": "also#4",
-   "text": "Theming, same, nothing renders, so nothing to style."
+   "text": "On Theming, nothing renders, so there's nothing to style."
   },
   {
    "at": "also#5",
-   "text": "Transports, it needs the tools and context, those get dropped."
+   "text": "Transports says the agent needs the tools and the context, and it gets neither."
   },
   {
    "at": "also#6",
-   "text": "Markdown mode says any agent works, but not this one."
+   "text": "Markdown Mode says any agent works, but this one doesn't."
   },
   {
    "at": "also#7",
-   "text": "And adopt from A2UI, same again, nothing renders."
+   "text": "And Adopt from A2UI is the same again, nothing renders."
   },
   {
    "at": "ide",
-   "text": "So this is the app, that's the page's surfaces code, copied straight in."
-  },
-  {
-   "at": "+",
-   "text": "And the agent is the one from the quickstart."
+   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
   },
   {
    "at": "versions",
-   "text": "These are the versions for today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's run it, umm, and see what the featured products area does."
+   "text": "So in the demo, this is that row, with two products already in it."
   },
   {
    "at": "action",
-   "text": "I'm asking for two running shoes in the featured products area, that's the bit on the left with the tee and the tote."
-  },
-  {
-   "at": "+",
-   "text": "So what should happen is, umm, those two get swapped for shoe cards, with a picture and a price, right there on the page."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's running."
-  },
-  {
-   "at": "waiting",
-   "text": "Still going."
+   "text": "If I ask for two running shoes, they should show up here, in place of these two."
   },
   {
    "at": "result",
-   "text": "And yeah, it only answers in the chat. On the left it's still the tee and the tote, no shoe cards."
+   "text": "But, uh, the row is still the same, and the shoes only show up in the chat."
   },
   {
    "at": "+",
-   "text": "The agent doesn't know that area's there, and it's got no tool to draw in it, so umm, all it can do is write text."
+   "text": "So that's the issue I was talking about."
   },
   {
    "at": "+",
-   "text": "And that's why the other seven pages don't work either, so please take a look at this one."
+   "text": "So please either fix the adapter, or say on these pages that they don't work with Agent Spec. Thank you."
   }
- ],
- "page": "components-surfaces"
+ ]
 }

@@ -33,7 +33,8 @@ jobs:
       fail-fast: false
       matrix:
         include:   # pages: <recorder page id>:<clip>
-          - {shard: 1, pages: "governed-actions:AGENTSPEC-react-45-GovernedActions"}
+          - {shard: 1, pages: "components:AGENTSPEC-react-22-Components components-state-actions:AGENTSPEC-react-26-ComponentsStateActions components-markdown-mode:AGENTSPEC-react-29-ComponentsMarkdownMode"}
+          - {shard: 2, pages: "components-catalogs:AGENTSPEC-react-24-ComponentsCatalogs components-transports:AGENTSPEC-react-28-ComponentsTransports components-from-a2ui:AGENTSPEC-react-30-ComponentsFromA2UI"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:
@@ -176,6 +177,7 @@ jobs:
             if [ ! -s "$v.webm" ] || [ ! -s "$v.timeline.json" ]; then
               echo "::error::$clip: no clip or timeline"; bad=1; continue
             fi
+            mkdir -p out/raw; cp "$v.webm" "$v.timeline.json" out/raw/
             # First fit finds the silences; the retimed video and its timeline are what gets voiced.
             python .qa/narrate/narrate.py fit --audio-dir narration/audio --clip "$v.webm" --out "out/$clip.fit.json" "$s" "$v.timeline.json" > /dev/null
             r="$(cygpath -m "$RUNNER_TEMP")/rt/$clip"; mkdir -p "$(dirname "$r")"

@@ -1,42 +1,28 @@
 {
  "clip": "AGENTSPEC-react-29-ComponentsMarkdownMode",
+ "page": "components-markdown-mode",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is markdown mode, Agent Spec on React, and the page says the agent writes the components right into its markdown reply."
+   "text": "I'm on the Markdown Mode page, Agent Spec on React, and I wanted to report an issue."
   },
   {
-   "at": "ide",
-   "text": "This is the app with the page's markdown mode setup."
+   "at": "evidence",
+   "text": "So the agent's supposed to write UI right inside its markdown reply, like a working slider."
   },
   {
-   "at": "versions",
-   "text": "And here are the versions it's on."
+   "at": "evidence#2",
+   "text": "For other agents, it says to put the run's context entries into the system prompt."
   },
   {
-   "at": "demo",
-   "text": "Let's check it in the browser."
-  },
-  {
-   "at": "action",
-   "text": "Same kind of thing, I'm asking for a card with a seats slider and a price label."
-  },
-  {
-   "at": "sent",
-   "text": "Let's see."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, give it a sec."
-  },
-  {
-   "at": "result",
-   "text": "And I just get text back, umm, no card in the chat."
+   "at": "evidence#3",
+   "text": "But, uh, all it gives you is this generic Python example. There's nothing for Agent Spec."
   },
   {
    "at": "+",
-   "text": "So that's another one to look at."
+   "text": "So it's not clear where that goes in an Agent Spec agent. Please add that step. Thank you."
   }
- ],
- "page": "components-markdown-mode"
+ ]
 }

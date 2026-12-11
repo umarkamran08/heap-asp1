@@ -1,0 +1,11 @@
+{
+ "text": "This declares the cart state in the catalog. But, uh, the page is all frontend, there's nothing for the Agent Spec agent that renders the card.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.65,
+ "file": "0722454eefe00a0a4706f2ecbe67d6b7.mp3",
+ "clip": "AGENTSPEC-react-26-ComponentsStateActions",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

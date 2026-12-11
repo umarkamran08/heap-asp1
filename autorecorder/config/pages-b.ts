@@ -37,22 +37,23 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components', look: 'b' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
+    id: 'components', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
     docPath: 'generative-ui/components', route: 'generative-ui/components',
     ideFile: 'frontend/app/generative-ui/components/providers.tsx', startLine: 1, endLine: 14,
     prompt: 'Compare the Starter, Team, and Enterprise plans in a table',
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-surfaces', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
+    id: 'components-surfaces', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
     docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components-sub/surfaces',
-    ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 47,
+    ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 29, endLine: 38,
     extraTabs: [QUICKSTART_AGENT],
-    prompt: "Show two running shoes in the featured products area: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.",
+    demoFocus: '.flex-1.p-6 .flex.gap-4 > :last-child', // the product row's cards
+    prompt: "Show two running shoes in the featured products area. No questions.",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-catalogs', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Catalogs', videoName: 'ComponentsCatalogs',
+    id: 'components-catalogs', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Catalogs', videoName: 'ComponentsCatalogs',
     docPath: 'generative-ui/components/catalogs', route: 'generative-ui/components-sub/catalogs',
     ideFile: 'frontend/app/generative-ui/components-sub/catalogs/catalog.tsx', startLine: 1, endLine: 42,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/catalogs/page.tsx', startLine: 1, endLine: 14 }, QUICKSTART_AGENT],
@@ -68,7 +69,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-state-actions', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
+    id: 'components-state-actions', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components: State and actions', videoName: 'ComponentsStateActions',
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
     ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 1, endLine: 53,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/state-and-actions/page.tsx', startLine: 1, endLine: 45 }, QUICKSTART_AGENT],
@@ -84,7 +85,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-transports', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Transports', videoName: 'ComponentsTransports',
+    id: 'components-transports', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Transports', videoName: 'ComponentsTransports',
     docPath: 'generative-ui/components/transports', route: 'generative-ui/components-sub/transports',
     ideFile: 'frontend/app/generative-ui/components-sub/transports/page.tsx', startLine: 1, endLine: 14,
     extraTabs: [QUICKSTART_AGENT],
@@ -92,7 +93,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-markdown-mode', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Markdown mode', videoName: 'ComponentsMarkdownMode',
+    id: 'components-markdown-mode', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Markdown mode', videoName: 'ComponentsMarkdownMode',
     docPath: 'generative-ui/components/markdown-mode', route: 'generative-ui/components-sub/markdown-mode',
     ideFile: 'frontend/app/generative-ui/components-sub/markdown-mode/page.tsx', startLine: 1, endLine: 14,
     extraTabs: [QUICKSTART_AGENT],
@@ -100,7 +101,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-from-a2ui', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Adopt from A2UI', videoName: 'ComponentsFromA2UI',
+    id: 'components-from-a2ui', look: 'b' as const, shape: 'doc' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Adopt from A2UI', videoName: 'ComponentsFromA2UI',
     docPath: 'generative-ui/components/from-a2ui', route: 'generative-ui/components-sub/from-a2ui',
     ideFile: 'frontend/app/generative-ui/components-sub/from-a2ui/page.tsx', startLine: 1, endLine: 36,
     extraTabs: [QUICKSTART_AGENT],

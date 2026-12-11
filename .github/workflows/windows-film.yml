@@ -34,8 +34,7 @@ jobs:
       fail-fast: false
       matrix:
         include:   # pages: <page id>:<clip>
-          - {shard: 1, pages: "multimodal:AGENTSPEC-react-14-Multimodal components:AGENTSPEC-react-22-Components"}
-          - {shard: 2, pages: "a2ui:AGENTSPEC-react-31-A2UI webmcp:AGENTSPEC-react-46-WebMCP"}
+          - {shard: 1, pages: "components-surfaces:AGENTSPEC-react-23-ComponentsSurfaces"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:
