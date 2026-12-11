@@ -44,11 +44,11 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-surfaces', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
+    id: 'components-surfaces', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
     docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components-sub/surfaces',
     ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 47,
     extraTabs: [QUICKSTART_AGENT],
-    prompt: "Show two running shoes in the featured products area: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.",
+    prompt: "Show two running shoes in the featured products area. No questions.",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {

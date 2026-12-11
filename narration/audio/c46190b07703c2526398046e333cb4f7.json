@@ -1,0 +1,11 @@
+{
+ "text": "So the agent's supposed to pause for approval before it runs a tool with side effects.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.407,
+ "file": "c46190b07703c2526398046e333cb4f7.mp3",
+ "clip": "AGENTSPEC-react-45-GovernedActions",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

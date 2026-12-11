@@ -1,98 +1,76 @@
 {
  "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "page": "components-surfaces",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, so this is the surfaces page, Agent Spec on React, and umm, it's not working."
+   "text": "This is the Surfaces page, Agent Spec on React, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So it says you ask for shoes in the chat, and they show up in the product row. On Agent Spec that row just never changes."
+   "text": "So if I ask for shoes in the chat, they're supposed to show up in the product row of my page."
   },
   {
    "at": "evidence#2",
-   "text": "Here you write what the area is for, and the agent's meant to read that. But uh, the Agent Spec agent never gets it."
+   "text": "For that, the agent has to read the description of that row, every time it runs."
   },
   {
    "at": "evidence#3",
-   "text": "And here's why. The agent's supposed to get all of this on every run, but the Agent Spec adapter only passes on the chat messages."
-  },
-  {
-   "at": "+",
-   "text": "So it doesn't know these areas exist, and it never gets the tool to draw in them."
+   "text": "And it should get this list of targets too, but, uh, the Agent Spec adapter only passes on the chat messages."
   },
   {
    "at": "also",
-   "text": "Same on catalogs, the agent never gets the components."
+   "text": "It's the same on Catalogs, the agent never gets the components."
   },
   {
    "at": "also#2",
-   "text": "Standard catalog, uh, it doesn't know these either."
+   "text": "On Standard Catalog, it doesn't know these either."
   },
   {
    "at": "also#3",
-   "text": "State and actions, that card never renders."
+   "text": "On State and Actions, this product card never renders in the chat."
   },
   {
    "at": "also#4",
-   "text": "Theming, same, nothing renders, so nothing to style."
+   "text": "On Theming, nothing renders, so there's nothing to style."
   },
   {
    "at": "also#5",
-   "text": "Transports, it needs the tools and context, those get dropped."
+   "text": "Transports says the agent needs the tools and the context, and it gets neither."
   },
   {
    "at": "also#6",
-   "text": "Markdown mode says any agent works, but not this one."
+   "text": "Markdown Mode says any agent works, but this one doesn't."
   },
   {
    "at": "also#7",
-   "text": "And adopt from A2UI, same again, nothing renders."
+   "text": "And Adopt from A2UI is the same again, nothing renders."
   },
   {
    "at": "ide",
-   "text": "So this is the app, that's the page's surfaces code, copied straight in."
-  },
-  {
-   "at": "+",
-   "text": "And the agent is the one from the quickstart."
+   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
   },
   {
    "at": "versions",
-   "text": "These are the versions for today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's run it, umm, and see what the featured products area does."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking for two running shoes in the featured products area, that's the bit on the left with the tee and the tote."
-  },
-  {
-   "at": "+",
-   "text": "So what should happen is, umm, those two get swapped for shoe cards, with a picture and a price, right there on the page."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's running."
-  },
-  {
-   "at": "waiting",
-   "text": "Still going."
+   "text": "if I ask it for two running shoes, they should show up as cards in the featured products on the left."
   },
   {
    "at": "result",
-   "text": "And yeah, it only answers in the chat. On the left it's still the tee and the tote, no shoe cards."
+   "text": "But, uh, as you can see the row didn't change, it only replies in the chat."
   },
   {
    "at": "+",
-   "text": "The agent doesn't know that area's there, and it's got no tool to draw in it, so umm, all it can do is write text."
-  },
-  {
-   "at": "+",
-   "text": "And that's why the other seven pages don't work either, so please take a look at this one."
+   "text": "And that's why the other seven pages don't work either. So please check this one. Thank you."
   }
- ],
- "page": "components-surfaces"
+ ]
 }
