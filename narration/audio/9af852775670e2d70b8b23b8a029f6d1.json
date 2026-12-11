@@ -1,0 +1,11 @@
+{
+ "text": "I'm on the Multimodal Attachments page, Agent Spec on React, and I'm reporting an issue. This snippet lets you attach files that the agent can look at.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.805,
+ "file": "9af852775670e2d70b8b23b8a029f6d1.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

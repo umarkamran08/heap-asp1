@@ -1,53 +1,39 @@
 {
  "clip": "AGENTSPEC-react-14-Multimodal",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, multimodal attachments for Agent Spec on React, and umm, the page says the AI can see the file you attach and respond to it."
+   "text": "I'm on the Multimodal Attachments page, Agent Spec on React, and I'm reporting an issue. This snippet lets you attach files that the agent can look at."
   },
   {
    "at": "ide",
-   "text": "So here's the project, the chat setup is straight from the doc."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "added",
-   "text": "This little bit wasn't on the page, I added it."
+   "text": "and this part I added myself, to run it,"
   },
   {
    "at": "versions",
-   "text": "These are the versions it's running on."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's see how it goes."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So I'm attaching a picture through the plus button, the way the page shows it."
-  },
-  {
-   "at": "+",
-   "text": "And then I'm asking what's in it, umm, it should describe the image."
-  },
-  {
-   "at": "+",
-   "text": "Just typing the question and sending it, umm, now."
-  },
-  {
-   "at": "sent",
-   "text": "It's processing, one sec."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still waiting."
+   "text": "if I attach a picture and ask what's in this image, it should tell me what it shows."
   },
   {
    "at": "result",
-   "text": "Ok, the image uploads fine, but the agent can't really tell what's in my picture."
+   "text": "Uh, it uploads fine, but as you can see the agent can't really tell what's in it."
   },
   {
    "at": "+",
-   "text": "So, umm, worth a look when you get a chance."
+   "text": "So please look into this one. Thank you."
   }
  ],
  "page": "multimodal"

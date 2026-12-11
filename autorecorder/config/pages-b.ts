@@ -37,14 +37,9 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components', findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
+    id: 'components', look: 'b' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
     docPath: 'generative-ui/components', route: 'generative-ui/components',
     ideFile: 'frontend/app/generative-ui/components/providers.tsx', startLine: 1, endLine: 14,
-    extraTabs: [
-      { filePath: 'frontend/app/generative-ui/components/page.tsx', startLine: 1, endLine: 7 },
-      { filePath: 'frontend/app/api/copilotkit-components-builtin/[[...slug]]/route.ts', startLine: 1, endLine: 40 },
-      QUICKSTART_AGENT,
-    ],
     prompt: 'Compare the Starter, Team, and Enterprise plans in a table',
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
@@ -113,10 +108,9 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'a2ui', findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
+    id: 'a2ui', look: 'b' as const, findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
     docPath: 'generative-ui/a2ui', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 26,
-    extraTabs: [{ filePath: 'frontend/app/declarative-gen-ui/a2ui/catalog.ts', startLine: 1, endLine: 22 }, QUICKSTART_AGENT],
     prompt: "Show me my sales dashboard for this quarter",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },

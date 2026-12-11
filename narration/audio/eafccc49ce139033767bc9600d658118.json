@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it uploads fine, but as you can see the agent can't really tell what's in it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.994,
+ "file": "eafccc49ce139033767bc9600d658118.mp3",
+ "clip": "AGENTSPEC-react-14-Multimodal",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

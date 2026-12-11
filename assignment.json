@@ -1155,8 +1155,8 @@
     ],
     "evidence": [
      {
-      "text": "it enables A2UI and it injects the A2UI tool into your agent.",
-      "caption": "Injected tool never reaches the Agent Spec agent (FINDINGS.md #4)"
+      "text": "<CopilotKit runtimeUrl=\"/api/copilotkit\" a2ui={{ catalog: myCatalog }}>",
+      "caption": "The A2UI tool never reaches the Agent Spec agent"
      }
     ]
    }

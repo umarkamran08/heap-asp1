@@ -1,0 +1,11 @@
+{
+ "text": "This is the Components and Surfaces page, Agent Spec on React, and I wanted to report an issue. The agent is supposed to show real components right in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.722,
+ "file": "d195b656c2d5371fdedf1cc3f35ac13b.mp3",
+ "clip": "AGENTSPEC-react-22-Components",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

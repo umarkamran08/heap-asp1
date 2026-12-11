@@ -1,0 +1,11 @@
+{
+ "text": "The agent on this page is the built-in one, not Agent Spec. So please add that. Thank you.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.284,
+ "file": "4ffde9eafedcdcefa16bf02e1db9f0b4.mp3",
+ "clip": "AGENTSPEC-react-22-Components",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

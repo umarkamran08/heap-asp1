@@ -1,61 +1,43 @@
 {
  "clip": "AGENTSPEC-react-31-A2UI",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the A2UI page for Agent Spec on React, and umm, there's a real problem on it."
+   "text": "I'm reporting an issue on the A2UI page, this is Agent Spec on React."
   },
   {
    "at": "evidence",
-   "text": "So the page says the catalog turns A2UI on and injects the tool into your agent, but, umm, the Agent Spec adapter never hands the run's tools to the agent."
+   "text": "So passing a catalog here is supposed to let the agent show UI in the chat."
   },
   {
    "at": "ide",
-   "text": "This is my project, the provider and catalog code from the doc."
+   "text": "So this is my project, and I have the page's code in here,"
   },
   {
    "at": "added",
-   "text": "These files I had to take from the other page, umm, the steps here are empty."
-  },
-  {
-   "at": "added#2",
-   "text": "And this part too, I added it for the same reason, umm, nothing for it on this page."
+   "text": "but this part I took from the built-in agent page, it's not on this one,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's open the page, umm, and wait for the chat to show up."
+   "text": "So moving to the demo, this is the page with the chat on it,"
   },
   {
    "at": "action",
-   "text": "I'm asking for my sales dashboard, umm, which should come back as an A2UI surface in the chat."
-  },
-  {
-   "at": "+",
-   "text": "Should be a quick one, umm, if the tool gets through."
-  },
-  {
-   "at": "sent",
-   "text": "Just a sec."
+   "text": "and if I ask for my sales dashboard for this quarter, it should show one in the chat."
   },
   {
    "at": "result",
-   "text": "And no surface at all, it just answers in plain text."
-  },
-  {
-   "at": "server-error",
-   "text": "And the dev server's printing an error too, umm, though that's the usual Next.js one, not the actual cause."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the doc says A2UI just works once the catalog is there, but on Agent Spec the injected tool never reaches the agent, so nothing ever renders."
+   "text": "Uh, it replies, but as you can see it's just plain text, no dashboard."
   },
   {
    "at": "+",
-   "text": "Anyway, that's the issue, please have a look."
+   "text": "The tool for it never reaches the Agent Spec agent. So please take a look at this. Thank you."
   }
  ],
  "page": "a2ui"

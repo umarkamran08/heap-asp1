@@ -1,49 +1,35 @@
 {
  "clip": "AGENTSPEC-react-22-Components",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the components and surfaces page for Agent Spec on React, and it says the agent renders a component surface right in the chat."
+   "text": "This is the Components and Surfaces page, Agent Spec on React, and I wanted to report an issue. The agent is supposed to show real components right in the chat."
   },
   {
    "at": "ide",
-   "text": "Here's my project, umm, the providers file is the page's frontend code, copied as is."
-  },
-  {
-   "at": "+",
-   "text": "Then the page file, and the route file, which is the page's built-in agent code, that's what the doc gives you."
-  },
-  {
-   "at": "+",
-   "text": "And the agent behind it is the one from the quickstart."
+   "text": "This is my project, with the code from the page in it,"
   },
   {
    "at": "versions",
-   "text": "These are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok so, let's test it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking it to compare the starter, team and enterprise plans in a table, so a surface should render in the chat."
-  },
-  {
-   "at": "+",
-   "text": "Typing that in, and sending it."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, let's give it a moment."
+   "text": "if I ask it to compare the starter, team and enterprise plans in a table, it should show one in the chat."
   },
   {
    "at": "result",
-   "text": "And no table renders, umm, the agent only replies in plain text."
+   "text": "But, uh, as you can see no table renders, it only replies in plain text."
   },
   {
    "at": "+",
-   "text": "That's what I found on this page, please check it."
+   "text": "The agent on this page is the built-in one, not Agent Spec. So please add that. Thank you."
   }
  ],
  "page": "components"

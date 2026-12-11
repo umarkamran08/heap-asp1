@@ -95,10 +95,9 @@ export const PAGES_A = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'multimodal', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Multimodal Attachments', videoName: 'Multimodal',
+    id: 'multimodal', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Multimodal Attachments', videoName: 'Multimodal',
     docPath: 'multimodal-attachments', route: 'multimodal',
     ideFile: 'frontend/app/multimodal/page.tsx', startLine: 1, endLine: 18,
-    extraTabs: [QUICKSTART_TAB],
     prompt: 'What is in this image?',
   },
   {

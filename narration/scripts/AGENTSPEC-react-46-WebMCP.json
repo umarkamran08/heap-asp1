@@ -1,41 +1,35 @@
 {
  "clip": "AGENTSPEC-react-46-WebMCP",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the WebMCP page for Agent Spec on React, and umm, it's not working, this is the tool registration it shows."
+   "text": "I'm on the WebMCP page, Agent Spec on React, and there's an issue I wanted to report. This snippet gives the agent a search orders tool."
   },
   {
    "at": "ide",
-   "text": "Here's the project, the tool registration is straight from the doc."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "These are the versions it's using."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Let's give it a shot."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "Asking about my orders, so, umm, it should go and use the search orders tool for that."
-  },
-  {
-   "at": "sent",
-   "text": "Hmm, give it a moment."
-  },
-  {
-   "at": "waiting",
-   "text": "Still thinking."
+   "text": "if I ask which of my orders are shipped, it should use that tool."
   },
   {
    "at": "result",
-   "text": "And it never uses the search orders tool, it just answers on its own."
+   "text": "But, uh, it just answers on its own, it never uses the search orders tool."
   },
   {
    "at": "+",
-   "text": "That's all for this page, please check it."
+   "text": "So please check this one. Thank you."
   }
  ],
  "page": "webmcp"
