@@ -39,3 +39,5 @@ __pycache__/
 backend/agent.json
 # Quickstart starter scratch (CI: ci/quickstart-starter.sh)
 qa-scratch/
+# local scratch output of the plan check (evidence_check.mjs / versions.mjs); files already tracked stay tracked
+plan-out/

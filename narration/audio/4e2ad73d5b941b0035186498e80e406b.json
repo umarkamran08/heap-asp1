@@ -1,0 +1,11 @@
+{
+ "text": "And this says the runtime needs nothing else, the run just gets the tool. But, uh, with Agent Spec the tool never reaches the agent, and the page doesn't say that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.825,
+ "file": "4e2ad73d5b941b0035186498e80e406b.mp3",
+ "clip": "AGENTSPEC-react-30-ComponentsFromA2UI",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

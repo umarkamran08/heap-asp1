@@ -1,46 +1,24 @@
 {
  "clip": "AGENTSPEC-react-30-ComponentsFromA2UI",
+ "page": "components-from-a2ui",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, the adopt from A2UI page for Agent Spec on React, and it says your A2UI components render the same way here."
+   "text": "So this is the Adopt from A2UI page, Agent Spec on React, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "Here's my project, the custom components are from the doc."
+   "at": "evidence",
+   "text": "This line is supposed to let the agent use my own components in the chat."
   },
   {
-   "at": "versions",
-   "text": "These are the versions it installed."
-  },
-  {
-   "at": "demo",
-   "text": "Alright, running it now."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for two airport components with an arrow between them, San Francisco then New York."
+   "at": "evidence#2",
+   "text": "And this says the runtime needs nothing else, the run just gets the tool. But, uh, with Agent Spec the tool never reaches the agent, and the page doesn't say that."
   },
   {
    "at": "+",
-   "text": "Umm, and no questions back, just render it."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's replying, I think."
-  },
-  {
-   "at": "waiting",
-   "text": "Still working."
-  },
-  {
-   "at": "result",
-   "text": "And nothing shows, uh, just a text reply."
-  },
-  {
-   "at": "+",
-   "text": "Please take a look when you can."
+   "text": "So please add what an Agent Spec agent needs here. Thank you."
   }
- ],
- "page": "components-from-a2ui"
+ ]
 }

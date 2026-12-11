@@ -1,42 +1,44 @@
 {
  "clip": "AGENTSPEC-react-27-ComponentsTheming",
+ "page": "components-theming",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, theming page, Agent Spec on React, and the page says the agent's components render in the chat with your theme on them."
+   "text": "I'm on the Theming page, Agent Spec on React, and there's an issue here."
   },
   {
-   "at": "ide",
-   "text": "This is my app, the theme setup is copied from the doc."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed."
-  },
-  {
-   "at": "demo",
-   "text": "So, let's try this out."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a card with a title, a short description and a button, so it should come out themed."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's chewing on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Umm, still waiting."
-  },
-  {
-   "at": "result",
-   "text": "And no themed card, just a plain reply."
+   "at": "evidence",
+   "text": "So this is supposed to style the UI that the agent makes, like this orange color."
   },
   {
    "at": "+",
-   "text": "So yeah, worth fixing."
+   "text": "But the Agent Spec adapter only passes on the chat messages, so the agent never gets them."
+  },
+  {
+   "at": "ide",
+   "text": "So this is my project, this file has the code from the page, and this one is the agent,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are my CopilotKit versions."
+  },
+  {
+   "at": "demo",
+   "text": "Now moving to the demo,"
+  },
+  {
+   "at": "action",
+   "text": "if I ask it for a card with a subscribe button, it should come out in that color."
+  },
+  {
+   "at": "result",
+   "text": "But, uh, as you can see I only get the code as text, there's no card here,"
+  },
+  {
+   "at": "+",
+   "text": "so there's nothing for the theme to style. Please look into this one. Thank you."
   }
- ],
- "page": "components-theming"
+ ]
 }

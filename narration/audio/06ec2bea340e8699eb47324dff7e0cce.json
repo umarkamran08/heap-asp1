@@ -1,0 +1,11 @@
+{
+ "text": "So going back to the docs, the agent is supposed to get this list of surfaces on every run, but the Agent Spec adapter only passes on the chat messages. That's why it doesn't know this row exists.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.643,
+ "file": "06ec2bea340e8699eb47324dff7e0cce.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,46 +1,24 @@
 {
  "clip": "AGENTSPEC-react-26-ComponentsStateActions",
+ "page": "components-state-actions",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this is state and actions for Agent Spec on React, and the page says the agent renders product cards you can add to a cart."
+   "text": "Okay, this is the State and Actions page, Agent Spec on React, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "Here's the project, the catalog with the product card is straight from the page."
+   "at": "evidence",
+   "text": "So the agent's supposed to render a product card that reads and updates the cart in your app."
   },
   {
-   "at": "+",
-   "text": "Then the page with the cart on it, and the quickstart agent behind it."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions for today."
-  },
-  {
-   "at": "demo",
-   "text": "Let's load it up."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for two product cards, a runner and a trail shoe, so they should show up with an add to cart button."
+   "at": "evidence#2",
+   "text": "This declares the cart state in the catalog. But, uh, the page is all frontend, there's nothing for the Agent Spec agent that renders the card."
   },
   {
    "at": "+",
-   "text": "Typing it in, then sending."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's give it a few seconds."
-  },
-  {
-   "at": "result",
-   "text": "So no product cards show up, umm, the agent only answers in text, and the cart never fills."
-  },
-  {
-   "at": "+",
-   "text": "Please have a look at that one."
+   "text": "So you don't know how to set up the agent side. Please add that. Thank you."
   }
- ],
- "page": "components-state-actions"
+ ]
 }

@@ -1,42 +1,24 @@
 {
  "clip": "AGENTSPEC-react-28-ComponentsTransports",
+ "page": "components-transports",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "This one's the transports page for Agent Spec on React, and it says the agent renders the components through the transport you set up."
+   "text": "Okay, this is the Transports page, Agent Spec on React, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "So here's the project, the transport config is from the page."
+   "at": "evidence",
+   "text": "So the agent's supposed to send UI to the app, either with a tool call or inside its markdown."
   },
   {
-   "at": "versions",
-   "text": "These are today's versions."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, here goes, opening the demo page now and, umm, letting the chat load."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a card with a seats slider and a price label, which should render in the chat."
-  },
-  {
-   "at": "sent",
-   "text": "Waiting for an answer."
-  },
-  {
-   "at": "waiting",
-   "text": "Still nothing yet."
-  },
-  {
-   "at": "result",
-   "text": "Nothing renders, it only answers in text."
+   "at": "evidence#2",
+   "text": "For LangChain, it tells you which middleware to add, but, uh, there's nothing for Agent Spec."
   },
   {
    "at": "+",
-   "text": "That's this page, could you check it?"
+   "text": "So you don't know what your agent needs. Could you add that? Thank you."
   }
- ],
- "page": "components-transports"
+ ]
 }

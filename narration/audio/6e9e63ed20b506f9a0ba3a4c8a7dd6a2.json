@@ -1,0 +1,11 @@
+{
+ "text": "I'm on the Surfaces page, Agent Spec on React, and I wanted to report an issue. A surface is a part of your page that the agent can fill with its own UI.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.528,
+ "file": "6e9e63ed20b506f9a0ba3a4c8a7dd6a2.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,0 +1,11 @@
+{
+ "text": "Standard Catalog says the agent already knows these components, but this one never gets them.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.994,
+ "file": "c19ea5c40a44e40daec53bb81d834665.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "also#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

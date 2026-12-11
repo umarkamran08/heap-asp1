@@ -1,0 +1,11 @@
+{
+ "text": "On State and Actions, the agent first has to render this product card, and it has no way to do that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.594,
+ "file": "9df86e95f169496908af6ba96d781032.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "also#3",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
