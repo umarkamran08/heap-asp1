@@ -1514,8 +1514,13 @@
     "level": 2,
     "evidence": [
      {
-      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
-      "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
+      "text": "others should be blocked or paused for user approval",
+      "select": "others should be blocked or paused for user approval"
+     },
+     {
+      "text": "from langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangGraph Python, not Agent Spec",
+      "select": "from langgraph.types import interrupt"
      }
     ],
     "note": [

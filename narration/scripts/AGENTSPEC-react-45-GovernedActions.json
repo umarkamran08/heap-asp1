@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "The agent code here, uh, it's for LangGraph Python, it's not Agent Spec."
+   "text": "So the agent's supposed to pause for approval before it runs a tool with side effects."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But the backend code for that is, umm, a LangGraph interrupt. Agent Spec agents can't pause like that, so the approval card would never render."
   },
   {
    "at": "+",
-   "text": "So please add the Agent Spec version of it. Thank you."
+   "text": "Please just note on the page that this part isn't supported. Thank you."
   }
  ]
 }
