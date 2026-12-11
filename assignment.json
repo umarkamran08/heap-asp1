@@ -490,9 +490,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-14-Multimodal",
-     "loom": "https://www.loom.com/share/711d6368c4044388ac9c95a692df5c25",
+     "loom": "https://www.loom.com/share/fd76b7b724a14cab83d2f4fd0550fe60",
      "narration": "narration/scripts/AGENTSPEC-react-14-Multimodal.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -707,9 +707,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-22-Components",
-     "loom": "https://www.loom.com/share/023a164c87fa46b998519f9e72d5ce0f",
+     "loom": "https://www.loom.com/share/2987df891b5648f9acfc126179311d04",
      "narration": "narration/scripts/AGENTSPEC-react-22-Components.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -748,9 +748,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
-     "loom": "https://www.loom.com/share/3446ce7a99514ff48220055c7b03b552",
+     "loom": "https://www.loom.com/share/2c14270b49104ecfa872b4f195ff45fb",
      "narration": "narration/scripts/AGENTSPEC-react-23-ComponentsSurfaces.json",
-     "filmed": "2026-12-09"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -761,11 +761,7 @@
       "caption": "On Agent Spec the reply stays in the chat and the row never changes (FINDINGS.md #4)"
      },
      {
-      "text": "The agent reads it in each run that starts while the target is mounted",
-      "caption": "The adapter never reads the run's context, so the description never reaches the agent (#4, #9)"
-     },
-     {
-      "text": "The targets that are mounted, with their descriptions and component limits, and the chat target.",
+      "text": "generativeUI={{ ui: shopUI, errorBoundary: { onError: (info) => console.warn(info.kind, info.surfaceId, info.error.message), fallback: ({ retry }) => <button onClick={retry}>Try again</button>, }, }}",
       "caption": "None of it reaches the Agent Spec agent: the adapter passes on the messages only (#4, #9)"
      }
     ],
@@ -812,7 +808,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "The agent gets the descriptions and the schemas.",
+      "text": "generativeUI={{ ui: shopUI }}",
       "caption": "They never reach the Agent Spec agent (#4)"
      }
     ],
@@ -860,7 +856,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "the agent already knows how to use",
+      "text": "generativeUI={{ ui: standardUI }}",
       "caption": "The Agent Spec agent is never told about them (#4)"
      }
     ],
@@ -956,7 +952,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "The standard components look neutral by default.",
+      "text": "generativeUI={{ ui: standardUI, theme: { \"--a2ui-color-accent\": \"#d97706\", \"--a2ui-font-family\": \"Inter, sans-serif\", \"--a2ui-radius-md\": \"10px\", }, }}",
       "caption": "None of them ever renders, so there is nothing to theme (#4)"
      }
     ],
@@ -1100,7 +1096,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "the agent writes operations, and the browser renders your components",
+      "text": "generativeUI={{ ui: appUI }}",
       "caption": "The agent never gets the tool or the catalog (#4)"
      }
     ],
@@ -1139,9 +1135,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-31-A2UI",
-     "loom": "https://www.loom.com/share/8c7fa040abfa471fb8be3e05405ed054",
+     "loom": "https://www.loom.com/share/30a7fd8ecc8542758dfd0bc3f0511855",
      "narration": "narration/scripts/AGENTSPEC-react-31-A2UI.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -1505,17 +1501,22 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-45-GovernedActions",
-     "loom": "https://www.loom.com/share/957ae8fe14664d1f87d173542e6b0a9e",
+     "loom": "https://www.loom.com/share/02014d232f1940138790fce8186c756c",
      "narration": "narration/scripts/AGENTSPEC-react-45-GovernedActions.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
-      "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
+      "text": "others should be blocked or paused for user approval",
+      "select": "others should be blocked or paused for user approval"
+     },
+     {
+      "text": "from langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangGraph Python, not Agent Spec",
+      "select": "from langgraph.types import interrupt"
      }
     ],
     "note": [
@@ -1552,9 +1553,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-46-WebMCP",
-     "loom": "https://www.loom.com/share/680551fdf3fe486fae6a922a4f46cd31",
+     "loom": "https://www.loom.com/share/095b89416702433781484d02659e19a6",
      "narration": "narration/scripts/AGENTSPEC-react-46-WebMCP.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {

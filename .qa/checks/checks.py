@@ -60,6 +60,7 @@ KIND_OF = {
     "notepad-closed": "outro", "end": "outro",
     "console": "terminal", "terminal": "terminal",
     "failure": "failure",   # the intentional end-of-clip terminal on a failed take
+    "also": "doc", "also-end": "doc",  # combined failure video: the covered pages (AUTORECORDER §2a)
     "dead-link": "doc",     # shape `doc`: the doc's dead link opened, its 404 on screen (AUTORECORDER §2b)
 }
 # Longest plausible unchanged screen per segment kind (seconds).
@@ -455,7 +456,9 @@ def run_checks(clip: Path, out: Path, timeline: Path | None = None, events: Path
                     ts = float(m["t"])
                     wait_windows.append((ts, next((e for e in ends_ if e >= ts), duration) + 1.0))
         res = [float(m["t"]) for m in marks if m["label"] in ("result", "build-error")]
-        if (page_info.get("level") == 2 or page_info.get("look") == "b") and res:
+        # (not when the take goes back to the docs after the demo, page config `docsAfterDemo`)
+        docs_after = res and any(float(m["t"]) > max(res) and m["label"].split("#")[0] in ("doc", "evidence", "also") for m in marks)
+        if (page_info.get("level") == 2 or page_info.get("look") == "b") and res and not docs_after:
             still_tail_from = max(res)
     fz_out = []
     for f in freezes:

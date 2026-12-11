@@ -75,7 +75,7 @@ Finding clip shape, ~7-9 lines (level 1; level 2 in VOICE §5a):
    - "So, umm, worth a look when you get a chance."
    - "That's it for this page, it needs a fix."
 7. Style: casual, short sentences, natural fillers ("ok so", "basically", "yeah"), plus **a few "umm" / "uh" / "ahh"** (one or two per segment, at natural hesitation points, not every sentence). Don't over-explain. Spell out what TTS would misread ("example dot com").
-8. **Also lines (`also`, `also#2` …, combined failure video, AUTORECORDER §2a; owner 2026-12-10):** exactly one short line per covered page (~3-5 s, names only is fine for repeats), on its own `also#n` mark in the doc step: it starts as the hand goes to that page's sidebar link and plays through the highlight ("Same on catalogs, the agent never gets the components"). True whatever the demo shows later; no reasons beyond the main page's. The doc step before it explains the main page's problem in detail, one `evidence` line per highlight (what is wrong and why it breaks, ~35 s in all), and the `result` lines say the covered pages fail for the same reason.
+8. **Also lines (`also`, `also#2` …, combined failure video, AUTORECORDER §2a; owner 2026-12-10):** exactly one short line per covered page (~3-5 s, names only is fine for repeats), on its own `also#n` mark in the doc step: it starts as the hand goes to that page's sidebar link and plays through the highlight ("Same on catalogs, the agent never gets the components"). True whatever the demo shows later; no reasons beyond the main page's. On look B the line starts when its page opens (the hand goes to the sidebar under the end of the line before), and a `+` after the last `evidence` can introduce the covered pages. On a look-B `docsAfterDemo` page these lines come after `result`: the demo first, then the `evidence#n` line with the reason, an optional `+` that introduces the covered pages, the `also` lines, and the closing `+`. Otherwise the doc step before it explains the main page's problem in detail, one `evidence` line per highlight (what is wrong and why it breaks, ~35 s in all), and the `result` lines say the covered pages fail for the same reason.
 
 ## VOICE §5a. Short script (level 2: already reported)
 The clip is doc → IDE → demo and ends there: no evidence highlight, no Notepad (a page whose video covers `sameAs` pages does have evidence and `also` lines, rule 8). About 6-7 lines: `doc` (page + framework, rule 1, no evidence line), `ide` (+ `added` lines when the clip shows added code, rule 3), `versions` (optional, short), `demo`, `action` (`action#2` on React Native), `sent` or `waiting`, `result` (same problem as the report row, in one or two sentences), then `+` with the close (rule 6). No reasons or root-cause explaining: the team already reported it.
@@ -93,7 +93,7 @@ Only for pages with `findingFlow: 'v2'` (AUTORECORDER §2c). Same voice and styl
 - `click` (optional): a tap before the prompt (RN suggestion chip), what's tapped.
 - `sent` (short reaction), `waiting` (optional: dropped when the reply comes quickly, which is fine), `waiting#2` (optional, only on pages whose agent takes 40 s or more: a second short "still going" line ~30 s later), `result` + `+`.
 - `server-error` (only when a server prints an error): what the terminal shows, in general terms.
-- `also`, `also#2` … (only when the page's video covers `sameAs` pages, AUTORECORDER §2a): rule 8, one per covered page; after the last `evidence`, before `ide`.
+- `also`, `also#2` … (only when the page's video covers `sameAs` pages, AUTORECORDER §2a): rule 8, one per covered page; after the last `evidence`, before `ide` (look B `docsAfterDemo`: after `result`).
 - `notepad` + closing `+`.
 - Level 2: the closing `+` follows `result`; the clip stops right after it, so nothing needs to cover a tail. On React Native the phone screen is still under these lines: keep the closing lines (after `result`) under ~25 s; the clip checks don't count that still tail as a frozen video.
 - If VERSIONS.md is the page's main IDE file: `ide` (short), then `versions` straight after it, then the `added` / `+` lines over the other tabs.
@@ -101,6 +101,11 @@ Only for pages with `findingFlow: 'v2'` (AUTORECORDER §2c). Same voice and styl
 - Build-error shape (`shape: 'build'`): as the full flow up to `demo`; then optional `sent` ("putting the page's line back, it rebuilds"), `build-error` (what the compile error says, in general terms), optional `server-error`, `notepad` + closing `+` (level 2: after `build-error`).
 
 Allowed labels, required lines per level, the optional ones and the closing `+` rule: `narrate/v2-marks.json`, checked before the run (plan job) and after it (`narrate.py fit` → `voiceSync`).
+
+## VOICE §5e. Scripts for look B (AUTORECORDER §2c)
+As VOICE §5d, with no `notepad` line. The script file carries `"mix": "b", "speed": 0.9` (near-silent room, slightly slower speech; the speed is part of the saved audio's key, so changing it means new audio).
+
+Full clip: `doc`, `evidence` (one per spot), `ide`, `versions`, `demo`, `action`, `result`, then the closing `+`. One optional `added` line, only when the tester had to add code. A `+` whose line was dropped follows the last line that plays. Required and forbidden lines: `narrate/v2-marks.json` `looks.b`.
 
 ## VOICE §5b. Worked example (Google ADK React, Components page)
 Problem: the section has agent code for other frameworks only, no Google ADK agent. The tester added the ADK agent (`ADDED:`). Demo: asked for a component, nothing renders, the reply is plain text. Full ❌ clip, one way to write it:

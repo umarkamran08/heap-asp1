@@ -101,7 +101,7 @@
     "level": {"enum": [1, 2], "description": "1 = full finding clip; 2 = already reported (KNOWN_ISSUE: no highlight, no Notepad)"},
     "page": {"type": "string", "description": "recorder page id, only when it differs from the page's id"},
     "evidence": {"type": "array", "items": {"type": "object", "required": ["text"], "additionalProperties": false,
-      "properties": {"text": {"type": "string", "description": "on the RENDERED doc page"}, "caption": {"type": "string", "description": "recorder log only"}, "clickTab": {"type": "string"}}}},
+      "properties": {"text": {"type": "string", "description": "on the RENDERED doc page"}, "caption": {"type": "string", "description": "recorder log only"}, "clickTab": {"type": "string"}, "select": {"type": "string", "description": "v2: exactly this part of `text` is drag-selected, the hand gets there before its line"}, "pointBelow": {"type": "boolean", "description": "v2: nothing new selected, the hand rests on the empty space under `text`"}, "quickScroll": {"type": "boolean", "description": "v2, with `select`: one ~3 s scroll over the whole page halfway through the line"}, "after": {"const": "demo", "description": "look B, page config `docsAfterDemo`: shown after the demo, back in the docs, before the covered pages"}}}},
     "note": {"type": "array", "items": {"type": "string"}, "description": "Notepad note, one line each, written plainly"},
     "docOnly": {"type": "boolean", "description": "doc-only finding: no demo evidence expected"}
    }

@@ -1,0 +1,11 @@
+{
+ "text": "But that's not what's happening, and it's because of this code. It's supposed to give the agent my components and a tool to show them, but the Agent Spec adapter only passes on the chat messages, so the agent never gets either.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 16.417,
+ "file": "cc2252033969fb16a7e2e2b7a40a5fc7.mp3",
+ "clip": "AGENTSPEC-react-23-ComponentsSurfaces",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

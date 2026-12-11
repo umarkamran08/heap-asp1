@@ -46,8 +46,9 @@ export const PAGES_B = [
   {
     id: 'components-surfaces', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Surfaces', videoName: 'ComponentsSurfaces',
     docPath: 'generative-ui/components/surfaces', route: 'generative-ui/components-sub/surfaces',
-    ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 47,
+    ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 29, endLine: 38,
     extraTabs: [QUICKSTART_AGENT],
+    demoFocus: '.flex-1.p-6 .flex.gap-4 > :last-child', // the product row's cards
     prompt: "Show two running shoes in the featured products area. No questions.",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },

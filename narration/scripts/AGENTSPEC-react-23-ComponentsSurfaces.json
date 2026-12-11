@@ -6,19 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Surfaces page, Agent Spec on React, and I'm reporting an issue."
+   "text": "I'm on the Surfaces page, Agent Spec on React, and I wanted to report an issue. A surface is a part of your page that the agent can fill with its own UI."
   },
   {
    "at": "evidence",
-   "text": "So if I ask for shoes in the chat, they're supposed to show up in the product row of my page."
+   "text": "So in their example, if I ask for running shoes, the agent should put them in the product row, not in the chat."
   },
   {
    "at": "evidence#2",
-   "text": "For that, the agent has to read the description of that row, every time it runs."
+   "text": "But that's not what's happening, and it's because of this code. It's supposed to give the agent my components and a tool to show them, but the Agent Spec adapter only passes on the chat messages, so the agent never gets either."
   },
   {
-   "at": "evidence#3",
-   "text": "And it should get this list of targets too, but, uh, the Agent Spec adapter only passes on the chat messages."
+   "at": "+",
+   "text": "And these pages need the same thing, so they don't work either."
   },
   {
    "at": "also",
@@ -58,19 +58,23 @@
   },
   {
    "at": "demo",
-   "text": "So moving to the demo,"
+   "text": "So in the demo, this is that row, with two products already in it."
   },
   {
    "at": "action",
-   "text": "if I ask it for two running shoes, they should show up as cards in the featured products on the left."
+   "text": "If I ask for two running shoes, they should show up here, in place of these two."
   },
   {
    "at": "result",
-   "text": "But, uh, as you can see the row didn't change, it only replies in the chat."
+   "text": "But, uh, the row is still the same, and the shoes only show up in the chat."
   },
   {
    "at": "+",
-   "text": "And that's why the other seven pages don't work either. So please check this one. Thank you."
+   "text": "So that's the issue I was talking about."
+  },
+  {
+   "at": "+",
+   "text": "So please either fix the adapter, or say on these pages that they don't work with Agent Spec. Thank you."
   }
  ]
 }
