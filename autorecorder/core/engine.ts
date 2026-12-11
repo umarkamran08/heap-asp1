@@ -2242,7 +2242,14 @@ export class RecordingEngine {
       if (demoReady) await demoReady;
       if (emulator && !(await prepareEmulatorWindow(page))) console.warn('   ⚠️ emulator window: no frame from the device mirror yet');
       await voiceGate('demo');
-      mark('demo');
+      // Look B: the `demo` mark (its line) waits until the demo has painted. Until then the viewer still sees the
+      // page before it: on CI a 5 s load had the line speak over VS Code (heap-asp1 surfaces, 2026-12-11).
+      let demoMarked = false;
+      const markDemo = (): void => {
+        if (!demoMarked) mark('demo');
+        demoMarked = true;
+      };
+      if (!isLookB() || emulator) markDemo();
       console.log(`\n🚀 Step 3: Opening Demo (${config.demoUrl})...`);
       console_ = captureConsole(page);
       try {
@@ -2313,6 +2320,7 @@ export class RecordingEngine {
         if (isV2BuildLoadError()) {
           // v2 `build`, the route crashed on load: no chat will come. Only wait for the error overlay (short).
           await page.waitForSelector('nextjs-portal', { state: 'attached', timeout: 5000 }).catch(() => {});
+          markDemo();
           await sleep(800);
         } else if (config.demoMayError) {
           if (isFlowV2() && shape === 'build') {
@@ -2321,6 +2329,7 @@ export class RecordingEngine {
             console.warn(`   ⚠️ ${w}`);
           }
           // The route may never render a chat: settle on whatever it shows (usually the error overlay).
+          markDemo();
           await page.waitForSelector(SELECTORS.chatReady, { state: 'visible', timeout: 15000 }).catch(() => {});
           await sleep(1000);
         } else {
@@ -2328,6 +2337,9 @@ export class RecordingEngine {
             state: 'visible',
             timeout: timeouts.chatReadyMs,
           });
+          // Two frames: the chat is on screen, not only in the DOM.
+          await page.evaluate('new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(1))))').catch(() => {});
+          markDemo();
           await pointAtDemoFocus(page, Date.now() + 1800); // look B, page with `demoFocus`: the area the demo line names
           await sleep(config.demoFocus ? 200 : 1000);
           await dismissNextIssues(page);
@@ -2389,6 +2401,7 @@ export class RecordingEngine {
         console.log(`✅ Demo execution completed for ${config.id}.`);
         await pause(isFlowV2() ? 300 : 1500); // v2: no fixed beat after the demo (the voice holds it)
       } catch (e) {
+        markDemo(); // the demo never painted: its line plays over what it shows
         await checkExpectUi(page, 'end').catch(() => {}); // no-op when the action already ended
         const msg = `Demo step failed: ${diagnoseError(e, config.demoUrl)}`;
         fail(msg);

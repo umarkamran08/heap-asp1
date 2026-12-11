@@ -61,11 +61,11 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-standard-catalog', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Standard catalog', videoName: 'ComponentsStandardCatalog',
+    id: 'components-standard-catalog', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Standard catalog', videoName: 'ComponentsStandardCatalog',
     docPath: 'generative-ui/components/standard-catalog', route: 'generative-ui/components-sub/standard-catalog',
-    ideFile: 'frontend/app/generative-ui/components-sub/standard-catalog/page.tsx', startLine: 1, endLine: 20,
+    ideFile: 'frontend/app/generative-ui/components-sub/standard-catalog/page.tsx', startLine: 8, endLine: 20,
     extraTabs: [QUICKSTART_AGENT],
-    prompt: "Show a table of three plans with their price and seats, and a bar chart of the prices.",
+    prompt: "Compare the Starter, Team, and Enterprise plans in a table",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
@@ -77,11 +77,11 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components-theming', findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
+    id: 'components-theming', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - Components: Theming', videoName: 'ComponentsTheming',
     docPath: 'generative-ui/components/theming', route: 'generative-ui/components-sub/theming',
-    ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 1, endLine: 24,
+    ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 10, endLine: 20,
     extraTabs: [QUICKSTART_AGENT],
-    prompt: "Show me a card with a title, a short description and a primary button.",
+    prompt: "Show a card with a Subscribe button and a short description of the Team plan.",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {

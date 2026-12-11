@@ -490,9 +490,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-14-Multimodal",
-     "loom": "https://www.loom.com/share/fd76b7b724a14cab83d2f4fd0550fe60",
+     "loom": "https://www.loom.com/share/711d6368c4044388ac9c95a692df5c25",
      "narration": "narration/scripts/AGENTSPEC-react-14-Multimodal.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -707,9 +707,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-22-Components",
-     "loom": "https://www.loom.com/share/2987df891b5648f9acfc126179311d04",
+     "loom": "https://www.loom.com/share/023a164c87fa46b998519f9e72d5ce0f",
      "narration": "narration/scripts/AGENTSPEC-react-22-Components.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -754,7 +754,7 @@
     }
    ],
    "finding": {
-    "level": 2,
+    "level": 1,
     "evidence": [
      {
       "text": "the shoes belong in the product row of the page, not in a chat bubble",
@@ -808,7 +808,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "generativeUI={{ ui: shopUI }}",
+      "text": "The agent gets the descriptions and the schemas.",
       "caption": "They never reach the Agent Spec agent (#4)"
      }
     ],
@@ -817,8 +817,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-standard-catalog",
@@ -853,7 +852,7 @@
     }
    ],
    "finding": {
-    "level": 2,
+    "level": 1,
     "evidence": [
      {
       "text": "generativeUI={{ ui: standardUI }}",
@@ -865,8 +864,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-state-actions",
@@ -913,8 +911,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-theming",
@@ -949,7 +946,7 @@
     }
    ],
    "finding": {
-    "level": 2,
+    "level": 1,
     "evidence": [
      {
       "text": "generativeUI={{ ui: standardUI, theme: { \"--a2ui-color-accent\": \"#d97706\", \"--a2ui-font-family\": \"Inter, sans-serif\", \"--a2ui-radius-md\": \"10px\", }, }}",
@@ -961,8 +958,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-transports",
@@ -1009,8 +1005,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-markdown-mode",
@@ -1057,8 +1052,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "components-from-a2ui",
@@ -1096,7 +1090,7 @@
     "level": 2,
     "evidence": [
      {
-      "text": "generativeUI={{ ui: appUI }}",
+      "text": "the agent writes operations, and the browser renders your components",
       "caption": "The agent never gets the tool or the catalog (#4)"
      }
     ],
@@ -1105,8 +1099,7 @@
      "asked for it in the chat",
      "nothing renders, agent only replies in text"
     ]
-   },
-   "sameAs": "components-surfaces"
+   }
   },
   {
    "id": "a2ui",
@@ -1135,9 +1128,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-31-A2UI",
-     "loom": "https://www.loom.com/share/30a7fd8ecc8542758dfd0bc3f0511855",
+     "loom": "https://www.loom.com/share/8c7fa040abfa471fb8be3e05405ed054",
      "narration": "narration/scripts/AGENTSPEC-react-31-A2UI.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
@@ -1501,22 +1494,17 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-45-GovernedActions",
-     "loom": "https://www.loom.com/share/02014d232f1940138790fce8186c756c",
+     "loom": "https://www.loom.com/share/957ae8fe14664d1f87d173542e6b0a9e",
      "narration": "narration/scripts/AGENTSPEC-react-45-GovernedActions.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "others should be blocked or paused for user approval",
-      "select": "others should be blocked or paused for user approval"
-     },
-     {
-      "text": "from langgraph.types import interrupt",
-      "caption": "The only agent snippet is LangGraph Python, not Agent Spec",
-      "select": "from langgraph.types import interrupt"
+      "text": "from langchain_core.tools import tool\nfrom langgraph.types import interrupt",
+      "caption": "The only agent snippet is LangGraph Python, not Agent Spec"
      }
     ],
     "note": [
@@ -1553,9 +1541,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-react-46-WebMCP",
-     "loom": "https://www.loom.com/share/095b89416702433781484d02659e19a6",
+     "loom": "https://www.loom.com/share/680551fdf3fe486fae6a922a4f46cd31",
      "narration": "narration/scripts/AGENTSPEC-react-46-WebMCP.json",
-     "filmed": "2026-12-11"
+     "filmed": "2026-12-10"
     }
    ],
    "finding": {

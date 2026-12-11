@@ -90,13 +90,13 @@ the recorded page is created, which is when Playwright starts the video.
 | `result` | The reply was judged: finished, given up on, or never came (`waitForAgentResponseCompletion`, `runAndroidChat`) |
 | `error` | A run-error banner was detected; the clip opens its details next |
 | `added` | (owner, 2026-11-25) One block of code the doc never gives drag-selected in the IDE (`ADDED:`-tagged lines, or a legacy `addedText` line); `detail` = `<file>: <first line>`. Inside the `ide` segment, one per block (`added`, `added#2` ...); the selection is held until that mark's narration line has finished (~2 s without audio) |
-| `evidence` | One faulty doc text drag-selected and held (`detail` = the text); one per spot. Emitted by the engine's doc step (after `doc`, before `ide`) for pages with finding evidence; after the demo for items with `after: 'demo'` on a `docsAfterDemo` page; older repo actions may still emit it after the demo |
+| `evidence` | One faulty doc text drag-selected and held (`detail` = the text); one per spot. Emitted by the engine's doc step (after `doc`, before `ide`) for pages with finding evidence; older repo actions may still emit it after the demo |
 | `notepad` | Notepad opens and the note is typed |
 | `notepad-closed` | Notepad closed |
 | `failure` | The take failed; the error terminal (failure evidence) follows (`detail` = error, ≤ 160 chars). v2 finding flow: only the error log follows (never an end-of-take terminal) |
 | `build-error` | (v2 shape `build` only, AUTORECORDER §2c) the compile/build error is on screen (overlay or terminal); voiced, `detail` = the error |
 | `server-error` | (v2 finding flow only, AUTORECORDER §2c) a server printed an error this take: its terminal opens after `result` and before Notepad (`detail` = the take's error). Voiced; distinct from `terminal`, which is the dev-server boot replay or a `doc-terminal` command |
-| `also` | (v2, combined failure video, AUTORECORDER §2a) one per covered `sameAs` page (`also`, `also#2` ...), in the doc step after the main page's own `evidence` marks and before `ide` (look B page with `docsAfterDemo`: after `result`, under a second `doc` mark): its link in the docs sidebar is clicked and its evidence highlighted; `detail` = `<page id>: <label>`. Each has its own voice line |
+| `also` | (v2, combined failure video, AUTORECORDER §2a) one per covered `sameAs` page (`also`, `also#2` ...), in the doc step after the main page's own `evidence` marks and before `ide`: its link in the docs sidebar is clicked and its evidence highlighted; `detail` = `<page id>: <label>`. Each has its own voice line |
 | `also-end` | the `also` segment ended (unvoiced) |
 | `end` | Last mark, just before the page closes |
 

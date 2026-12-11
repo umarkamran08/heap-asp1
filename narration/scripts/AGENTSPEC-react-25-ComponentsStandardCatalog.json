@@ -1,42 +1,44 @@
 {
  "clip": "AGENTSPEC-react-25-ComponentsStandardCatalog",
+ "page": "components-standard-catalog",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, the standard catalog page, Agent Spec on React, and it says the agent can render the built in components like tables and charts."
+   "text": "I'm on the Standard Catalog page, Agent Spec on React, and I wanted to report an issue."
   },
   {
-   "at": "ide",
-   "text": "So this is the app, the page's code is in here as is."
-  },
-  {
-   "at": "versions",
-   "text": "These are the versions it's using."
-  },
-  {
-   "at": "demo",
-   "text": "Ok, on to the demo, so let's open the page and wait for the chat to come up."
-  },
-  {
-   "at": "action",
-   "text": "I'm asking for a table of three plans and a bar chart of the prices, both from the standard catalog."
-  },
-  {
-   "at": "sent",
-   "text": "Alright, it's busy."
-  },
-  {
-   "at": "waiting",
-   "text": "Still on it."
-  },
-  {
-   "at": "result",
-   "text": "So I get a table and a text bar chart, but that's just markdown in the reply, no standard catalog component renders."
+   "at": "evidence",
+   "text": "So this line is supposed to give the agent ready-made components, like tables and charts."
   },
   {
    "at": "+",
-   "text": "Yeah, so that needs a look."
+   "text": "But the Agent Spec adapter only passes on the chat messages, so the agent never gets them."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are the CopilotKit versions I'm on."
+  },
+  {
+   "at": "demo",
+   "text": "So moving to the demo,"
+  },
+  {
+   "at": "action",
+   "text": "if I ask it to compare three plans in a table, it should show a table component."
+  },
+  {
+   "at": "result",
+   "text": "Uh, it replies, but as you can see it's only text, there's no component here."
+  },
+  {
+   "at": "+",
+   "text": "So please either fix the adapter, or say on this page that it doesn't work with Agent Spec. Thank you."
   }
- ],
- "page": "components-standard-catalog"
+ ]
 }

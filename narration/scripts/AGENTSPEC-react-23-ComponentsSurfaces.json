@@ -17,38 +17,6 @@
    "text": "But that's not what's happening, and it's because of this code. It's supposed to give the agent my components and a tool to show them, but the Agent Spec adapter only passes on the chat messages, so the agent never gets either."
   },
   {
-   "at": "+",
-   "text": "And these pages need the same thing, so they don't work either."
-  },
-  {
-   "at": "also",
-   "text": "It's the same on Catalogs, the agent never gets the components."
-  },
-  {
-   "at": "also#2",
-   "text": "On Standard Catalog, it doesn't know these either."
-  },
-  {
-   "at": "also#3",
-   "text": "On State and Actions, this product card never renders in the chat."
-  },
-  {
-   "at": "also#4",
-   "text": "On Theming, nothing renders, so there's nothing to style."
-  },
-  {
-   "at": "also#5",
-   "text": "Transports says the agent needs the tools and the context, and it gets neither."
-  },
-  {
-   "at": "also#6",
-   "text": "Markdown Mode says any agent works, but this one doesn't."
-  },
-  {
-   "at": "also#7",
-   "text": "And Adopt from A2UI is the same again, nothing renders."
-  },
-  {
    "at": "ide",
    "text": "This is my project, so this file has the code from the page, and this one is the agent,"
   },
@@ -66,7 +34,7 @@
   },
   {
    "at": "result",
-   "text": "But, uh, the row is still the same, and the shoes only show up in the chat."
+   "text": "But, uh, as you can see the row didn't change, it only replies in the chat."
   },
   {
    "at": "+",
@@ -74,7 +42,7 @@
   },
   {
    "at": "+",
-   "text": "So please either fix the adapter, or say on these pages that they don't work with Agent Spec. Thank you."
+   "text": "So please either fix the adapter, or say on this page that it doesn't work with Agent Spec. Thank you."
   }
  ]
 }

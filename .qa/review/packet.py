@@ -267,7 +267,7 @@ def demo_window(marks, dur):
     a = next((m["t"] for m in marks if m["label"] == "demo"), None)
     if a is None:
         return None
-    b = next((m["t"] for m in marks if m["t"] > a and m["label"] in ("doc", "notepad", "failure", "end", "notepad-closed")), dur)  # doc: back to the docs (docsAfterDemo)
+    b = next((m["t"] for m in marks if m["t"] > a and m["label"] in ("notepad", "failure", "end", "notepad-closed")), dur)
     return a, b
 
 

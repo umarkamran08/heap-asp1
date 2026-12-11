@@ -35,6 +35,8 @@ jobs:
       matrix:
         include:   # pages: <page id>:<clip>
           - {shard: 1, pages: "components-surfaces:AGENTSPEC-react-23-ComponentsSurfaces"}
+          - {shard: 2, pages: "components-standard-catalog:AGENTSPEC-react-25-ComponentsStandardCatalog"}
+          - {shard: 3, pages: "components-theming:AGENTSPEC-react-27-ComponentsTheming"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:
