@@ -2,6 +2,10 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-13 (quickstart)
+
+- quickstart: HIGH code, install (+1 / -1)
+
 ## 2026-12-09 (webmcp, inspector)
 
 - webmcp: HIGH code, structure (+113 / -127)

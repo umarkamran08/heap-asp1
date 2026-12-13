@@ -37,7 +37,7 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'components', look: 'b' as const, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
+    id: 'components', look: 'b' as const, shape: 'doc' as const /* AUTORECORDER §2b A: step 2 is BuiltInAgent code, no Agent Spec setup on the page (FINDINGS.md #16) */, findingFlow: 'v2' as const /* owner run 2 2026-12-08, AUTORECORDER §2c */, name: 'Generative UI - Components and surfaces', videoName: 'Components',
     docPath: 'generative-ui/components', route: 'generative-ui/components',
     ideFile: 'frontend/app/generative-ui/components/providers.tsx', startLine: 1, endLine: 14,
     prompt: 'Compare the Starter, Team, and Enterprise plans in a table',

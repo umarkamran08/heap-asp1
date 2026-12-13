@@ -7,7 +7,7 @@
   "@copilotkit/react-core": "1.91.0",
   "@copilotkit/react-ui": "1.91.0",
   "@copilotkit/runtime": "1.91.0",
-  "@ag-ui/client": "1.0.2",
+  "@ag-ui/client": "1.0.5",
   "next": "16.4.6",
   "react": "19.3.0",
   "ag-ui-agent-spec": "0.2.0",
@@ -130,8 +130,7 @@
    "reachable": "sidebar",
    "status": "✅",
    "findings": [
-    2,
-    25
+    2
    ],
    "block": null,
    "review": {
@@ -142,7 +141,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: Python 3.10 to 3.13 here, 3.10 to 3.14 on the LangGraph / WayFlow pages; the doc installs @ag-ui/client@1.0.2, older than the current 1.0.5."
+    "Note: Python 3.10 to 3.13 here, 3.10 to 3.14 on the LangGraph / WayFlow pages."
    ],
    "links": [
     {
@@ -714,6 +713,22 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "\"Compare these three plans\" wants a table.",
+      "select": "\"Compare these three plans\" wants a table."
+     },
+     {
+      "text": "Your agent must pass the run's tools and context to its model, as in step 2.",
+      "select": "Your agent must pass the run's tools and context to its model, as in step 2.",
+      "caption": "No Agent Spec setup on the page (FINDINGS.md #4)"
+     },
+     {
+      "text": "The agent is a built-in agent in factory mode",
+      "select": "The agent is a built-in agent in factory mode",
+      "caption": "Step 2 is BuiltInAgent code, not Agent Spec (FINDINGS.md #16)"
+     }
+    ],
     "note": [
      "page says the agent renders a component surface in the chat",
      "asked for it in the chat",
@@ -834,7 +849,8 @@
    "reachable": "sidebar",
    "status": "❌",
    "findings": [
-    4
+    4,
+    26
    ],
    "block": null,
    "review": {

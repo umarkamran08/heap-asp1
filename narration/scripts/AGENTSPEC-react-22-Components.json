@@ -1,36 +1,28 @@
 {
  "clip": "AGENTSPEC-react-22-Components",
+ "page": "components",
  "mix": "b",
  "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Components and Surfaces page, Agent Spec on React, and I wanted to report an issue. The agent is supposed to show real components right in the chat."
+   "text": "This is the Components and Surfaces page, Agent Spec on React, and I'm reporting an issue."
   },
   {
-   "at": "ide",
-   "text": "This is my project, with the code from the page in it,"
+   "at": "evidence",
+   "text": "So the agent's supposed to render real components in the chat, like a table for a prompt like this."
   },
   {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
+   "at": "evidence#2",
+   "text": "For your own agent, it says to pass the run's tools and context to the model, like in step two."
   },
   {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it to compare the starter, team and enterprise plans in a table, it should show one in the chat."
-  },
-  {
-   "at": "result",
-   "text": "But, uh, as you can see no table renders, it only replies in plain text."
+   "at": "evidence#3",
+   "text": "But step two is, uh, CopilotKit's built-in agent, so it doesn't show how to do that with Agent Spec."
   },
   {
    "at": "+",
-   "text": "The agent on this page is the built-in one, not Agent Spec. So please add that. Thank you."
+   "text": "So please add the Agent Spec setup. Thank you."
   }
- ],
- "page": "components"
+ ]
 }
