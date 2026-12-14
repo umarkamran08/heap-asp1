@@ -575,7 +575,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: Next.js reports the unstable require('node:crypto').randomUUID() in a Client Component; agent and verifyAppSession are never defined."
+    "Note: `agent` and `verifyAppSession` are never defined."
    ],
    "links": [
     {
