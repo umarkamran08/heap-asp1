@@ -9,7 +9,11 @@
   },
   {
    "at": "evidence",
-   "text": "So passing a catalog here is supposed to let the agent show UI in the chat."
+   "text": "So it says that passing a catalog also gives my agent the A2UI tool."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this is the line that passes it. But, uh, the Agent Spec adapter only passes on the chat messages, so the tool gets lost there, and you wouldn't know that from this page."
   },
   {
    "at": "ide",
@@ -33,11 +37,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but as you can see it's just plain text, no dashboard."
+   "text": "Uh, it replies, but it's just plain text. It doesn't have that tool, so there's no dashboard."
   },
   {
    "at": "+",
-   "text": "The tool for it never reaches the Agent Spec agent. So please take a look at this. Thank you."
+   "text": "So please fix the adapter, or say here that it doesn't work with Agent Spec. Thank you."
   }
  ],
  "page": "a2ui"

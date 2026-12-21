@@ -496,6 +496,18 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "attach files (images, PDFs, audio, video) that the AI can see and respond to",
+      "select": "attach files (images, PDFs, audio, video) that the AI can see and respond to",
+      "caption": "The promise"
+     },
+     {
+      "text": "The files are sent as part of the message content to your agent.",
+      "select": "The files are sent as part of the message content to your agent.",
+      "caption": "Agent Spec keeps the text only; the page never says so"
+     }
+    ],
     "note": [
      "page says the ai can see the attached file and respond",
      "attached an image and asked what is in it",
@@ -1188,7 +1200,13 @@
     ],
     "evidence": [
      {
-      "text": "<CopilotKit runtimeUrl=\"/api/copilotkit\" a2ui={{ catalog: myCatalog }}>",
+      "text": "it enables A2UI and it injects the A2UI tool into your agent",
+      "select": "it enables A2UI and it injects the A2UI tool into your agent",
+      "caption": "The promise"
+     },
+     {
+      "text": "a2ui={{ catalog: myCatalog }}",
+      "select": "a2ui={{ catalog: myCatalog }}",
       "caption": "The A2UI tool never reaches the Agent Spec agent"
      }
     ]
@@ -1597,6 +1615,19 @@
    ],
    "finding": {
     "level": 2,
+    "evidence": [
+     {
+      "text": "Your agent calls the tool as before.",
+      "select": "Your agent calls the tool as before.",
+      "caption": "The promise; the Agent Spec agent never gets the tool"
+     },
+     {
+      "text": "const orders = await searchOrders(status);",
+      "select": "const orders = await searchOrders(status);",
+      "caption": "searchOrders is never defined on the page",
+      "quickScroll": true
+     }
+    ],
     "note": [
      "page registers a searchorders tool",
      "searchorders function is never given",

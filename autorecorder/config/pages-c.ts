@@ -3,6 +3,7 @@
  * Agent names are registered in frontend/harness/agents-c.ts (agent server :8351). Pages with no Agent Spec agent
  * of their own run on the quickstart's agent (backend/page_quickstart/main.py, /quickstart).
  */
+import { loadFindings } from '../core/findings';
 export const PAGES_C = [
   {
     id: 'shared-state', name: 'Shared State - read and write', videoName: 'SharedState',
@@ -75,7 +76,8 @@ export const PAGES_C = [
   {
     id: 'webmcp', look: 'b' as const, findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
     docPath: 'webmcp', route: 'webmcp',
-    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 31,
+    findingEvidence: loadFindings().FINDING_EVIDENCE['webmcp'], // level 2: the actions skip evidence, AUTORECORDER §2
+    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 13, endLine: 16,
     prompt: 'Which of my orders are shipped?',
   },
   {

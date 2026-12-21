@@ -5,7 +5,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the Multimodal Attachments page, Agent Spec on React, and I'm reporting an issue. This snippet lets you attach files that the agent can look at."
+   "text": "I'm on the Multimodal Attachments page, Agent Spec on React, and I'm reporting an issue."
+  },
+  {
+   "at": "evidence",
+   "text": "So if I attach an image here, the AI should be able to see it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And it says the files go to your agent with the message. But, uh, Agent Spec only takes the text and leaves the image out, and that's not on this page."
   },
   {
    "at": "ide",
@@ -29,11 +37,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it uploads fine, but as you can see the agent can't really tell what's in it."
+   "text": "Uh, it uploads fine, but the picture got left out, so the agent can't really tell what's in it."
   },
   {
    "at": "+",
-   "text": "So please look into this one. Thank you."
+   "text": "So please add a note about that for Agent Spec. Thank you."
   }
  ],
  "page": "multimodal"

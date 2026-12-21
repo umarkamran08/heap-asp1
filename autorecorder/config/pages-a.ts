@@ -4,6 +4,7 @@
  * No page here gives an Agent Spec agent of its own: every agent name runs the quickstart's agent
  * (backend/page_quickstart/main.py, /quickstart/ on :8351); names: frontend/harness/agents-a.ts.
  */
+import { loadFindings } from '../core/findings';
 const QUICKSTART_TAB = { filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 };
 
 export const PAGES_A = [
@@ -97,6 +98,7 @@ export const PAGES_A = [
   {
     id: 'multimodal', look: 'b' as const, findingFlow: 'v2' as const /* owner rollout 2026-12-07, AUTORECORDER §2c */, name: 'Multimodal Attachments', videoName: 'Multimodal',
     docPath: 'multimodal-attachments', route: 'multimodal',
+    findingEvidence: loadFindings().FINDING_EVIDENCE['multimodal'], // level 2: the actions skip evidence, AUTORECORDER §2
     ideFile: 'frontend/app/multimodal/page.tsx', startLine: 1, endLine: 18,
     prompt: 'What is in this image?',
   },

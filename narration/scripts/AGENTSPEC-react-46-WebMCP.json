@@ -5,11 +5,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the WebMCP page, Agent Spec on React, and there's an issue I wanted to report. This snippet gives the agent a search orders tool."
+   "text": "I'm on the WebMCP page, Agent Spec on React, and there's an issue I wanted to report."
+  },
+  {
+   "at": "evidence",
+   "text": "So my agent should still be able to call this search orders tool. But, uh, an Agent Spec agent only gets the chat messages, so it never sees it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this function, the one that does the search, isn't defined anywhere on the page."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "This is my project, so this is where the page's tool calls it,"
   },
   {
    "at": "versions",
@@ -29,7 +37,7 @@
   },
   {
    "at": "+",
-   "text": "So please check this one. Thank you."
+   "text": "So please add that function, and the Agent Spec part. Thank you."
   }
  ],
  "page": "webmcp"
