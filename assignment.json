@@ -292,8 +292,10 @@
    "child": true,
    "docPath": "programmatic-control",
    "reachable": "in-content",
-   "status": "❌",
-   "findings": [],
+   "status": "✅",
+   "findings": [
+    20
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -303,9 +305,16 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: page says \"Not available for agent-spec yet\"."
+    "Note: banner says \"Not available for agent-spec yet\", but the page's code works with an Agent Spec agent."
    ],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-07-ProgrammaticControl",
+     "loom": "https://www.loom.com/share/10fc5dca6d8045a280456032b86f8584",
+     "filmed": "2026-12-22"
+    }
+   ]
   },
   {
    "id": "css",
