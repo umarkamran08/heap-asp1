@@ -1,0 +1,11 @@
+{
+ "text": "And this is the line that passes it. And, uh, there's nothing on this page that says Agent Spec needs anything else, so this should be enough.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.206,
+ "file": "4dbcbdc8e7e4c7be4ac661387a138b11.mp3",
+ "clip": "AGENTSPEC-react-31-A2UI",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

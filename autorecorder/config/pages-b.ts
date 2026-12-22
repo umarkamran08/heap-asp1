@@ -68,7 +68,8 @@ export const PAGES_B = [
     docPath: 'generative-ui/components/standard-catalog', route: 'generative-ui/components-sub/standard-catalog',
     ideFile: 'frontend/app/generative-ui/components-sub/standard-catalog/page.tsx', startLine: 8, endLine: 20,
     extraTabs: [QUICKSTART_AGENT],
-    prompt: "Compare the Starter, Team, and Enterprise plans in a table",
+    // A form, not a table: the chat renders a markdown table by itself, which looks like the missing component.
+    prompt: "Show me a contact form with a name field, an email field and a send button",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {

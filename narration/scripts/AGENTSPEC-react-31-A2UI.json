@@ -13,7 +13,7 @@
   },
   {
    "at": "evidence#2",
-   "text": "And this is the line that passes it. But, uh, the Agent Spec adapter only passes on the chat messages, so the tool gets lost there, and you wouldn't know that from this page."
+   "text": "And this is the line that passes it. And, uh, there's nothing on this page that says Agent Spec needs anything else, so this should be enough."
   },
   {
    "at": "ide",
@@ -37,11 +37,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but it's just plain text. It doesn't have that tool, so there's no dashboard."
+   "text": "Uh, it replies, but it's just plain text. There's no dashboard in the chat."
   },
   {
    "at": "+",
-   "text": "So please fix the adapter, or say here that it doesn't work with Agent Spec. Thank you."
+   "text": "So please get this working with Agent Spec, or say here that it's not supported. Thank you."
   }
  ],
  "page": "a2ui"

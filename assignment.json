@@ -929,8 +929,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "a catalog of 69 ready-made components that the agent already knows how to use",
+      "select": "a catalog of 69 ready-made components that the agent already knows how to use",
+      "caption": "The promise"
+     },
+     {
       "text": "generativeUI={{ ui: standardUI }}",
-      "caption": "The Agent Spec agent is never told about them (#4)"
+      "caption": "The only step the page gives; nothing about Agent Spec (#4)"
      }
     ],
     "note": [

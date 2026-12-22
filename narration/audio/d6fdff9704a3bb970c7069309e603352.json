@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but it's just plain text. There's no dashboard in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.633,
+ "file": "d6fdff9704a3bb970c7069309e603352.mp3",
+ "clip": "AGENTSPEC-react-31-A2UI",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

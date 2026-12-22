@@ -31,11 +31,11 @@ export const PAGES_A = [
   },
   {
     id: 'chat-controls', name: 'Prebuilt Components - Chat Controls', videoName: 'ChatControls',
-    docPath: 'prebuilt-components/chat-controls', route: 'prebuilt-components/chat-controls/feedback',
-    ideFile: 'frontend/app/prebuilt-components/chat-controls/feedback/page.tsx', startLine: 1, endLine: 32,
+    docPath: 'prebuilt-components/chat-controls', route: 'prebuilt-components/chat-controls/open-state', // then feedback (runChatControlsAction)
+    ideFile: 'frontend/app/prebuilt-components/chat-controls/open-state/page.tsx', startLine: 1, endLine: 20,
     extraTabs: [
-      { filePath: 'frontend/app/prebuilt-components/chat-controls/open-state/page.tsx', startLine: 1, endLine: 20 },
       { filePath: 'frontend/app/prebuilt-components/chat-controls/programmatic/page.tsx', startLine: 1, endLine: 40 },
+      { filePath: 'frontend/app/prebuilt-components/chat-controls/feedback/page.tsx', startLine: 1, endLine: 32 },
     ],
     prompt: 'Give me a link to the React docs and a short heading.',
   },

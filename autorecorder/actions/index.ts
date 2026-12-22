@@ -10,6 +10,7 @@ import { waitForPageReady } from '../core/page-ready';
 import {
   runA2uiDynamicFindingAction,
   runAgentTriggerAction,
+  runChatControlsAction,
   runDocOnlyFindingAction,
   runStandardWithFinding,
   runStarterAction,
@@ -46,6 +47,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'headless-threads': runHeadlessThreadsAction,
   hashbrown: runHashbrownErrorAction, // the route 500s on load (ReferenceError), filmed as is
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
+  'chat-controls': runChatControlsAction, // opens and closes the sidebar with the page's button, then feedback
   'headless-ui': runKeyboardSendAction,
   slots: runKeyboardSendAction,
   'json-render': runKeyboardSendAction,

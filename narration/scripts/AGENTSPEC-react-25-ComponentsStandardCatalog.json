@@ -10,11 +10,11 @@
   },
   {
    "at": "evidence",
-   "text": "So this line is supposed to give the agent ready-made components, like tables and charts."
+   "text": "So this page says the standard catalog has ready-made components, like tables, charts and forms, and that the agent already knows how to use them."
   },
   {
-   "at": "+",
-   "text": "But the Agent Spec adapter only passes on the chat messages, so the agent never gets them."
+   "at": "evidence#2",
+   "text": "And, uh, you just pass it in on this line. Nothing here says it's any different for Agent Spec."
   },
   {
    "at": "ide",
@@ -30,15 +30,15 @@
   },
   {
    "at": "action",
-   "text": "if I ask it to compare three plans in a table, it should show a table component."
+   "text": "if I ask it for a contact form, it should show me a form component I can fill in."
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but as you can see it's only text, there's no component here."
+   "text": "Uh, it replies, but as you can see it only writes the form out as text, there's no actual form here."
   },
   {
    "at": "+",
-   "text": "So please either fix the adapter, or say on this page that it doesn't work with Agent Spec. Thank you."
+   "text": "So please either make this work with Agent Spec, or say on this page that it doesn't. Thank you."
   }
  ]
 }

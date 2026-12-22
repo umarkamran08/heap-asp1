@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but as you can see it only writes the form out as text, there's no actual form here.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.006,
+ "file": "60c466ef8d0f68a196c54da94e092218.mp3",
+ "clip": "AGENTSPEC-react-25-ComponentsStandardCatalog",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
