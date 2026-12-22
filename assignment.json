@@ -1414,9 +1414,10 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
-    23
+    23,
+    25
    ],
    "block": null,
    "review": {
@@ -1427,6 +1428,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
+    "Issue: asked to add a task, the canvas list never changes; the page has no Agent Spec code that lets the agent change the app's state.",
     "Note: the page's provider names no agent; add agent=\"my_agent\"."
    ],
    "links": [
@@ -1434,9 +1436,31 @@
      "text": null,
      "clip": "AGENTSPEC-react-39-RenderAgentState",
      "loom": "https://www.loom.com/share/63c4fa93d4e14eaea112aa6812c6c8de",
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-21",
+     "narration": "narration/scripts/AGENTSPEC-react-39-RenderAgentState.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "Every time the agent mutates its state, whether from a tool call, node transition, or streamed update,",
+      "select": "Every time the agent mutates its state, whether from a tool call, node transition, or streamed update,",
+      "caption": "No Agent Spec code on this page lets the agent change its state"
+     },
+     {
+      "text": "A new item appears in the canvas list.",
+      "select": "A new item appears in the canvas list.",
+      "caption": "The promise: the new task shows up in the list"
+     }
+    ],
+    "note": [
+     "page says the agent adds a task and a new item appears in the canvas list",
+     "asked it to add write the launch post",
+     "the list stays the same, no new item",
+     "the page has no agent spec code that lets the agent change the state"
+    ]
+   }
   },
   {
    "id": "state-streaming",

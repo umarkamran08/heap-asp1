@@ -1,0 +1,52 @@
+{
+ "clip": "AGENTSPEC-react-39-RenderAgentState",
+ "page": "rendering-in-app",
+ "mix": "b",
+ "speed": 0.9,
+ "segments": [
+  {
+   "at": "doc",
+   "text": "This is the page about rendering agent state in your app, Agent Spec on React, and I found an issue with it."
+  },
+  {
+   "at": "evidence",
+   "text": "So it says that every time the agent changes its state, the app updates. But, uh, there's no Agent Spec code on this page that lets the agent change it."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And down here it says that if I ask for a new task, it appears in the list."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project with the page's code. Here is the list, and this other file is the agent from the quickstart. There's nothing in it that can change the list."
+  },
+  {
+   "at": "added",
+   "text": "I only added the agent's name here, because the page doesn't set it."
+  },
+  {
+   "at": "versions",
+   "text": "Those are my CopilotKit versions, by the way."
+  },
+  {
+   "at": "demo",
+   "text": "So this is the app, with the two tasks it starts with."
+  },
+  {
+   "at": "action",
+   "text": "I'll ask the agent to add the task from the page, and it should show up in this list."
+  },
+  {
+   "at": "sent",
+   "text": "Umm, let's see."
+  },
+  {
+   "at": "result",
+   "text": "And the list is still the same, the new task never shows up."
+  },
+  {
+   "at": "+",
+   "text": "So please add the Agent Spec code that lets the agent change the list. Thank you."
+  }
+ ]
+}

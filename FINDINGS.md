@@ -44,6 +44,14 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 - **Doc:** State Rendering and Shared State: "It has no shared-state sync, so the `useAgent` state patterns on this page are not available for Agent Spec." State Streaming prints no code ("Not available for agent-spec yet"); State Rendering step 3 ("Subscribe to the agent state ...") prints no code.
 - **Result (expected):** the state UI stays empty. Already reported by the QA team ("Missing Code").
 
+### [Render agent state in your app](https://docs.copilotkit.ai/agent-spec/shared-state/rendering-in-app)
+
+**Dev blockers**
+
+**#25 The agent never changes the canvas: the page has no Agent Spec code for writing state.**
+- **Doc:** "Every time the agent mutates its state, whether from a tool call, node transition, or streamed update, `useAgent` re-renders this component with the new values." Try it: "Ask the agent to add a task called "Write the launch post". A new item appears in the canvas list." The page has only the frontend code and never says that Agent Spec has no shared state; only the Shared State page does (#8).
+- **Result:** the canvas shows its two starting items; after the prompt it still shows the same two, no new item (CI runs of 2026-12-21 and 2026-12-22, 51010932518). The agent's reply differs per run; on 2026-12-22 it said the task was added. The quickstart agent has no tool or state to change the list with. Recorded with `agent="my_agent"` on the provider (#23).
+
 ### [Agent Read-Only Context](https://docs.copilotkit.ai/agent-spec/shared-state/agent-readonly)
 
 **Dev blockers**

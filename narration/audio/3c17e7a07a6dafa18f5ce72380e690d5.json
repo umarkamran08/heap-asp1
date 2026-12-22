@@ -1,0 +1,11 @@
+{
+ "text": "So it says that every time the agent changes its state, the app updates. But, uh, there's no Agent Spec code on this page that lets the agent change it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.754,
+ "file": "3c17e7a07a6dafa18f5ce72380e690d5.mp3",
+ "clip": "AGENTSPEC-react-39-RenderAgentState",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

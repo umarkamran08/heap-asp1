@@ -15,14 +15,14 @@ export const PAGES_C = [
     waitAfterPromptMs: 20000,
   },
   {
-    id: 'rendering-in-app', name: 'Shared State - Render agent state in your app', videoName: 'RenderAgentState',
+    id: 'rendering-in-app', look: 'b' as const, findingFlow: 'v2' as const /* AUTORECORDER §2c */, name: 'Shared State - Render agent state in your app', videoName: 'RenderAgentState',
     docPath: 'shared-state/rendering-in-app', route: 'shared-state/rendering-in-app/harness', // harness copy with agent="my_agent"
-    ideFile: 'frontend/components/Canvas.tsx', startLine: 20, endLine: 54,
+    ideFile: 'frontend/components/Canvas.tsx', startLine: 45, endLine: 51, // the list drawn from agent.state
     extraTabs: [
-      { filePath: 'frontend/app/shared-state/rendering-in-app/page.tsx', startLine: 1, endLine: 17 },
-      { filePath: 'frontend/app/shared-state/rendering-in-app/harness/page.tsx', startLine: 1, endLine: 16, addedText: '<CopilotKit runtimeUrl="/api/copilotkit" agent="my_agent">' },
-      { filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 },
+      { filePath: 'backend/page_quickstart/main.py', startLine: 15, endLine: 24 }, // the quickstart agent: no tool, no state
+      { filePath: 'frontend/app/shared-state/rendering-in-app/harness/page.tsx', startLine: 7, endLine: 16, addedText: '<CopilotKit runtimeUrl="/api/copilotkit" agent="my_agent">' },
     ],
+    demoFocus: 'main.canvas ul', // the list that should get the new task
     prompt: 'Add a task called "Write the launch post".',
   },
   {

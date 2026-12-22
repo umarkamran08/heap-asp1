@@ -1,0 +1,11 @@
+{
+ "text": "And down here it says that if I ask for a new task, it appears in the list.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.53,
+ "file": "1b2fbb4b6f2a0c8bd6b964556bf1e75d.mp3",
+ "clip": "AGENTSPEC-react-39-RenderAgentState",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

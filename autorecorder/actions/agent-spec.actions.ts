@@ -935,19 +935,20 @@ const renderingInAppTake: PageActionHandler = async (page, config, root, ctx) =>
 };
 export const runRenderingInAppFindingAction = withFindingOnFailure(renderingInAppTake);
 /**
- * Team ✅ (minor: the doc's provider names no agent; the harness copy adds agent="my_agent"). The route is
- * the harness copy with that one fix; the verbatim page stays in the repo. Sends the page config's prompt.
+ * FINDINGS.md #25: the doc's own check fails, the asked-for task never appears in the canvas list. The route is
+ * the harness copy with agent="my_agent" (#23); the verbatim page stays in the repo. Look B, so no Notepad step.
  */
 export const runRenderingInAppAction: PageActionHandler = async (page, config, root, ctx) => {
   const items = page.locator('main.canvas li');
   await scripted([{ waitText: 'Project launch', timeoutMs: 30000 }])(page, config, root, ctx);
   const before = await items.allInnerTexts().catch(() => [] as string[]);
   await scripted([{ prompt: config.prompt ?? 'Hi! What can you see?' }])(page, config, root, ctx);
-  // The doc's own check ("A new item appears in the canvas list"): logged only, the take's result is unchanged.
+  // The doc's own check ("A new item appears in the canvas list"): logged; the finding expects it to fail.
   const after = await items.allInnerTexts().catch(() => [] as string[]);
   await checkpoint('canvas-item', 'a new item "Write the launch post" appears in the canvas list',
     () => `${before.length} -> ${after.length} item(s): ${after.join(' | ')}`,
     { ok: () => after.length > before.length && after.some((t) => /write the launch post/i.test(t)) });
+  if (after.length > before.length) ctx.warn(`A new item appeared in the canvas list, the finding says none does: ${after.join(' | ')}`);
 };
 /** Doc-only finding (docOnlyAction): highlight the faulty text on the doc, then the Notepad note. */
 export const runDocOnlyFindingAction: PageActionHandler = async (page, config) => {

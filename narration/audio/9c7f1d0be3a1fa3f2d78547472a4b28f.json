@@ -1,0 +1,11 @@
+{
+ "text": "I'll ask the agent to add the task from the page, and it should show up in this list.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.252,
+ "file": "9c7f1d0be3a1fa3f2d78547472a4b28f.mp3",
+ "clip": "AGENTSPEC-react-39-RenderAgentState",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
