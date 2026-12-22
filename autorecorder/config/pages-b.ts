@@ -6,6 +6,7 @@
  */
 const QUICKSTART_AGENT = { filePath: 'backend/page_quickstart/main.py', startLine: 1, endLine: 38 };
 
+import { loadFindings } from '../core/findings';
 export const PAGES_B = [
   {
     id: 'tool-based', name: 'Generative UI - Components as Tools', videoName: 'ComponentsAsTools',
@@ -17,13 +18,15 @@ export const PAGES_B = [
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {
-    id: 'tool-rendering', name: 'Generative UI - Tool Call Rendering', videoName: 'ToolRendering',
+    // Banner page that also gives a full Agent Spec agent.py: the real finding (#11) is filmed (owner 2026-12-22).
+    id: 'tool-rendering', look: 'b' as const, findingFlow: 'v2' as const /* AUTORECORDER §2c */, name: 'Generative UI - Tool Call Rendering', videoName: 'ToolRendering',
     docPath: 'generative-ui/tool-rendering', route: 'tool-rendering',
-    ideFile: 'frontend/app/tool-rendering/tool-renderers.tsx', startLine: 1, endLine: 68,
+    findingEvidence: loadFindings().FINDING_EVIDENCE['tool-rendering'], // level 2: the actions skip evidence, AUTORECORDER §2
+    ideFile: 'frontend/app/tool-rendering/tool-renderers.tsx', startLine: 28, endLine: 38, // the card reads its values out of the parsed result
     extraTabs: [
-      { filePath: 'frontend/app/tool-rendering/page.tsx', startLine: 1, endLine: 15 },
-      { filePath: 'backend/page_tool_rendering/agent.py', startLine: 1, endLine: 57 },
+      { filePath: 'backend/page_tool_rendering/agent.py', startLine: 31, endLine: 33 }, // the tool that returns a sentence
     ],
+    demoFocus: 'article.rounded-xl', // the WeatherCard
     prompt: "What's the weather in San Francisco?",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },

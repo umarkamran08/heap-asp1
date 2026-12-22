@@ -1,0 +1,48 @@
+{
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "page": "tool-rendering",
+ "mix": "b",
+ "speed": 0.9,
+ "segments": [
+  {
+   "at": "doc",
+   "text": "This is the Tool Call Rendering page, Agent Spec on React, and I found an issue with its weather example."
+  },
+  {
+   "at": "evidence",
+   "text": "So it says that if I ask for the weather, the weather card shows up with the temperature from the tool's result."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But this is what the tool returns, uh, just a plain sentence. The card on this page reads JSON, so there's no temperature in here for it to show."
+  },
+  {
+   "at": "ide",
+   "text": "This is my project with the page's code. Here the card takes its values out of that JSON, and the other file is the agent with the weather tool,"
+  },
+  {
+   "at": "versions",
+   "text": "and these are the CopilotKit versions I'm on."
+  },
+  {
+   "at": "demo",
+   "text": "So let's try it in the chat."
+  },
+  {
+   "at": "action",
+   "text": "If I ask for the weather in San Francisco, the card should fill in with the weather there."
+  },
+  {
+   "at": "sent",
+   "text": "Umm, let's see."
+  },
+  {
+   "at": "result",
+   "text": "So the card does show up, but the weather on it is only dashes, there are no values."
+  },
+  {
+   "at": "+",
+   "text": "So please make the tool return the JSON that the card needs. Thank you."
+  }
+ ]
+}

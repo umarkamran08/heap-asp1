@@ -1,0 +1,11 @@
+{
+ "text": "This is my project with the page's code. Here the card takes its values out of that JSON, and the other file is the agent with the weather tool,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.773,
+ "file": "62c04259d47a7556675545ebb9cac3cb.mp3",
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "at": "ide",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

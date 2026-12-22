@@ -65,8 +65,8 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 **Dev blockers**
 
 **#11 `get_weather` returns a plain string; the renderer parses JSON.**
-- **Doc:** `return f"The weather in {location} is sunny."` (agent.py) vs `parseJsonResult<WeatherResult>(result)` and `temperature={parsed.temperature}` (tool-renderers.tsx); "The `WeatherCard` renders with the temperature from `result`."
-- **Result:** with the agent on gpt-4o-mini (#3), `get_weather` runs and the card renders, but every field shows "--" (CI run 47102806690, 2026-12-03). The default and custom catch-all samples are "Not available for agent-spec yet". Already reported by the QA team (with the 400).
+- **Doc:** the page opens with "Not available for agent-spec yet", but it also has an Agent Spec section, "Give your Agent Spec agent a tool to call", with a full `agent.py`. That code and the page's renderer don't fit together: `return f"The weather in {location} is sunny."` (agent.py) vs `parseJsonResult<WeatherResult>(result)` and `temperature={parsed.temperature}` (tool-renderers.tsx); "The `WeatherCard` renders with the temperature from `result`."
+- **Result:** with the agent on gpt-4o-mini (#3), `get_weather` runs and the card renders, but Conditions, Temperature, Humidity and Wind all show "--" (CI run 47102806690, 2026-12-03; live page and harness code re-checked 2026-12-22, unchanged). `JSON.parse` fails on the sentence, `parseJsonResult` returns `{}`, and the card falls back to "--"; only the heading (the city, from `parameters`) is filled. From 2026-12-10 to 2026-12-21 the page was reported only as "not available", without a clip; since 2026-12-22 this finding is reported and filmed again (owner). The default and custom catch-all samples are "Not available for agent-spec yet". Already reported by the QA team (with the 400).
 
 ### [Hashbrown](https://docs.copilotkit.ai/agent-spec/generative-ui/hashbrown)
 
@@ -88,17 +88,17 @@ Adapter facts used below (`ag_ui_agentspec` 0.2.0): `AgentSpecAgent.run` hands t
 
 **Dev blockers**
 
-**#14 Only LangChain (LangGraph) Python backend code for the approval.**
-- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langgraph.types.interrupt` agent. No Agent Spec agent or `ClientTool`.
-- **Result (expected):** no approval card. Already reported by the QA team.
+**#14 The interrupt code is a LangChain Python agent; no Agent Spec agent code is given.**
+- **Doc:** "In a LangChain Python agent, the tool calls interrupt() with the action and checks the resume value:" (said "LangGraph" until the 2026-12-04 doc rename) followed by a `langgraph.types.interrupt` agent. The page's other path (`useHumanInTheLoop`, `approve_governed_action`) gives the frontend only: no Agent Spec agent and no word on declaring the tool as a `ClientTool`. HITL Overview: "Agent Spec agents have no interrupts".
+- **Result:** the interrupt path can't be followed on Agent Spec. Doc-only clip: neither path was run, so no demo result is claimed. Already reported by the QA team.
 
 ### [WebMCP](https://docs.copilotkit.ai/agent-spec/webmcp)
 
 **Dev blockers**
 
-**#15 `searchOrders` is never defined.**
-- **Doc:** `const orders = await searchOrders(status);` with no definition or import on the page (harness stub). The tool also never reaches the agent (#4). The `DeleteOrder.tsx` snippet added on 2026-12-04 ("Keep one tool private") calls an undefined `deleteOrder` the same way (harness stub).
-- **Result (expected):** our own Agent Spec agent never calls `searchOrders`. Only this own-agent path was shown; the page's browser-agent path (`document.modelContext`, Chrome's Model Context Tool Inspector) was not tested. Already reported by the QA team ("Search Orders Missing").
+**#15 The Agent Spec agent never gets the `searchOrders` tool; `searchOrders` is also never defined.**
+- **Doc:** "Your agent calls the tool as before." The tool goes out in `RunAgentInput.tools`, which the Agent Spec adapter never reads (#4); the page doesn't say so. Secondary: `const orders = await searchOrders(status);` with no definition or import on the page (harness stub). The `DeleteOrder.tsx` snippet added on 2026-12-04 ("Keep one tool private") calls an undefined `deleteOrder` the same way (harness stub).
+- **Result:** asked "which of my orders are shipped", our own Agent Spec agent answers that it can't see the orders and never calls `searchOrders` (CI run 50748721112, 2026-12-21). Only this own-agent path was shown; the page's browser-agent path (`document.modelContext`, Chrome's Model Context Tool Inspector) was not tested. Already reported by the QA team ("Search Orders Missing").
 
 ### [Components and surfaces](https://docs.copilotkit.ai/agent-spec/generative-ui/components)
 

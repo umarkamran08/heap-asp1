@@ -14,11 +14,11 @@
   },
   {
    "at": "evidence#2",
-   "text": "But the backend code for that is, umm, a LangGraph interrupt. Agent Spec agents can't pause like that, so the approval card would never render."
+   "text": "But the interrupt code it gives here is, umm, for a LangChain Python agent. And the page has no code for an Agent Spec agent, so I can't set it up."
   },
   {
    "at": "+",
-   "text": "Please just note on the page that this part isn't supported. Thank you."
+   "text": "So please add the Agent Spec code, or say that this part isn't supported. Thank you."
   }
  ]
 }

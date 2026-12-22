@@ -1,0 +1,11 @@
+{
+ "text": "So it says that if I ask for the weather, the weather card shows up with the temperature from the tool's result.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.11,
+ "file": "0058a16bb37e0f9f5c22384115f29d68.mp3",
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

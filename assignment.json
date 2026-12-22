@@ -653,7 +653,10 @@
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
    "status": "❌",
-   "findings": [],
+   "findings": [
+    3,
+    11
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -663,9 +666,39 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: page says \"Not available for agent-spec yet\"."
+    "Issue: get_weather returns a plain sentence but the card reads JSON, so the weather values show \"--\".",
+    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
    ],
-   "links": []
+   "links": [
+    {
+     "text": null,
+     "clip": "AGENTSPEC-react-20-ToolRendering",
+     "loom": "https://www.loom.com/share/e9db833bb804406487ad565c6d6b6e56",
+     "narration": "narration/scripts/AGENTSPEC-react-20-ToolRendering.json",
+     "filmed": "2026-12-10"
+    }
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "The WeatherCard renders with the temperature from result.",
+      "select": "The WeatherCard renders with the temperature from result.",
+      "caption": "The promise: a temperature on the card"
+     },
+     {
+      "text": "return f\"The weather in {location} is sunny.\"",
+      "select": "return f\"The weather in {location} is sunny.\"",
+      "caption": "The tool returns a sentence, not the JSON the card reads"
+     }
+    ],
+    "note": [
+     "page says the weathercard renders with the temperature from the result",
+     "asked for the weather in san francisco",
+     "the card shows up but the weather values are just dashes",
+     "get_weather returns a plain sentence and the card reads json"
+    ]
+   }
   },
   {
    "id": "state-rendering",
@@ -1550,7 +1583,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: the backend code is a LangChain Python agent; no Agent Spec agent, no approval card."
+    "Issue: the interrupt code is a LangChain Python agent; no Agent Spec agent code is given."
    ],
    "links": [
     {
@@ -1570,14 +1603,14 @@
      },
      {
       "text": "from langgraph.types import interrupt",
-      "caption": "The only agent snippet is LangGraph Python, not Agent Spec",
+      "caption": "The interrupt code is a LangChain Python agent; no Agent Spec agent code is given",
       "select": "from langgraph.types import interrupt"
      }
     ],
     "note": [
-     "page says the approval card shows before the email sends",
-     "asked it to send an email",
-     "no card shows"
+     "page says risky actions pause for user approval",
+     "the interrupt code it gives is a langchain python agent",
+     "no agent spec agent code is given for it"
     ]
    }
   },
@@ -1602,7 +1635,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: searchOrders is never defined; only the own-agent path was shown (our Agent Spec agent never calls the tool), the browser-agent WebMCP path was not tested."
+    "Issue: the Agent Spec agent never gets the searchOrders tool; searchOrders itself is also never defined."
    ],
    "links": [
     {
@@ -1629,9 +1662,10 @@
      }
     ],
     "note": [
-     "page registers a searchorders tool",
-     "searchorders function is never given",
-     "asked our own agent, it never calls it",
+     "page says ur agent calls the searchorders tool as before",
+     "asked our agent spec agent, it never calls it",
+     "the agent spec adapter only passes the chat messages so the agent never gets the tool",
+     "searchorders function is also never given",
      "browser agent webmcp path not tested"
     ]
    }

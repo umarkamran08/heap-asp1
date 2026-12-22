@@ -455,6 +455,19 @@ export const runOfferOptionsAction: PageActionHandler = async (page, config, roo
 export const runStandardWithFinding: PageActionHandler = withFinding(promptOrError);
 /** Same take without the finding tail, for ✅ pages (AUTORECORDER.md §3). */
 export const runPromptOrError: PageActionHandler = promptOrError;
+/** Tool Call Rendering (FINDINGS #11): the prompt take, then a checkpoint with the text the WeatherCard shows. */
+export const runWeatherCardAction: PageActionHandler = async (page, config, root, ctx) => {
+  await promptOrError(page, config, root, ctx);
+  const card = page.locator('article').filter({ hasText: 'Conditions' }).last();
+  // Read here, not in the probe: later voice holds must not change what was seen.
+  const text = (await card.innerText({ timeout: 5000 }).catch(() => '')).replace(/\s+/g, ' ').trim();
+  await checkpoint('weather-card', 'the WeatherCard shows the temperature from `result`', () => text || null, {
+    ok: (seen) => /Temperature\s*-?\d/i.test(seen ?? ''),
+  });
+  console.log(`   WeatherCard text: ${JSON.stringify(text)}`);
+  if (!text) ctx.warn('No WeatherCard on screen: the finding says the card renders with "--" values.');
+  else if (/Temperature\s*-?\d/i.test(text)) ctx.warn(`The WeatherCard shows a temperature, the finding says "--": ${text}`);
+};
 /**
  * CopilotKit's run-error banner sits at the bottom edge, partly under the recorder's taskbar.
  * Open its details so the viewer can read the actual error (presentation only, app untouched).
@@ -925,11 +938,17 @@ export const runRenderingInAppFindingAction = withFindingOnFailure(renderingInAp
  * Team ✅ (minor: the doc's provider names no agent; the harness copy adds agent="my_agent"). The route is
  * the harness copy with that one fix; the verbatim page stays in the repo. Sends the page config's prompt.
  */
-export const runRenderingInAppAction: PageActionHandler = async (page, config, root, ctx) =>
-  scripted([
-    { waitText: 'Project launch', timeoutMs: 30000 },
-    { prompt: config.prompt ?? 'Hi! What can you see?' },
-  ])(page, config, root, ctx);
+export const runRenderingInAppAction: PageActionHandler = async (page, config, root, ctx) => {
+  const items = page.locator('main.canvas li');
+  await scripted([{ waitText: 'Project launch', timeoutMs: 30000 }])(page, config, root, ctx);
+  const before = await items.allInnerTexts().catch(() => [] as string[]);
+  await scripted([{ prompt: config.prompt ?? 'Hi! What can you see?' }])(page, config, root, ctx);
+  // The doc's own check ("A new item appears in the canvas list"): logged only, the take's result is unchanged.
+  const after = await items.allInnerTexts().catch(() => [] as string[]);
+  await checkpoint('canvas-item', 'a new item "Write the launch post" appears in the canvas list',
+    () => `${before.length} -> ${after.length} item(s): ${after.join(' | ')}`,
+    { ok: () => after.length > before.length && after.some((t) => /write the launch post/i.test(t)) });
+};
 /** Doc-only finding (docOnlyAction): highlight the faulty text on the doc, then the Notepad note. */
 export const runDocOnlyFindingAction: PageActionHandler = async (page, config) => {
   await writeFinding(page, config.id, config);

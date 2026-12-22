@@ -1,0 +1,11 @@
+{
+ "text": "So let's try it in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 2.072,
+ "file": "a86d557b43028d68893b3fe15f0ff093.mp3",
+ "clip": "AGENTSPEC-react-20-ToolRendering",
+ "at": "demo",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

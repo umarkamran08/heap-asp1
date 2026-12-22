@@ -13,7 +13,7 @@
   },
   {
    "at": "evidence#2",
-   "text": "And this function, the one that does the search, isn't defined anywhere on the page."
+   "text": "And a smaller thing, this function that does the search isn't defined anywhere on the page."
   },
   {
    "at": "ide",
@@ -37,7 +37,7 @@
   },
   {
    "at": "+",
-   "text": "So please add that function, and the Agent Spec part. Thank you."
+   "text": "So please add the Agent Spec part, and that function too. Thank you."
   }
  ],
  "page": "webmcp"

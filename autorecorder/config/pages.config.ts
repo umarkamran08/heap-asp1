@@ -30,7 +30,6 @@ export const SKIP_RECORDING: Record<string, string> = {
   reasoning: 'N/A: the page says "Not available for agent-spec yet".',
   'frontend-tools': 'N/A: the page says "Not available for agent-spec yet".',
   'tool-based': 'N/A: the page says "Not available for agent-spec yet".',
-  'tool-rendering': 'N/A: the page says "Not available for agent-spec yet".',
   'state-rendering': 'N/A: the page says "Not available for agent-spec yet".',
   'a2ui-dynamic': 'N/A: the page says "Not available for agent-spec yet".',
   'a2ui-fixed': 'N/A: the page says "Not available for agent-spec yet".',

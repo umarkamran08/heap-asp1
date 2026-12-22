@@ -25,6 +25,7 @@ import {
   runRenderingInAppAction,
   runThreadsDrawerAction,
   runVoiceMicAction,
+  runWeatherCardAction,
   SCRIPTED,
 } from './agent-spec.actions';
 
@@ -40,7 +41,7 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   components: runGenuiAction,
   'a2ui-dynamic': runA2uiDynamicFindingAction,
   'a2ui-fixed': runPromptOrError,
-  'tool-rendering': runPromptOrError, // agent on gpt-4o-mini (FINDINGS #3); stops at a run-error banner if one shows
+  'tool-rendering': runWeatherCardAction, // agent on gpt-4o-mini (FINDINGS #3); logs the WeatherCard's text (#11)
   'rendering-in-app': runRenderingInAppAction, // harness route with agent="my_agent"
   'headless-threads': runHeadlessThreadsAction,
   hashbrown: runHashbrownErrorAction, // the route 500s on load (ReferenceError), filmed as is
