@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but it just writes the card out as text. There's no real card, and no button I can click.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.296,
+ "file": "25fc55b62930f4e285ad3498d829003a.mp3",
+ "clip": "AGENTSPEC-react-31-A2UI",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

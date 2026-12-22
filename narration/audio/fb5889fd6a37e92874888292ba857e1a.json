@@ -1,0 +1,11 @@
+{
+ "text": "and if I ask for a product card with a buy button, it should show one in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.2,
+ "file": "fb5889fd6a37e92874888292ba857e1a.mp3",
+ "clip": "AGENTSPEC-react-31-A2UI",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

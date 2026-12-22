@@ -274,7 +274,9 @@
    },
    "added": "2026-12-02",
    "probed": false,
-   "notes": [],
+   "notes": [
+    "Note: with the sidebar open, the dev Inspector button covers its close (x) button until you drag it away."
+   ],
    "links": [
     {
      "text": null,
@@ -1240,12 +1242,17 @@
     "level": 1,
     "note": [
      "page says the catalog enables a2ui and injects the a2ui tool into your agent",
-     "asked for my sales dashboard",
+     "asked for a product card with a buy now button",
      "no surface renders, agent replies in plain text",
      "agent spec adapter only passes the messages to the agent, the run tools never reach it",
      "so render a2ui is never called"
     ],
     "evidence": [
+     {
+      "text": "The frontend renders that schema as cards, rows, columns, badges, and price tags",
+      "select": "The frontend renders that schema as cards, rows, columns, badges, and price tags",
+      "caption": "What the agent should be able to show"
+     },
      {
       "text": "it enables A2UI and it injects the A2UI tool into your agent",
       "select": "it enables A2UI and it injects the A2UI tool into your agent",

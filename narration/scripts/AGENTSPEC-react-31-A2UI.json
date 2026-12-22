@@ -9,10 +9,14 @@
   },
   {
    "at": "evidence",
-   "text": "So it says that passing a catalog also gives my agent the A2UI tool."
+   "text": "So this page says the agent can show things like cards and price tags in the chat, not just text."
   },
   {
    "at": "evidence#2",
+   "text": "And it says that passing a catalog also gives my agent the A2UI tool."
+  },
+  {
+   "at": "evidence#3",
    "text": "And this is the line that passes it. And, uh, there's nothing on this page that says Agent Spec needs anything else, so this should be enough."
   },
   {
@@ -33,11 +37,11 @@
   },
   {
    "at": "action",
-   "text": "and if I ask for my sales dashboard for this quarter, it should show one in the chat."
+   "text": "and if I ask for a product card with a buy button, it should show one in the chat."
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but it's just plain text. There's no dashboard in the chat."
+   "text": "Uh, it replies, but it just writes the card out as text. There's no real card, and no button I can click."
   },
   {
    "at": "+",

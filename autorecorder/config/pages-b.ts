@@ -116,7 +116,8 @@ export const PAGES_B = [
     id: 'a2ui', look: 'b' as const, findingFlow: 'v2' as const /* owner pilot 2026-12-07, AUTORECORDER §2c */, name: 'Generative UI - A2UI', videoName: 'A2UI',
     docPath: 'generative-ui/a2ui', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 26,
-    prompt: "Show me my sales dashboard for this quarter",
+    // Not a dashboard: with figures the chat renders markdown tables and mermaid charts by itself, which look like the missing surface.
+    prompt: "Show me a product card for running shoes at 89 dollars with a buy now button",
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {

@@ -1,0 +1,11 @@
+{
+ "text": "And it says that passing a catalog also gives my agent the A2UI tool.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.272,
+ "file": "ec7ae62e3b1cc42051822edd0491241b.mp3",
+ "clip": "AGENTSPEC-react-31-A2UI",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
