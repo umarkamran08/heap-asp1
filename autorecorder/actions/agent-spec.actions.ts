@@ -1067,7 +1067,7 @@ const threadsDrawerTake: PageActionHandler = async (page, config, root, ctx) => 
 };
 export const runThreadsDrawerAction: PageActionHandler = threadsDrawerTake;
 
-/** Headless Threads: chat once, the sidebar built with useThreads must list the thread. */
+/** Headless Threads: chat once, the sidebar built with useThreads must list the thread; an older one opens its messages. */
 const headlessThreadsTake: PageActionHandler = async (page, config, root, ctx) => {
   await keyboardSend(page, config, root, ctx);
   // Threads appear in the sidebar as "<name>" + Rename / Archive buttons (the doc's ThreadSidebar).
@@ -1077,7 +1077,26 @@ const headlessThreadsTake: PageActionHandler = async (page, config, root, ctx) =
     ok: () => listed,
   });
   if (listed) {
-    await glideTo(page, rename.first(), 3000);
+    await sleep(2500);
+    // Open an older saved chat: its own messages must load in place of this one. Earlier takes all asked
+    // "say hi in five words", so this page's prompt is about something else and the switch is visible.
+    const names = page.locator('div:has(> button:text-is("Rename")) > button:first-child');
+    const sayHi = names.filter({ hasText: /say hi|five words/i });
+    const older = (await sayHi.count()) > 0 ? sayHi.first() : names.filter({ hasNotText: /otter|new conversation/i }).first();
+    if ((await older.count()) === 0) {
+      ctx.warn('No older saved chat in the sidebar to open.');
+      return;
+    }
+    mark('click', 'older saved chat');
+    await glideClick(page, older);
+    const messages = page.locator('[data-testid="copilot-user-message"], [data-testid="copilot-assistant-message"]');
+    const switched = await page.locator('[data-testid="copilot-user-message"]').filter({ hasText: config.prompt }).first()
+      .waitFor({ state: 'hidden', timeout: 20000 }).then(() => true).catch(() => false);
+    const loaded = switched && (await messages.first().waitFor({ state: 'visible', timeout: 20000 }).then(() => true).catch(() => false));
+    void checkpoint('switch', 'the older chat loads its own messages', async () => (loaded ? probeText(messages.first()) : null));
+    if (!switched) ctx.fail('Selecting an older thread in the sidebar did not switch the chat.');
+    else if (!loaded) ctx.fail('Selecting an older thread in the sidebar showed no messages.');
+    else await glideTo(page, messages.last(), 1500);
     await sleep(3000);
     return;
   }

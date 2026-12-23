@@ -133,7 +133,7 @@ export const PAGES_A = [
       { filePath: 'frontend/app/headless-threads/ThreadSidebar.tsx', startLine: 1, endLine: 38 },
       { filePath: 'frontend/app/headless-threads/App.tsx', startLine: 1, endLine: 17 },
     ],
-    prompt: 'Say hi in five words.',
+    prompt: 'Tell me one short fact about otters.',
   },
   {
     id: 'frontend-tools', name: 'App Control - Frontend Tools', videoName: 'FrontendTools',
