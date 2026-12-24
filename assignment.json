@@ -31,7 +31,18 @@
    "Page/Section",
    "Results"
   ],
-  "resultColumn": 1
+  "resultColumn": 1,
+  "extraRows": [
+   {
+    "after": "components-standard-catalog",
+    "label": "Standard catalog: component pages",
+    "status": "❌",
+    "loom": "main",
+    "notes": [
+     "Issue: same as Standard catalog, no component renders on Agent Spec, so the 59 component pages can't work here."
+    ]
+   }
+  ]
  },
  "sections": [
   {
