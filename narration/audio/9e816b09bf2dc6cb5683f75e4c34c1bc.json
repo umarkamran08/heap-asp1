@@ -1,0 +1,11 @@
+{
+ "text": "And this part is what the agent sees. But it doesn't say how an Agent Spec agent gets any of it. I asked for two product cards, and none of them rendered.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.186,
+ "file": "9e816b09bf2dc6cb5683f75e4c34c1bc.mp3",
+ "clip": "AGENTSPEC-react-24-ComponentsCatalogs",
+ "at": "evidence#3",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

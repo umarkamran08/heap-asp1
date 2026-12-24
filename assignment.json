@@ -890,13 +890,23 @@
     "level": 2,
     "evidence": [
      {
-      "text": "A catalog lists the components that the agent can use.",
-      "select": "A catalog lists the components that the agent can use."
+      "text": "The agent gets the descriptions and the schemas.",
+      "select": "The agent gets the descriptions and the schemas.",
+      "caption": "What the page promises"
      },
      {
       "text": "generativeUI={{ ui: shopUI }}",
-      "caption": "Frontend only; the page has no Agent Spec agent setup (#4)",
-      "select": "generativeUI={{ ui: shopUI }}"
+      "select": "generativeUI={{ ui: shopUI }}",
+      "caption": "The app side only (#4)"
+     },
+     {
+      "text": "The agent gets each component with its description and the props that it can set.",
+      "select": "The agent gets each component with its description and the props that it can set.",
+      "caption": "No word on how an Agent Spec agent gets it",
+      "endAt": {
+       "text": "Events that your own code handles.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -995,12 +1005,16 @@
     "evidence": [
      {
       "text": "You want a product card that the agent rendered to act like the rest of your app.",
-      "select": "You want a product card that the agent rendered to act like the rest of your app."
+      "select": "a product card that the agent rendered"
      },
      {
       "text": "state: { cart: cartSchema },",
-      "caption": "Frontend only; the page has no Agent Spec agent setup (#4)",
-      "select": "state: { cart: cartSchema },"
+      "select": "state: { cart: cartSchema },",
+      "quickScroll": true,
+      "caption": "App code only; no Agent Spec agent step on the page (#4)",
+      "endAt": {
+       "text": "Three tools connect generated UI to your app:"
+      }
      }
     ],
     "note": [
@@ -1149,13 +1163,13 @@
       "select": "Move the slider to change the seat count."
      },
      {
-      "text": "put the run's context entries into its system prompt",
-      "select": "put the run's context entries into its system prompt"
-     },
-     {
-      "text": "ui = input.forwarded_props[\"copilotkit\"][\"ui\"]",
-      "caption": "Only a generic Python example, nothing for Agent Spec (#4, #9)",
-      "select": "ui = input.forwarded_props[\"copilotkit\"][\"ui\"]"
+      "text": "Any other agent needs one thing: put the run's context entries into its system prompt.",
+      "select": "Any other agent needs one thing: put the run's context entries into its system prompt.",
+      "caption": "One sentence, no Agent Spec code (#4, #9)",
+      "endAt": {
+       "text": "Any other agent needs one thing: put the run's context entries into its system prompt.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -1201,13 +1215,24 @@
     "level": 2,
     "evidence": [
      {
-      "text": "generativeUI={{ ui: appUI }}",
-      "select": "generativeUI={{ ui: appUI }}"
+      "text": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
+      "select": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
+      "caption": "The page says the runtime needs nothing else"
+     },
+     {
+      "text": "Your agent must pass the run's tools and context to its model",
+      "select": "Your agent must pass the run's tools and context to its model",
+      "page": "generative-ui/components",
+      "caption": "The parent page names a requirement"
      },
      {
       "text": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
-      "caption": "With Agent Spec the tool never reaches the agent, and the page doesn't say so (#4)",
-      "select": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide."
+      "select": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
+      "caption": "Back: the requirement is missing here (#4)",
+      "endAt": {
+       "text": "// Nothing: a run that carries a catalog gets the render_ui tool and the guide.",
+       "pointBelow": true
+      }
      }
     ],
     "note": [

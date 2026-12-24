@@ -14,15 +14,15 @@
   },
   {
    "at": "evidence#2",
-   "text": "For other agents, it says to put the run's context entries into the system prompt."
-  },
-  {
-   "at": "evidence#3",
-   "text": "But, uh, all it gives you is this generic Python example. There's nothing for Agent Spec."
+   "text": "For any other agent, so Agent Spec too, it says to put the run's context entries into the system prompt. But, uh, there's no Agent Spec code that shows how."
   },
   {
    "at": "+",
-   "text": "So it's not clear where that goes in an Agent Spec agent. Please add that step. Thank you."
+   "text": "I asked for a card with a slider, and all I got was text."
+  },
+  {
+   "at": "+",
+   "text": "Please show that step for Agent Spec right under this line, or say it isn't supported. Thank you."
   }
  ]
 }

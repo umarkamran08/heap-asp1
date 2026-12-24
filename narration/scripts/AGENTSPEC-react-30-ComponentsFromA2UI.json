@@ -10,15 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "This line is supposed to let the agent use my own components in the chat."
+   "text": "For the runtime, it says you add nothing. The agent just gets the tool that renders your components."
   },
   {
    "at": "evidence#2",
-   "text": "And this says the runtime needs nothing else, the run just gets the tool. But, uh, with Agent Spec the tool never reaches the agent, and the page doesn't say that."
+   "text": "But the Components and Surfaces page says, uh, your agent must pass the run's tools and context to its model."
+  },
+  {
+   "at": "evidence#3",
+   "text": "This page leaves that out. I asked an Agent Spec agent for two airports, and I only got text."
   },
   {
    "at": "+",
-   "text": "So please add what an Agent Spec agent needs here. Thank you."
+   "text": "So please add that requirement here, and say if Agent Spec supports it. Thank you."
   }
  ]
 }

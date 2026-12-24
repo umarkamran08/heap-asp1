@@ -10,15 +10,19 @@
   },
   {
    "at": "evidence",
-   "text": "So a catalog's what tells the agent which components it can render, and what props they take."
+   "text": "So you put your components in a catalog, and the agent's supposed to get their descriptions and props."
   },
   {
    "at": "evidence#2",
-   "text": "This passes the catalog to the provider. But, uh, that's only the frontend. There's nothing on this page for the Agent Spec agent."
+   "text": "This gives the catalog to the provider. So, uh, that's the app side."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And this part is what the agent sees. But it doesn't say how an Agent Spec agent gets any of it. I asked for two product cards, and none of them rendered."
   },
   {
    "at": "+",
-   "text": "So you can't tell how your agent gets that catalog. Please add that part. Thank you."
+   "text": "So please add the Agent Spec setup to this section, or say it isn't supported. Thank you."
   }
  ]
 }
