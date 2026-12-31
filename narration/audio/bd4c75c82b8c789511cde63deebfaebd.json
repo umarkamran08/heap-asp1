@@ -1,0 +1,11 @@
+{
+ "text": "And this part is what the agent sees. But it doesn't say how an Agent Spec agent gets any of it, so you can't tell how to make your components show up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.57,
+ "file": "bd4c75c82b8c789511cde63deebfaebd.mp3",
+ "clip": "AGENTSPEC-react-24-ComponentsCatalogs",
+ "at": "evidence#3",
+ "speed": 0.9,
+ "speedVia": "atempo"
+}

@@ -1,0 +1,11 @@
+{
+ "text": "So you're left guessing how your agent learns to write that slider.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.043,
+ "file": "ef255f73f7568e4ccea9a9529be75151.mp3",
+ "clip": "AGENTSPEC-react-29-ComponentsMarkdownMode",
+ "at": "+",
+ "speed": 0.9,
+ "speedVia": "atempo"
+}

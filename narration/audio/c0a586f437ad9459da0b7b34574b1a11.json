@@ -1,0 +1,11 @@
+{
+ "text": "This page leaves that out. If you only read this one, you'd never know your agent has to do that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.157,
+ "file": "c0a586f437ad9459da0b7b34574b1a11.mp3",
+ "clip": "AGENTSPEC-react-30-ComponentsFromA2UI",
+ "at": "evidence#3",
+ "speed": 0.9,
+ "speedVia": "atempo"
+}
