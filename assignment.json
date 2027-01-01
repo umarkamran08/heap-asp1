@@ -688,39 +688,9 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: get_weather returns a plain sentence but the card reads JSON, so the weather values show \"--\".",
-    "Note: the doc's model gpt-6-luna rejects tool calls (400); recorded with gpt-4o-mini."
+    "Note: page says \"Not available for agent-spec yet\"."
    ],
-   "links": [
-    {
-     "text": null,
-     "clip": "AGENTSPEC-react-20-ToolRendering",
-     "loom": "https://www.loom.com/share/4798916d91ab4b14a014d42a359f1285",
-     "narration": "narration/scripts/AGENTSPEC-react-20-ToolRendering.json",
-     "filmed": "2026-12-30"
-    }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "The WeatherCard renders with the temperature from result.",
-      "select": "The WeatherCard renders with the temperature from result.",
-      "caption": "The promise: a temperature on the card"
-     },
-     {
-      "text": "return f\"The weather in {location} is sunny.\"",
-      "select": "return f\"The weather in {location} is sunny.\"",
-      "caption": "The tool returns a sentence, not the JSON the card reads"
-     }
-    ],
-    "note": [
-     "page says the weathercard renders with the temperature from the result",
-     "asked for the weather in san francisco",
-     "the card shows up but the weather values are just dashes",
-     "get_weather returns a plain sentence and the card reads json"
-    ]
-   }
+   "links": []
   },
   {
    "id": "state-rendering",
